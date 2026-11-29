@@ -23,6 +23,14 @@ sources = (
         "cedict-glosses.tsv",
         re.compile(r"https://www\.mdbg\.net/chinese/dictionary\?page=cedict"),
     ),
+    (
+        "reference-glosses.tsv",
+        re.compile(
+            r"https://(?:www\.edrdg\.org/pub/Nihongo/kanjidic2\.xml\.gz"
+            r"|github\.com/shikeda/HDIC/blob/7ea5874c2cf7a8e11b7d3e2f76f3d5d24fb6f752/"
+            r"(?:SYP|YYP|KTB|YQF|KRM_definitions|TSJ_definitions)\.tsv\#L[0-9]+)"
+        ),
+    ),
 )
 glosses = {}
 for filename, allowed_url in sources:
@@ -45,18 +53,22 @@ for filename, allowed_url in sources:
 
 notices = [
     "# Additional Korean glosses adapted from Wiktionary and Wikisource contributors.\n",
-    "# Extracted and normalized from the explicit Korean gloss and reading fields.\n",
+    "# Extracted from gloss fields or translated from the cited sense.\n",
     "# Wiki glosses are licensed under CC BY-SA 4.0.\n",
     "# https://creativecommons.org/licenses/by-sa/4.0/\n",
     "# Additional Korean glosses adapted from the National Institute of Korean Language (국립국어원), 우리말샘.\n",
     "# Shortened from the definitions at the cited entry URLs.\n",
     "# NIKL glosses are licensed under CC BY-SA 2.0 KR.\n",
     "# https://creativecommons.org/licenses/by-sa/2.0/kr/\n",
-    "# Additional variant links adapted from CC-CEDICT contributors, published by MDBG.\n",
+    "# Additional definitions and variant links from CC-CEDICT contributors, published by MDBG.\n",
     "# Referenced work: CEDICT, Copyright (C) 1997, 1998 Paul Andrew Denisowski.\n",
-    "# CC-CEDICT variant glosses are licensed under CC BY-SA 4.0.\n",
+    "# CC-CEDICT glosses are licensed under CC BY-SA 4.0.\n",
     "# https://www.mdbg.net/chinese/dictionary?page=cedict\n",
 ]
+notices.extend(
+    line for line in (folder / "reference-glosses.tsv").read_text(encoding="utf-8").splitlines(keepends=True)
+    if line.startswith("#")
+)
 rows = []
 matched = set()
 for line in (folder / "hanja.txt").read_text(encoding="utf-8").splitlines(keepends=True):
