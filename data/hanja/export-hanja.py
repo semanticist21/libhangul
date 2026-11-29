@@ -83,9 +83,9 @@ for line in (folder / "hanja.txt").read_text(encoding="utf-8").splitlines(keepen
                     raise ValueError(f"{filename} gloss has an existing definition: {key}")
                 gloss += f", {existing}"
             line = f"{reading}:{hanja}:{gloss}\n"
-            if len(line.encode("utf-8")) > 511:
-                raise ValueError(f"Gloss row exceeds libhangul's buffer: {key}")
             notices.append(f"# {reading}:{hanja} {source_url}\n")
+    if len(line.encode("utf-8")) > 511:
+        raise ValueError(f"Dictionary line exceeds libhangul's buffer: {line[:40]}")
     rows.append(line)
 
 if glosses.keys() - matched:
