@@ -223,6 +223,7 @@
 # 가:犌 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L6802
 # 가:猳 https://www.kangxizidian.com/kangxi/0715.gif
 # 가:癿 https://www.kangxizidian.com/kangxi/0785.gif
+# 가:胢 https://www.kangxizidian.com/kangxi/0979.gif
 # 가:貑 https://www.kangxizidian.com/kangxi/1202.gif
 # 가:跒 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L13143
 # 가:酠 https://www.kangxizidian.com/kangxi/1281.gif
@@ -587,6 +588,7 @@
 # 광:臦 https://www.kangxizidian.com/kangxi/0999.gif
 # 광:臩 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L13356
 # 광:軖 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L7247
+# 광:輄 https://www.kangxizidian.com/kangxi/1243.gif
 # 광:邼 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L7211
 # 광:鋛 https://www.kangxizidian.com/kangxi/1307.gif
 # 광:鵟 https://www.kangxizidian.com/kangxi/1491.gif
@@ -705,6 +707,7 @@
 # 궁:宆 https://www.kangxizidian.com/kangxi/0282.gif
 # 궁:杛 https://www.kangxizidian.com/kangxi/0512.gif
 # 궁:焪 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L135
+# 궁:熍 https://www.kangxizidian.com/kangxi/0679.gif
 # 권:勬 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L18069
 # 권:埢 https://www.kangxizidian.com/kangxi/0230.gif
 # 권:奆 https://www.kangxizidian.com/kangxi/0250.gif
@@ -751,8 +754,10 @@
 # 규:茥 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L3198
 # 규:藈 https://www.kangxizidian.com/kangxi/1063.gif
 # 규:訆 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L18187
+# 규:蹞 https://www.kangxizidian.com/kangxi/1232.gif
 # 규:鍨 https://www.kangxizidian.com/kangxi/1314.gif
 # 규:鍷 https://www.kangxizidian.com/kangxi/1315.gif
+# 규:鬶 https://www.unicode.org/Public/18.0.0/ucd/Unihan.zip
 # 규:鬹 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L1242
 # 규:黊 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L16625
 # 균:呁 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L17218
@@ -809,6 +814,7 @@
 # 기:掑 https://www.kangxizidian.com/kangxi/0437.gif
 # 기:梞 https://www.kangxizidian.com/kangxi/0529.gif
 # 기:槣 https://www.kangxizidian.com/kangxi/0546.gif
+# 기:櫀 https://www.kangxizidian.com/kangxi/0559.gif
 # 기:溰 https://www.kangxizidian.com/kangxi/0640.gif
 # 기:濝 https://www.kangxizidian.com/kangxi/0655.gif
 # 기:玂 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L1945
@@ -908,6 +914,7 @@
 # 능:䘅 https://www.kangxizidian.com/kangxi/1102.gif
 # 니:檷 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L11136
 # 니:臡 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L3169
+# 닉:嬺 https://www.kangxizidian.com/kangxi/0273.gif
 # 닉:愵 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L23956
 # 닉:糑 https://www.kangxizidian.com/kangxi/0911.gif
 # 닐:痆 https://www.kangxizidian.com/kangxi/0772.gif
@@ -1085,6 +1092,7 @@
 # 동:晍 https://www.kangxizidian.com/kangxi/0495.gif
 # 동:氃 https://www.kangxizidian.com/kangxi/0596.gif
 # 동:浵 https://www.kangxizidian.com/kangxi/0625.gif
+# 동:燑 https://www.kangxizidian.com/kangxi/0683.gif
 # 동:犝 https://www.kangxizidian.com/kangxi/0704.gif
 # 동:狪 https://www.kangxizidian.com/kangxi/0711.gif
 # 동:眮 https://www.kangxizidian.com/kangxi/0806.gif
@@ -1395,6 +1403,7 @@
 # 릉:祾 https://www.kangxizidian.com/kangxi/0844.gif
 # 릉:裬 https://www.kangxizidian.com/kangxi/1118.gif
 # 릉:錂 https://www.kangxizidian.com/kangxi/1309.gif
+# 리:㛤 https://www.unicode.org/Public/18.0.0/ucd/Unihan.zip
 # 리:䱘 https://www.kangxizidian.com/kangxi/1471.gif
 # 리:孋 https://www.kangxizidian.com/kangxi/0274.gif
 # 리:孷 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L1774
@@ -2802,6 +2811,7 @@
 # 일:浂 https://www.kangxizidian.com/kangxi/0623.gif
 # 일:釰 https://www.kangxizidian.com/kangxi/1297.gif
 # 일:鴩 https://simonwiles.net/projects/kangxi-zidian/
+# 일:𨓜 https://www.unicode.org/Public/18.0.0/ucd/Unihan.zip
 # 임:栠 https://www.kangxizidian.com/kangxi/0522.gif
 # 임:栣 https://www.kangxizidian.com/kangxi/0523.gif
 # 임:秹 https://www.kangxizidian.com/kangxi/0852.gif
@@ -3092,6 +3102,7 @@
 # 조:靻 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L11015
 # 조:駣 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L6339
 # 조:鮡 https://www.kangxizidian.com/kangxi/1469.gif
+# 조:鼌 https://www.unicode.org/Public/18.0.0/ucd/Unihan.zip
 # 족:踿 https://www.kangxizidian.com/kangxi/1230.gif
 # 존:橂 https://www.kangxizidian.com/kangxi/0552.gif
 # 존:燇 https://www.kangxizidian.com/kangxi/0682.gif
@@ -4291,7 +4302,7 @@
 가:癿:강희자전 풀이 · 송나라 때 지명 癿名에 쓰인 글자
 가:笴:
 가:糘:
-가:胢:
+가:胢:강희자전 풀이 · 무릎뼈를 뜻하는 䯊와 같은 글자
 가:腵:
 가:蚵:굴
 가:貑:강희자전 원문 · 貜也
@@ -27600,7 +27611,7 @@
 광:臩:광운 원문 · 驚走也
 광:軖:광운 원문 · 紡車也
 광:軭:유니한 영어 풀이 · (Cant.) to spoil, ruin
-광:輄:
+광:輄:강희자전 풀이 · 수레 밑에 가로로 대는 나무를 뜻하는 𨎩과 같은 글자
 광:逛:달리는 모양
 광:邼:광운 풀이 · 옛 중국 하동 문희의 마을 이름
 광:鄺:성 광
@@ -35088,7 +35099,7 @@
 궁:匑:공손할 궁
 궁:宆:강희자전 원문 · 經史通作穹，無書作宆者
 궁:焪:광운 풀이 · 마르다
-궁:熍:
+궁:熍:강희자전 풀이 · 굽거나 말리는 뜻의 焪와 같은 글자
 궁:㴦:유니한 영어 풀이 · (corrupted form of 涫) (interchangeable 盥) to wash hands, to wash, to boil
 궁:䓖:
 궁:䛪:유니한 영어 풀이 · loquacity, to inquire; to ask; to make inquiry
@@ -36740,13 +36751,13 @@
 규:蝰:유니한 영어 풀이 · Daboia siamensis, eastern Russell's viper
 규:袿:유니한 영어 풀이 · gown
 규:訆:광운 원문 · 大呼也
-규:蹞:
+규:蹞:강희자전 풀이 · 반걸음을 뜻하는 跬와 같은 글자
 규:郌:邽의 이체자, 邽의 훈음은 고을이름 규
 규:鄈:유니한 영어 풀이 · slippers, sandals; dance shoes
 규:鍨:강희자전 원문 · 兵也
 규:鍷:강희자전 원문 · 鏟也
 규:頄:유니한 영어 풀이 · cheekbone
-규:鬶:
+규:鬶:鬹의 간체자 · 세 발과 손잡이가 달린 솥
 규:鬹:광운 원문 · 三足釜有柄也
 규:黊:광운 원문 · 鮮黃色
 규:鼼:유니한 영어 풀이 · (Cant.) curving upwards
@@ -41005,7 +41016,7 @@
 기:槣:강희자전 원문 · 以箸取物也
 기:樭:
 기:檱:棋의 이체자, 棋의 훈음은 바둑 기
-기:櫀:
+기:櫀:강희자전 풀이 · 棊(바둑 기)와 같은 글자
 기:渏:
 기:溰:강희자전 원문 · 凒凒，霜雪也
 기:濝:강희자전 풀이 · 물줄기 이름
@@ -54035,7 +54046,7 @@
 닉:搦:유니한 영어 풀이 · grasp, seize, take in hand
 닉:嫟:유니한 영어 풀이 · intimate; close relation
 닉:糑:강희자전 풀이 · 쌀가루 등으로 만든 떡
-닉:嬺:
+닉:嬺:강희자전 풀이 · 조용한 모양을 뜻하는 嫟와 같은 글자
 닉:愵:광운 원문 · 憂皃
 닉:搻:
 닉:氼:유니한 영어 풀이 · to sink; to drown to be given over to
@@ -66203,7 +66214,7 @@
 동:氭:유니한 영어 풀이 · (obsolete; see 氡) radon
 동:浵:강희자전 풀이 · 물줄기 이름
 동:炵:불꽃 동
-동:燑:
+동:燑:강희자전 풀이 · 烔(뜨거울 동)과 같은 글자
 동:犝:강희자전 원문 · 無角牛也
 동:狪:강희자전 풀이 · 돼지와 닮은 전설 속 짐승인 狪狪에 쓰이는 글자
 동:眮:강희자전 원문 · 目眶也
@@ -75465,7 +75476,7 @@
 리:鯬:강희자전 풀이 · 물고기 이름
 리:麶:
 리:㒿:유니한 영어 풀이 · a kind of turban used in ancient time
-리:㛤:
+리:㛤:孋의 간체자 · 중국의 옛 나라 이름
 리:㤦:유니한 영어 풀이 · mournful; melancholy; distressed; grieved; sad
 리:㥎:유니한 영어 풀이 · (abbreviated form) to resent; to hate, to neglect; negligent, joy; delight; gratification
 리:㦒:유니한 영어 풀이 · to deceived, loquacious
@@ -205425,7 +205436,7 @@
 일:䒤:풀 이름
 일:䭿:유니한 영어 풀이 · a swift horse, to summon; to ask; to solicit; to request; to seek for
 일:䳀:유니한 영어 풀이 · the cuckoo, a kind of pigeon, a kind of water bird
-일:𨓜:
+일:𨓜:逸의 이체자 · 달아날 일, 편안할 일
 일가:一家:
 일가:一價:
 일가:一架:
@@ -232106,7 +232117,7 @@
 조:鮡:강희자전 풀이 · 물고기 이름
 조:鰷:피라미 조
 조:麆:
-조:鼌:
+조:鼌:鼂의 간체자 · 아침 조
 조:㒛:유니한 영어 풀이 · to stand alone; independent
 조:㓮:雕와 같은 글자, 雕의 훈음은 독수리 조
 조:㕚:爪의 옛 글자, 爪의 훈음은 손톱 조
