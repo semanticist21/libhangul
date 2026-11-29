@@ -84,6 +84,23 @@
 # Korean historical glosses use Jajeon Seogyo (1909) and Jaryu Juseok (1856).
 # https://encykorea.aks.ac.kr/Article/E0048073
 # https://encykorea.aks.ac.kr/Article/E0047894
+# Additional Korean historical glosses are read from the original scans.
+# 운:員 자전석요 https://www.krm.or.kr/data/frbr/ffr/TD022/jajeonseokyo/066.jpg
+# 냥:娘 자류주석 https://www.krm.or.kr/data/frbr/ffr/TD022/jaryujuseok/1031.jpg
+# 휴:墮 자류주석 https://www.krm.or.kr/data/frbr/ffr/TD022/jaryujuseok/2050.jpg
+# 연:咽 자전석요 https://www.krm.or.kr/data/frbr/ffr/TD022/jajeonseokyo/065.jpg
+# 리:驪 자전석요 https://www.krm.or.kr/data/frbr/ffr/TD022/jajeonseokyo/435.jpg
+# 즙:輯 자전석요 https://www.krm.or.kr/data/frbr/ffr/TD022/jajeonseokyo/384.jpg
+# 잡:閘 자전석요 https://www.krm.or.kr/data/frbr/ffr/TD022/jajeonseokyo/407.jpg
+# 퇴:椎 훈몽자회 https://www.krm.or.kr/data/frbr/ffr/TD022/hunmongjahoe/256.jpg
+# 회:濊 자전석요 https://www.krm.or.kr/data/frbr/ffr/TD022/jajeonseokyo/199.jpg
+# 면:娩 훈몽자회 https://www.krm.or.kr/data/frbr/ffr/TD022/hunmongjahoe/216.jpg
+# 롱:龐 자전석요 https://www.krm.or.kr/data/frbr/ffr/TD022/jajeonseokyo/462.jpg
+# 가:瘕 자전석요 https://www.krm.or.kr/data/frbr/ffr/TD022/jajeonseokyo/236.jpg
+# 각:榷 자전석요 https://www.krm.or.kr/data/frbr/ffr/TD022/jajeonseokyo/167.jpg
+# 각:骼 훈몽자회 https://www.krm.or.kr/data/frbr/ffr/TD022/hunmongjahoe/206.jpg
+# 간:暕 자전석요 https://www.krm.or.kr/data/frbr/ffr/TD022/jajeonseokyo/153.jpg
+# 간:皯 자전석요 https://www.krm.or.kr/data/frbr/ffr/TD022/jajeonseokyo/240.jpg
 # The variant forms 墯 and 趓 were checked against the Kangxi Zidian and the
 # Dictionary of Chinese Character Variants of Taiwan's Ministry of Education.
 # https://ctext.org/dictionary.pl?char=%E5%A2%AF&if=gb&remap=gb
@@ -162,7 +179,7 @@
 가:仮:假의 略字
 가:傢:세간 가
 가:咖:커피차 가, 커피의 음차로 쓰는자 가
-가:瘕:
+가:瘕:적병 가
 가:耞:도리깨 가
 가:宊:家와 同字
 가:椵:
@@ -2172,8 +2189,8 @@
 각:恪:삼갈 각, 공경할 각
 각:殼:껍질 각
 각:慤:삼갈 각, 정성 각
-각:榷:
-각:骼:
+각:榷:이익을 독차지할 각
+각:骼:뼈 각
 각:桷:서까래 각
 각:礭:
 각:搉:칠 각
@@ -2696,7 +2713,7 @@
 간:瞯:
 간:㵎:
 간:趕:
-간:暕:
+간:暕:흐린 아침에 날 밝을 간
 간:盰:
 간:覸:
 간:顅:
@@ -2728,7 +2745,7 @@
 간:檊:
 간:癇:
 간:癷:
-간:皯:
+간:皯:얼굴 기미 간
 간:硍:돌 소리
 간:礀:
 간:筸:
@@ -45490,7 +45507,7 @@
 냉훈품:冷燻品:
 냑:蹃:
 냑:逽:
-냥:娘:
+냥:娘:소녀 냥
 냥:孃:
 냥쯔관:娘子關:
 너도양지꽃:너도陽地꽃:
@@ -69909,7 +69926,7 @@
 롯드분쇄기:롯드粉碎機:
 롱:弄:희롱할 롱
 롱:籠:대그릇 롱
-롱:龐:
+롱:龐:충실할 롱
 롱:聾:귀머거리 롱
 롱:壟:언덕 롱
 롱:瓏:환할
@@ -71275,7 +71292,7 @@
 리:履:신 리, 밟을 리
 리:裏:속 리
 리:梨:태나무 리, 배 리
-리:驪:
+리:驪:검은 말 리
 리:罹:근심 리, 만날 리
 리:裡:裏와 同字, 옷속 리
 리:籬:울타리 리
@@ -76857,7 +76874,7 @@
 면:綿:이어질 면, 솜 면
 면:冕:면류관 면
 면:沔:물 흐를 면
-면:娩:
+면:娩:낳을 면
 면:緬:가는 실 면, 아득할 면
 면:眄:애꾸눈 면, 곁눈질할 면
 면:麵:麪과 同字, 밀가루 면
@@ -166044,7 +166061,7 @@
 연:燕:제비 연, 편안할 연, 잔치 연, 나라이름 연
 연:沿:물 따라 내려갈 연, 좇을 연
 연:鉛:납 연, 분 연
-연:咽:
+연:咽:목구멍 연
 연:衍:성할 연, 넓을 연, 물이 넘칠 연, 상자 연, 아름다울 연, 흐를 연
 연:捐:버릴 연, 병들어 죽을 연
 연:硯:벼루 연, 돌 연
@@ -182607,7 +182624,7 @@
 운:䨶:
 운:䫟:
 운:䲰:
-운:員:
+운:員:더할 운
 운각:雲脚:
 운각:雲刻:
 운각:韻脚:
@@ -209766,7 +209783,7 @@
 잠회:潛晦:
 잠획:潛劃:
 잡:雜:섞일 잡, 잡될 잡
-잡:閘:
+잡:閘:수문 잡
 잡:襍:雜의 本字
 잡:磼:산 높을 잡
 잡:霅:
@@ -238718,7 +238735,7 @@
 즘:怎:
 즘신:點心:
 즘즉:潛寂:
-즙:輯:
+즙:輯:모을 즙
 즙:汁:즙 즙, 진액 즙
 즙:葺:기울 즙, 지붕일 즙
 즙:楫:노 즙, 돛대 즙
@@ -270623,7 +270640,7 @@
 통후:通侯:
 통훈대부:通訓大夫:
 퇴:退:물러갈 퇴, 겸양할 퇴, 물리칠 퇴
-퇴:椎:
+퇴:椎:망치 퇴
 퇴:頹:기울어질 퇴, 사나운 바람 퇴, 쇠할 퇴, 무너질 퇴, 대머리 퇴
 퇴:堆:흙무더기 퇴 놓을 퇴, 언덕 퇴
 퇴:槌:몽둥이 퇴, 너스레 퇴, 누에시렁 퇴, 던질 퇴
@@ -298544,7 +298561,7 @@
 회:廻:돌 회, 돌아올 회
 회:檜:노송나무 회
 회:膾:회 회, 회칠 회
-회:濊:
+회:濊:깊고 넓을 회
 회:晦:그믐 회
 회:徊:노닐 회, 배회할 회
 회:誨:가르칠 회
@@ -301521,7 +301538,7 @@
 휭:遤:
 휴:休:쉴 휴
 휴:携:끌 휴, 가질 휴, 떠날 휴, 나눌 휴, 연속할 휴
-휴:墮:
+휴:墮:무너질 휴
 휴:烋:경사로울 휴, 아름다울 휴
 휴:虧:이지러질 휴
 휴:畦:밭두둑 휴
