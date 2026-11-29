@@ -7,33 +7,47 @@ import sys
 
 
 folder = Path(__file__).resolve().parent
-wiki = {}
-revision_url = re.compile(
-    r"https://(?:(?:ko|en|ja|zh|fr)\.wiktionary\.org|ko\.wikisource\.org)"
-    r"/w/index\.php\?oldid=[0-9]+"
+sources = (
+    (
+        "wiki-glosses.tsv",
+        re.compile(
+            r"https://(?:(?:ko|en|ja|zh|fr)\.wiktionary\.org|ko\.wikisource\.org)"
+            r"/w/index\.php\?oldid=[0-9]+"
+        ),
+    ),
+    (
+        "nikl-glosses.tsv",
+        re.compile(r"https://opendict\.korean\.go\.kr/dictionary/view\?sense_no=[0-9]+"),
+    ),
 )
-for line in (folder / "wiki-glosses.tsv").read_text(encoding="utf-8").splitlines():
-    if not line or line.startswith("#"):
-        continue
-    reading, hanja, gloss, source_url = line.split("\t")
-    key = (reading, hanja)
-    if (
-        key in wiki
-        or len(reading) != 1
-        or not "가" <= reading <= "힣"
-        or len(hanja) != 1
-        or not gloss.strip()
-        or any(mark in gloss for mark in ":|")
-        or not revision_url.fullmatch(source_url)
-    ):
-        raise ValueError(f"Invalid gloss record: {line}")
-    wiki[key] = (gloss, source_url)
+glosses = {}
+for filename, allowed_url in sources:
+    for line in (folder / filename).read_text(encoding="utf-8").splitlines():
+        if not line or line.startswith("#"):
+            continue
+        reading, hanja, gloss, source_url = line.split("\t")
+        key = (reading, hanja)
+        if (
+            key in glosses
+            or len(reading) != 1
+            or not "가" <= reading <= "힣"
+            or len(hanja) != 1
+            or not gloss.strip()
+            or any(mark in gloss for mark in ":|")
+            or not allowed_url.fullmatch(source_url)
+        ):
+            raise ValueError(f"Invalid gloss record in {filename}: {line}")
+        glosses[key] = (gloss, source_url, filename)
 
 notices = [
     "# Additional Korean glosses adapted from Wiktionary and Wikisource contributors.\n",
     "# Extracted and normalized from the explicit Korean gloss and reading fields.\n",
     "# Wiki glosses are licensed under CC BY-SA 4.0.\n",
     "# https://creativecommons.org/licenses/by-sa/4.0/\n",
+    "# Additional Korean glosses adapted from the National Institute of Korean Language (국립국어원), 우리말샘.\n",
+    "# Shortened from the definitions at the cited entry URLs.\n",
+    "# NIKL glosses are licensed under CC BY-SA 2.0 KR.\n",
+    "# https://creativecommons.org/licenses/by-sa/2.0/kr/\n",
 ]
 rows = []
 matched = set()
@@ -41,10 +55,12 @@ for line in (folder / "hanja.txt").read_text(encoding="utf-8").splitlines(keepen
     if line.strip() and not line.startswith("#"):
         reading, hanja, existing = line.removesuffix("\n").split(":", 2)
         key = (reading, hanja)
-        if key in wiki:
+        if key in glosses:
             matched.add(key)
-            gloss, source_url = wiki[key]
+            gloss, source_url, filename = glosses[key]
             if existing:
+                if filename == "nikl-glosses.tsv":
+                    raise ValueError(f"NIKL gloss has an existing definition: {key}")
                 gloss += f", {existing}"
             line = f"{reading}:{hanja}:{gloss}\n"
             if len(line.encode("utf-8")) > 511:
@@ -52,6 +68,6 @@ for line in (folder / "hanja.txt").read_text(encoding="utf-8").splitlines(keepen
             notices.append(f"# {reading}:{hanja} {source_url}\n")
     rows.append(line)
 
-if wiki.keys() - matched:
-    raise ValueError(f"Glosses lack dictionary candidates: {sorted(wiki.keys() - matched)}")
+if glosses.keys() - matched:
+    raise ValueError(f"Glosses lack dictionary candidates: {sorted(glosses.keys() - matched)}")
 sys.stdout.buffer.write("".join(notices + rows).encode("utf-8"))
