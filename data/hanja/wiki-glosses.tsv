@@ -1,741 +1,1692 @@
-# Korean character glosses adapted from Korean Wiktionary contributors.
+# Korean glosses adapted from Wiktionary and Wikisource contributors.
 # License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
-# Dump: https://dumps.wikimedia.org/kowiktionary/20261101/kowiktionary-20261101-pages-articles.xml.bz2
-# SHA-256: 5e8917aed662ba436f3cddec4c22dd7f2195fba0a8553e5b5e530e2824acc546
-# Explicit readings and glosses from 한자풀이 were matched to existing entries
-# without a gloss or with only a variant description. Ambiguous and unknown meanings were omitted.
-# Columns: reading, character, gloss, oldid (https://ko.wiktionary.org/w/index.php?oldid=OLDID).
-가	価	값 가	4393689
-가	尜	팽이 가	3890350
-가	徦	거짓, 이르다 가	3891821
-가	椵	나무 이름 가	4012022
-가	豭	수퇘지 가	4481972
-각	㔖	음역자 각	4050471
-각	㕁	물리치다 각	4052576
-각	腳	다리 각	4052486
-각	茖	달래 각	3905081
-각	覚	깨닫다 각	3998476
-갈	㐓	까치 갈	4004365
-감	佄	즐기다 감	3882447
-감	减	덜 감	3955823
-감	泔	뜨물 감	3897856
-감	监	살피다 감	4393543
-감	鹸	소금기 감	4040700
-감	鹼	소금기 감	4040697
-강	㭎	강고 강	4039844
-강	奋	바닷물못 강	3888898
-강	犅	수소 강	4481975
-개	丯	풀이 자라 산란하다 개	3881341
-개	乢	덮다 개	3881583
-개	开	열다 개	4392401
-거	举	들다 거	4393601
-거	佢	그 거	3882598
-거	姖	단정하다 거	3889152
-거	怇	업신여기다 거	3892062
-거	櫸	느티나무 거	4040221
-거	欅	느티나무 거	4040219
-거	虡	종을 거는 틀 거	4484592
-거	襷	멜빵 거	4039503
-검	俭	검소하다 검	3882909
-검	倹	검소하다 검	3883048
-겁	㤼	겁내다 겁	4026981
-겁	极	길마 겁	3970032
-격	㐿	치다 격	4004381
-격	䴗	때까치 격	4039860
-격	击	치다 격	4485954
-격	墼	날벽돌 격	3400025
-견	㭴	떡갈나무 견	4039726
-경	䌹	끌어 죄다 경	4039847
-경	囧	빛나다 경	4393218
-경	氫	수소 경	3897488
-고	泒	옛 물이름 고	3897854
-곡	嚳	고하다 곡	3887281
-곡	硲	산골짜기 곡	3901728
-곡	髷	고수머리 곡	4040242
-곤	滚	흐르다 곤	4047477
-곤	髠	머리깎을 곤	3911917
-골	㒴	나다 골	4004407
-공	巩	굳다 공	3890695
-공	愩	젠 체하다, 심란하다 공	3892569
-과	㐄	걷다 과	4049630
-과	过	지나다 과	3908308
-관	惯	익숙하다 관	3892403
-관	观	보다 관	3906360
-광	広	넓다 광	4390292
-괴	坏	무너지다 괴	4032200
-괴	块	덩어리 괴	3569476
-괴	壊	무너질 괴	4032163
-괴	巜	큰 도랑 괴	3890613
-괵	掴	치다 괵	4039709
-괵	摑	치다 괵	4039708
-교	䴔	해오라기 교	4039855
-교	侨	더부살이 교	4040231
-교	搅	흔들다 교	4039711
-교	撹	흔들다 교	4039713
-교	教	가르치다 교	4026766
-교	桥	다리 교	3896424
-구	㐀	언덕 구	4049624
-구	丠	언덕 구	3881159
-구	乆	오래다 구	3881460
-구	伛	구부리다 구	3882356
-구	倶	함께 구	4392466
-구	区	구분하다 구	4392418
-구	惧	두려워하다 구	4040246
-구	旧	옛 구	4390309
-구	瓯	사발 구	3900161
-구	粂	묵은 쌀 구	4040691
-구	讴	노래 구	4039650
-구	躯	몸 구	4040199
-구	鴎	갈매기 구	4039526
-구	鸥	갈매기 구	4039527
-군	军	군사 군	4392412
-군	羣	무리 군	3903801
-궁	㑋	작은 모양 궁	4004388
-궁	䓖	궁궁이 궁	4039851
-권	権	권세 권	4005978
-궐	橛	말뚝 궐	3896779
-궐	蟨	쥐 궐	3414411
-궤	凧	연 궤	4039467
-궤	溃	흩어지다 궤	3898570
-규	䂓	법 규	4004437
-규	窥	엿보다 규	4040183
-근	嫤	여자 글자 근	3889268
-금	惍	이하다 금	3892369
-금	钅	쇠 금	4010864
-급	彶	급히 갈 급	3501329
-기	暨	미칠 기	3895404
-기	気	기운 기	4393296
-기	﨑	산길이 험하다 기	3940099
-날	䖧	벌레가 쏘다 날	4004443
-남	㭷	짧은 털 남	4004429
-남	遖	찬미 남	4039627
-납	妠	살찌다 납	3889090
-납	鈉	메 납	4484408
-낭	嚢	주머니 낭	4390671
-녈	圼	막다 녈	4393237
-녈	夨	머리 기울다 녈	4390581
-녈	篞	중피리 녈	3902776
-농	侬	나 농	3882713
-농	辳	농사 농	3908282
-놔	雫	물방울 놔	4039464
-뇌	悩	번뇌하다 뇌	3892288
-니	倷	너 니	3883047
-니	坭	진흙 니	3887884
-니	妮	계집종 니	3889104
-니	屔	웅덩이 니	3890460
-니	抳	가리키다 니	3893341
-니	旎	깃발 펄럭이는 모양 니	3894909
-니	狔	바람에 너풀거리다 니	3899767
-니	秜	돌벼 니	4027957
-니	胒	살찌다 니	3904192
-니	苨	우거지다, 잔대 니	3905046
-니	蚭	그리마 니	3905596
-니	跜	꿈틀거리다 니	3907828
-니	迡	가깝다 니	3908442
-니	鈮	니오븀 니	3909584
-니	馜	진한 향기 니	4394543
-단	単	홑 단	4390101
-단	団	둥글다 단	4390302
-답	龘	용 가는 모양 답	3912337
-당	凼	저수지 당	3884323
-당	钂	창 당	3909811
-대	㐲	새 이름 대	4004375
-대	亣	크다 대	3881839
-대	帯	띠 대	4392469
-대	贷	빌릴 대	4393659
-덕	徳	덕 덕	3891868
-도	导	이끌다 도	3890056
-도	釖	칼 도	3909546
-도	﨩	섬 도	3940100
-돌	怢	잊다 돌	3892102
-동	动	움직일 동	3401581
-동	砼	콘크리트 동	4039456
-두	阧	가파르다 두	3910158
-등	䲢	쑤기미 등	4039865
-란	鑭	금채 란	3909803
-란	韊	동개 란	3911005
-람	㑣	투미하다 람	4004394
-량	両	둘 량	3996337
-려	丽	곱다 려	4393150
-려	侣	짝 려	3882709
-력	皪	흰 모양 력	4039403
-력	砳	돌소리 력	3901652
-력	鬲	솥 력	4390409
-련	恋	사모하다 련	3892186
-련	链	쇠사슬 련	3967373
-렬	䴕	딱따구리 렬	4039853
-령	䰱	신 이름, 용 령	4004449
-령	䴒	할미새 령	4004452
-령	砱	돌구멍 령	3901634
-령	龗	용 령	3912336
-례	礼	예도 례	4002113
-록	梺	산기슭 록	3896464
-록	緑	푸르다 록	3903357
-롱	胧	흐릿하다 롱	4039370
-뢰	頼	의뢰할 뢰	3997150
-룡	竜	용 룡	4390447
-룡	龙	용 룡	4390445
-루	㒍	지치다 루	4004403
-루	䁖	보다 루	4039823
-류	㐬	깃발 류	4390192
-류	刘	죽이다, 성 류	3884488
-류	畱	머무를 류	3900531
-륜	仑	생각하다 륜	3882105
-륵	竻	대뿌리 륵	3902552
-릉	夌	언덕 릉	3888260
-릉	绫	비단 릉	3903618
-리	鋰	리튬 리	3909670
-리	鸝	꾀꼬리 리	3912091
-린	厸	이웃 린	4393275
-마	㐃	망치 마	4004359
-마	㐷	욕하다 마	4004379
-마	䗫	두꺼비 마	4039522
-마	码	마노, 야드 마	3901606
-마	蟆	두꺼비 마	4482144
-만	弯	굽다, 당기다 만	4039359
-만	晚	늦을 만	3991752
-만	満	차다 만	3996313
-망	䍏	그물 망	4004441
-망	奀	여위다, 파리하다 망	4031856
-망	朢	보름달 망	3895786
-망	盳	쳐다보다 망	3901222
-망	罓	그물 망	4032223
-매	卖	팔다 매	3885538
-매	売	팔다 매	3995889
-매	毎	매양 매	4392434
-맥	衇	맥 맥	3905786
-맥	麦	보리 맥	4482129
-멱	糹	가는 실 멱	3902953
-멱	纟	가는 실 멱	3903522
-멱	覔	찾을 멱	3906282
-면	㒙	낮은 모양 면	4004404
-명	凕	쌀쌀하다 명	3884198
-몽	㒱	꿈 몽	4004405
-몽	夣	꿈 몽	4026782
-묘	嫹	예쁘다 묘	3889271
-무	䱕	라브루스, 움직이는 물고기 무	4050387
-무	仫	소수민족의 이름 무	3882218
-무	婺	별 이름 무	3889238
-무	幠	속일 무	3890902
-묵	黙	묵묵하다 묵	3912239
-미	㳽	물 넓을 미	4004433
-미	躾	가르치다 미	4039193
-밀	嘧	피리미딘 밀	3887229
-밀	宻	빽빽하다 밀	3889811
-밀	峚	산 이름 밀	3890571
-밀	櫁	침향 밀	3896852
-밀	蔤	연근 밀	3905400
-박	圤	흙덩이 박	4039685
-박	懪	답답할 박	4390650
-발	䥽	낫 발	4039820
-발	抜	빼다 발	3893295
-방	㑂	헤매다 방	4004383
-배	碚	땅 이름 배	3901740
-백	竡	헥토리터 백	3902494
-범	凢	무릇 범	3884228
-범	凣	무릇 범	3884229
-범	釩	떨치다 범	3909564
-법	佱	법 법	3882609
-법	灋	법 법	4060025
-벽	䴙	논병아리 벽	4039869
-변	変	변하다 변	4390507
-변	辺	가 변	3908292
-별	暼	해지다 별	3895444
-별	蟞	개미 별	3905719
-병	䨻	우렛소리 병	4050695
-병	并	아우르다 병	3668843
-병	鈵	굳다 병	3909589
-병	餅	떡 병	4039689
-병	饼	떡 병	4039688
-보	宝	보배 보	3889641
-보	歩	걷다 보	4393189
-보	辅	도울 보	3908171
-복	鳪	꿩 복	3912052
-본	呠	꾸짖다 본	3886801
-봉	鳯	봉황새 봉	3912053
-부	䓨	물동이 부	4039870
-부	峊	언덕 부	4049656
-부	緮	비단 부	3903401
-분	豶	불깐 돼지 분	4482145
-불	仏	부처 불	3882102
-불	巿	슬갑 불	4047116
-불	甶	귀신 머리 불	4392697
-붕	堋	묻다 붕	3888029
-붕	蹦	뛰다 붕	3907889
-붕	鬅	머리 흐트러지다 붕	3911924
-비	㔈	자를 비	4045359
-비	糒	건량 비	3401806
-비	费	쓸 비	3907612
-비	飞	날다 비	4390401
-빈	宾	손 빈	3889818
-빈	滨	물가 빈	3898642
-빈	顮	분개하다 빈	3911224
-빙	仌	얼음 빙	4100815
-사	䴓	동고비 사	4039849
-사	丝	실 사	4394090
-사	亊	일 사	3881677
-사	亖	넷 사	4050489
-사	耜	보습 사	3400250
-사	虵	뱀 사	3905580
-산	产	낳다 산	4390550
-산	產	낳다 산	4390552
-삼	䅟	쭉정이 이삭 삼	4039858
-삼	弎	셋 삼	3891416
-상	丄	위 상	4050485
-상	丧	죽다 상	3881202
-상	仩	올리다 상	3882216
-상	伤	상하다 상	3537961
-상	尚	오히려 상	4049247
-서	叙	펼 서	3886185
-서	緒	실마리 서	3997630
-서	鼡	쥐 서	3912290
-선	癣	옴 선	4039569
-설	乴	꼬집다 설	3881630
-설	禼	사람 이름 설	3902085
-설	艝	썰매 설	4039482
-설	説	말씀 설	4005889
-설	说	말씀 설	3403912
-설	轌	썰매 설	3908108
-성	声	소리 성	4390569
-성	瑆	옥빛 성	3900107
-세	丗	세상 세	3659280
-소	巣	새집 소	3890628
-소	掻	긁다 소	4039670
-소	焼	불사를 소	3406326
-소	璅	옥돌 소	3900131
-속	属	이을 속	4392844
-속	続	잇다 속	3903281
-송	㧐	곧게 세우다 송	4039805
-쇄	晒	쬐다 쇄	3895289
-수	収	거두다 수	4393261
-수	嶲	종족 이름 수, 종족 이름 쉬, 고을 이름 전, 제비 휴 수	3890605
-수	扌	손 수	3970722
-수	数	셈 수	4390143
-수	痩	야윌 수	3900678
-수	竖	더벅머리 수	3902475
-수	苬	지초 수	3905048
-수	雠	원수 수	3910631
-수	鮂	버들치 수	3912000
-숙	㑉	펴지 않다 숙	4004387
-술	絉	끈 술	3903166
-습	㒊	수다스럽다 습	4004402
-습	习	익히다 습	4393126
-승	乗	탈 승	4004019
-승	枡	되 승	4039507
-승	桝	되 승	4039508
-승	縄	노끈 승	3998073
-승	蝿	파리 승	4482012
-시	弒	윗사람 죽일 시	3659294
-시	徥	슬슬 걸을 시	3413105
-시	礻	보이다 시	3901822
-시	莳	모종 내다 시	4039680
-식	飠	밥, 먹다 식	3911444
-식	饣	밥, 먹다 식	3911548
-신	䯂	많다, 뭇 말이 가는 모양 신	4004448
-실	实	열매 실	4390255
-실	実	열매 실	4390254
-심	㔤	힘쓰다 심	4004411
-심	㣺	마음 심	4004421
-심	堔	땅 이름 심	3888030
-쌍	双	쌍 쌍	3885935
-쌍	﨎	쌍 쌍	3940098
-아	哑	벙어리 아	4039532
-아	唖	벙어리 아	4039530
-아	襾	덮다 아	4390366
-아	讶	의심하다 아	4039699
-악	悪	악하다 악	4027234
-악	谔	곧은 말하다 악	4039717
-악	鳄	악어 악	4039724
-안	鞌	안장 안	3910994
-알	劜	굳세다 알	4393147
-알	齾	이 빠질 알	3912330
-암	颔	끄덕이다 암	4039719
-압	圧	누르다 압	4393130
-앙	雵	흰 구름 피어나다 앙	3910717
-애	皑	희다 애	3901076
-애	霭	아지랑이 애	3910858
-앵	樱	앵두 앵	4391911
-앵	鹦	앵무새 앵	4482136
-야	乛	구결자 야	3534740
-약	薬	약 약	3905452
-양	昜	볕 양	4393240
-양	饟	건량 양	3399234
-억	亿	억 억	4393606
-억	嶷	높을 억	3413907
-억	忆	생각하다 억	3891982
-얼	乻	땅 이름 얼	3881635
-얼	糱	누룩 얼	3902950
-얼	臲	위태하다 얼	3904689
-얼	鎳	니켈 얼	3909741
-엄	䶮	고명하다 엄	4039850
-엄	严	엄하다 엄	3881183
-업	䲜	물고기 성할 업	4050368
-업	业	업 업	4390186
-에	殪	쓰러질 에	3413912
-여	与	주다 여	3881081
-역	阈	문지방 역	4063064
-역	駅	역말 역	4482039
-연	揅	갈다 연	3966666
-연	研	갈 연	4008282
-열	湼	개흙 열	3898560
-열	热	덥다 열	4393666
-염	乵	나아가다 염	3881631
-염	偣	깨끗하다 염	3883141
-염	灔	얼굴이 곱다, 탐스럽다 염	4052737
-염	灧	출렁거리다 염	4052736
-염	盐	소금 염	4039682
-염	艷	예쁘다 염	4052738
-염	豔	예쁘다 염	4052739
-염	阎	마을 염	4039639
-영	栄	영화롭다, 꽃 영	3998395
-영	頴	이삭 영	4039562
-영	颖	이삭 영	4039555
-예	瘞	묻을 예	3445276
-오	㐅	다섯 오	4004361
-오	乄	다섯 오	3881455
-오	呉	나라 이름 오	4485858
-온	媼	할미 온	3889248
-온	温	따뜻하다 온	3997600
-올	㐳	불안하다 올	4004376
-와	卧	누울 와	3885639
-와	迗	역천하다 와	4050373
-왕	㑌	절름발이 왕	4004389
-왕	尣	절름발이 왕	4032208
-왕	徃	갈 왕	4393626
-요	㑃	헤매다 요	4004384
-요	么	작다 요	3881462
-용	㐯	쓰다 용	4004373
-우	俁	크다 우	3882755
-우	牜	소 우	3899545
-우	邮	우편 우	3909124
-울	欝	답답할 울	4392394
-울	灪	큰물 울	3898899
-원	㤪	원망할 원	4004423
-원	円	둥글다 원	4390536
-원	逺	멀 원	3908802
-월	㞽	산 이름 월	4004416
-월	戉	도끼, 별이름 월	4389904
-월	粵	말 내킬 월	3902890
-위	伟	크다 위	3882361
-위	伪	거짓 위	3882386
-위	偽	거짓 위	3883166
-위	囲	에워싸다 위	4393195
-위	為	하다 위	4393551
-위	緭	비단 위	3903400
-위	苇	갈대 위	4039537
-위	韦	가죽 위	4480779
-유	㐡	나약하다 유	4004367
-유	㐵	선비 유	4004377
-유	丣	닭, 토끼 유	3881170
-유	喻	깨우칠 유	3399912
-유	桵	참나무 유	4039472
-유	鈾	우라늄 유	3909591
-유	銪	유로퓸 유	3909650
-육	㥔	두근거리다 육	4004425
-육	宍	고기 육	3889558
-육	蒮	부추 육	3905340
-은	㕶	대답할 은	4010914
-은	㙬	지경 은	4010915
-은	㡥	쌀 은	4010902
-은	㤙	은혜 은	4032381
-은	㦩	슬퍼할 은	4010906
-은	㴈	찌꺼기 은	4010919
-은	㶏	강 이름 은	4010828
-은	㹜	개가 싸울 은	4011097
-은	㹞	으르렁거릴 은	4011099
-은	䅰	풀 이름 은	4010833
-은	䇵	악기 이름 은	4010912
-은	䌥	꿰맬 은	4032255
-은	䖐	범의 소리 은	4011102
-은	䖜	두 호랑이 싸우는 소리 은	4011104
-은	䨸	구름 모양 은	4010920
-은	䭡	초대할 은	4032257
-은	䴦	짐승 이름 은	4011095
-은	嗯	대답할 은	4010754
-은	峾	물 맴도는 모양 은	4010829
-은	嶾	산 높을 은	4010784
-은	懚	기댈 은	4010791
-은	摁	누를 은	4010781
-은	斦	모탕 은	4010783
-은	檃	도지개 은	4010758
-은	檭	은행나무 은	4010764
-은	櫽	바로잡을 은	4010868
-은	泿	물가 은	4010761
-은	濦	강 이름 은	4010766
-은	犾	개가 싸울 은	4011098
-은	猌	개 성낼 은	4010841
-은	瘾	두드러기 은	4010782
-은	磤	우렛소리 은	4010790
-은	蒑	풀빛 푸른 은	4010765
-은	蒽	풀 이름 은	4677516
-은	蘟	나물 이름 은	4010763
-은	訚	온화할 은	4010812
-은	讔	수수께끼 은	4010830
-은	银	은, 은빛, 빛날 은	4010890
-은	隐	숨을 은	4010889
-은	隠	숨을 은	4010757
-을	釔	이트륨 을	3909545
-음	侌	그늘 음	4485952
-음	荫	그늘 음	4039542
-음	飲	마시다 음	3451876
-응	応	응하다 응	4393684
-의	义	옳다 의	4389899
-의	冝	마땅할 의	3884045
-의	蚁	개미 의	3905589
-의	銥	이리듐 의	3909648
-의	鐿	이테르븀 의	3909779
-이	㑆	게으르다 이	4004386
-이	㕥	써 이	4004413
-이	㠯	써 이	4049901
-이	㯩	털 장식 이	4004430
-이	㰘	나무 이름 이	4004431
-이	乁	흐르다 이	3881452
-이	坨	땅 이름 이	3887880
-이	尒	너 이	3404391
-이	弍	두 이	3891415
-이	珆	옥돌 이	3899980
-인	䲟	빨판상어 인	4039859
-인	囙	인하다 인	4393200
-인	牣	찰 인	3409587
-인	銦	인듐 인	3909649
-일	壱	한, 갖은한, 혼돈 일	3888225
-일	弌	하나 일	3891414
-일	轶	앞지르다 일	4039512
-일	镒	무게 이름 일	4390672
-입	圦	수문 입	4039720
-자	姊	손위 누이 자	4393527
-작	㑅	짓다 작	4004385
-작	䦃	괭이 작	4039825
-잡	嘁	탄식하다, 부끄러워하다 잡	3887213
-잡	帀	두를 잡	3890755
-장	丬	널조각 장	3881213
-장	仧	길다 장	3404386
-장	场	마당 장	4393238
-장	将	장수, 장차 장	4392850
-장	蔵	감출 장	3947563
-장	酱	장 장	4039663
-장	醤	장 장	4039665
-장	长	길다 장	4390166
-장	駔	준마 장	3911651
-재	㒲	재물 재	4004406
-재	㦲	어조사 재	4004426
-재	扗	있다 재	4393155
-쟁	争	다투다 쟁	4392480
-쟁	掁	닿다 쟁	3893693
-저	仾	낮다 저	3966672
-저	伫	우두커니 서다 저	3882388
-적	㒀	거리낌 없다 적	4004400
-적	㣙	걷는 모양 적	4004419
-적	积	쌓다 적	3902207
-전	䏝	저민 고기 전	4039813
-전	专	오로지 전	4390305
-전	伝	전하다 전	4393266
-전	氊	모전 전	3897357
-전	緾	얽히다 전	3903414
-전	転	구르다 전	4006330
-절	㑜	새기다 절	4004392
-절	㔾	병부 절	4032336
-절	节	마디 절	3904891
-점	垫	빠지다 점	3887904
-점	渐	점점 점	3898453
-점	蛅	쐐기 점	3905598
-접	㑙	천한 사람 접	4004391
-정	净	깨끗할 정	4103897
-정	徎	질러갈 정	3891772
-정	盯	똑바로 보다 정	3901206
-정	郑	정나라, 성 정	3909155
-정	静	고요할 정	4392478
-제	㐧	차례 제	4004368
-제	㑪	무리 제	4004395
-제	䃅	흑석 제	4039857
-제	侪	무리 제	3882712
-제	厗	당제석 제	3885752
-제	挤	밀칠 제	3401634
-제	穄	검은 기장 제	4027955
-제	齐	가지런하다 제	3965420
-조	碉	돌집 조	4039022
-주	咒	빌 주	3886895
-주	昼	낮 주	4390516
-주	踌	머뭇거리다 주	4039487
-주	躕	머뭇거리다 주	4039494
-죽	鬻	죽 죽	3911945
-준	㑺	준걸 준	4004399
-준	踳	뒤섞이다 준	3907881
-중	㐺	무리 중	4004380
-중	众	무리 중	3882328
-증	証	증명하다 증	3997233
-지	䶵	피리 지	4004453
-지	埊	땅 지	3887921
-진	侭	다하다 진	3882715
-진	尽	다하다 진	3404208
-진	真	참 진	4392462
-진	进	나아가다 진	4392408
-진	鎮	진압할 진	3438506
-진	陈	베풀다 진	3989522
-질	㑵	미워하다 질	4004397
-집	亼	삼합 집	3501321
-집	执	잡다 집	3893131
-집	雦	모으다 집	3501362
-집	雧	모으다 집	3501366
-징	㠞	까치 콩 징	4004417
-차	佌	작다 차	3882454
-찬	饡	국말이 찬	3911547
-창	㒉	실심하다 창	4004401
-채	虿	전갈 채	3905588
-책	拺	붙들다 책	3893519
-척	踢	찰 척	3985197
-천	忏	뉘우치다 천	3891995
-철	铁	쇠 철	3909840
-첨	㐁	핥다 첨	4004357
-첨	㑒	다 첨	4393185
-첨	佥	여러, 모두 첨	4393186
-첨	籡	대나무 첨	3966663
-첩	倿	첩 첩	3883059
-첩	畳	거듭, 겹쳐질 첩	4007901
-청	䴖	푸른 백로 청	4039856
-청	厅	관청 청	4393547
-체	䗖	무지개 체	4039861
-체	䴘	논병아리 체	4039862
-초	㤘	고집 세다 초	4039817
-촉	烛	촛불 촉	4039730
-촌	籿	데시미터 촌	3902844
-총	㹅	다 총	4004434
-총	丛	모이다 총	3881142
-추	㑇	영리하다 추	4039840
-추	㑳	고용되다 추	4040204
-추	䝙	이리 추	4039854
-추	貙	이리 추	4040206
-추	雏	병아리 추	4039574
-추	鬏	쪽 추	3911926
-축	㗤	부끄러워하다 축	4004414
-축	丒	소 축	3533981
-춘	䲠	삼치 춘	4039864
-출	㑁	짧다 출	4004382
-충	㤝	가슴이 두근거리다 충	4004422
-측	侧	곁 측	3882711
-측	昃	기울 측	4032411
-측	昗	해 기울다 측	3966664
-측	汄	물굽이 측	3897645
-치	值	값 치	3883053
-치	炽	성하다 치	4039547
-치	齿	이 치	4010816
-칙	则	법 칙	3884489
-침	伔	맞히다 침	3882327
-칩	漐	땀나다 칩	3898696
-칩	蛰	숨다 칩	3905620
-칩	釞	쇠그릇 칩	3909555
-타	吒	꾸짖을 타	3401250
-탁	乇	부탁하다 탁	4393154
-탁	伲	너 탁	3882405
-탁	桌	높을 탁	3990239
-탕	簜	왕대 탕	3902793
-태	孡	아이 배다 태	3889361
-태	态	모습 태	4390509
-탱	牚	버팀목 탱	3899532
-토	釷	토륨 토	3909567
-톨	㐋	음역자 톨	4004363
-퇴	䨺	구름 모양 퇴	4004446
-퇴	頽	무너질 퇴	3534733
-투	闘	싸우다, 싸움 투	4039520
-투	鬬	만날 투	3911940
-투	鬭	싸우다, 싸움 투	4052742
-틈	闯	엿보다 틈	4039964
-파	豝	암퇘지 파	4386627
-팔	朳	고무래 팔	3895934
-팔	汃	물결 치는 소리 팔	3897644
-팔	釟	쇠불리다 팔	3909556
-팽	㑟	거짓 팽	4004393
-편	匾	얇다 편	3885305
-편	貵	재물 늘다 편	3907424
-평	駍	수레 소리 평	3911640
-표	蔈	능소화 표	3905385
-표	闝	날래다 표	3910118
-피	氕	프로튬 피	4050350
-학	学	배우다 학	4389888
-학	疟	학질 학	3900590
-학	翯	함치르르할 학	3409845
-학	谑	희롱하다 학	4040191
-함	㘎	으르렁거리다 함	4039863
-함	壏	석비레 함	3888170
-함	晗	날새다 함	3895292
-함	梒	앵두 함	3896436
-함	槛	우리 함	3896657
-함	浛	잠기다 함	3898167
-함	淊	흙탕 함	3898321
-함	糮	범벅 함	3902949
-함	舰	싸움배 함	3904826
-함	蜬	작은 소라 함	3905651
-함	蜭	쐐기 함	3905652
-함	顄	턱 함	3911183
-함	魽	조개 함	3911999
-해	氦	헬륨 해	4050353
-해	谐	화하다 해	4039704
-향	乡	시골 향	3534741
-헌	献	드리다 헌	3899836
-험	险	험할 험	4393181
-험	険	험하다 험	4393183
-험	験	시험하다 험	3911670
-험	验	시험할 험	3911743
-현	县	고을 현	4040203
-현	顕	나타나다, 밝다 현	4040704
-혈	㐖	나라 이름 혈	4004366
-혈	緳	띠 혈	3903405
-협	埉	물가 협	3887920
-협	筴	낄 협, 점대 책 협	3971931
-협	荚	꼬투리 협	4040227
-협	铗	집게 협	4040238
-형	㐩	술독 형	4004369
-혜	憓	사랑하다 혜	3892664
-호	戸	집, 지게 호	4480835
-호	皡	밝을 호	3415236
-혼	㛰	결혼할 혼	4004415
-홍	魟	고기 살찌다 홍	3911997
-화	华	빛나다 화	4390181
-화	哗	떠들썩하다 화	4039669
-화	枠	벚나무 화	4039427
-화	柇	관머리 화	3896185
-화	画	그림 화	4390517
-확	扩	넓힐 확	3893138
-확	拡	넓히다 확	3893494
-환	歓	기쁠 환	4003755
-환	烉	불꽃 환	3899034
-환	逭	꾀하다 환	3908750
-활	阔	넓다 활	4040288
-회	㑹	모으다 회	4392827
-회	会	모으다 회	4392826
-회	桧	전나무 회	4039706
-회	絵	그림 회	4025939
-획	窢	역풍 불다 획	3902444
-획	获	얻다 획	3905171
-획	謢	성내다 획	3906894
-횡	吰	종소리 횡	3886739
-횡	嚝	종소리 횡	3887277
-횡	竑	재다 횡	3902474
-횡	鋐	그릇 횡	4039911
-횡	鑅	종소리 횡	3909786
-효	効	본받다 효	4032405
-효	暁	새벽 효	3531481
-효	髐	백골 모양 효	3911777
-후	吽	짖다 후	3886775
-후	洉	적시다 후	3898001
-후	糇	건량 후	3902927
-후	骺	뼈끝 후	3911776
-후	鮜	메기 후	3912007
-훈	勋	공 훈	3885018
-훈	勲	공 훈	3885133
-훈	晕	무리 훈	3895291
-훈	矄	눈 침침하다 훈	3901446
-훈	荤	매운채소 훈	3905136
-훈	蔒	향풀 훈	3905390
-훤	昍	밝다 훤	3895118
-훤	禤	성씨 훤	3966673
-휘	㧑	찢다 휘	4039834
-휴	攜	이끌 휴	3946515
-흉	㐫	흉하다 흉	4004371
-흑	黒	검다 흑	4009455
-흔	䜣	기뻐하다 흔	4039831
-희	煕	빛날 희	4481712
-희	牺	희생 희	4039579
-희	犠	희생 희	4039628
-힐	恄	두려워하다 힐	3892183
-힐	欯	기뻐하다 힐	3896916
+# Korean, Japanese and Chinese Wiktionary data were checked against
+# their Wikimedia 20261101 pages-articles dumps: https://dumps.wikimedia.org/
+# English/French Wiktionary Korean sections and Hunmong Jahoe on Wikisource
+# were checked against the individual revisions pointed to below.
+# Columns: reading, character, gloss, permanent source URL.
+가	㗎	음역자 가	https://en.wiktionary.org/w/index.php?oldid=91214198
+가	䯊	무릎뼈 가	https://ja.wiktionary.org/w/index.php?oldid=2033014
+가	䶗	깨물 가	https://en.wiktionary.org/w/index.php?oldid=91538381
+가	価	값 가	https://ko.wiktionary.org/w/index.php?oldid=4393689
+가	尜	팽이 가	https://ko.wiktionary.org/w/index.php?oldid=3890350
+가	徦	거짓, 이르다 가	https://ko.wiktionary.org/w/index.php?oldid=3891821
+가	斚	옥잔 가	https://ko.wiktionary.org/w/index.php?oldid=4101213
+가	椵	나무 이름 가	https://ko.wiktionary.org/w/index.php?oldid=4012022
+가	瘸	팔다리 병 가	https://ja.wiktionary.org/w/index.php?oldid=2124654
+가	笴	화살대 가	https://en.wiktionary.org/w/index.php?oldid=92201288
+가	腵	창자에 생긴 병 가	https://en.wiktionary.org/w/index.php?oldid=91664558
+가	豭	수퇘지 가	https://ko.wiktionary.org/w/index.php?oldid=4481972
+가	魺	복어 가	https://ko.wikisource.org/w/index.php?oldid=430864
+각	㔖	음역자 각	https://ko.wiktionary.org/w/index.php?oldid=4050471
+각	㕁	물리치다 각	https://ko.wiktionary.org/w/index.php?oldid=4052576
+각	胳	겨드랑이 각	https://ko.wikisource.org/w/index.php?oldid=430867
+각	腳	다리 각	https://ko.wiktionary.org/w/index.php?oldid=4052486
+각	茖	달래 각	https://ko.wiktionary.org/w/index.php?oldid=3905081
+각	覚	깨닫다 각	https://ko.wiktionary.org/w/index.php?oldid=3998476
+각	隺	고상할 각	https://ja.wiktionary.org/w/index.php?oldid=2337531
+간	檊	산뽕나무 간	https://en.wiktionary.org/w/index.php?oldid=92200851
+간	筸	땅 이름 간	https://en.wiktionary.org/w/index.php?oldid=92201297
+간	簳	조릿대 간	https://en.wiktionary.org/w/index.php?oldid=92201312
+갈	㐓	까치 갈	https://ko.wiktionary.org/w/index.php?oldid=4004365
+갈	㓞	짧게 썰 갈	https://en.wiktionary.org/w/index.php?oldid=90802131
+갈	暍	더위 먹을 갈	https://ja.wiktionary.org/w/index.php?oldid=2162568
+감	䀍	그릇 감	https://ja.wiktionary.org/w/index.php?oldid=2096176
+감	佄	즐기다 감	https://ko.wiktionary.org/w/index.php?oldid=3882447
+감	减	덜 감	https://ko.wiktionary.org/w/index.php?oldid=3955823
+감	泔	뜨물 감	https://ko.wiktionary.org/w/index.php?oldid=3897856
+감	淦	물 스며들 감	https://ja.wiktionary.org/w/index.php?oldid=2182354
+감	监	살피다 감	https://ko.wiktionary.org/w/index.php?oldid=4393543
+감	砍	벨 감	https://ja.wiktionary.org/w/index.php?oldid=2037733
+감	鹸	소금기 감	https://ko.wiktionary.org/w/index.php?oldid=4040700
+감	鹼	소금기 감	https://ko.wiktionary.org/w/index.php?oldid=4040697
+갑	瞌	졸음 올 갑	https://ja.wiktionary.org/w/index.php?oldid=2191183
+갓	㖙	음역자 갓	https://en.wiktionary.org/w/index.php?oldid=83861758
+강	㔔	음역자 강	https://ko.wiktionary.org/w/index.php?oldid=4004409
+강	㭎	강고 강	https://ko.wiktionary.org/w/index.php?oldid=4039844
+강	勥	핍박할 강	https://ja.wiktionary.org/w/index.php?oldid=2173560
+강	奋	바닷물못 강	https://ko.wiktionary.org/w/index.php?oldid=3888898
+강	悾	정성 강	https://ja.wiktionary.org/w/index.php?oldid=2275752
+강	犅	수소 강	https://ko.wiktionary.org/w/index.php?oldid=4481975
+강	玒	옥 이름 강	https://ja.wiktionary.org/w/index.php?oldid=2090813
+강	蜣	쇠똥구리 강	https://ko.wikisource.org/w/index.php?oldid=430865
+강	鎠	굳셀 강	https://en.wiktionary.org/w/index.php?oldid=87580342
+개	㑘	착할 개	https://en.wiktionary.org/w/index.php?oldid=87571010
+개	丯	풀이 자라 산란하다 개	https://ko.wiktionary.org/w/index.php?oldid=3881341
+개	乢	덮다 개	https://ko.wiktionary.org/w/index.php?oldid=3881583
+개	开	열다 개	https://ko.wiktionary.org/w/index.php?oldid=4392401
+개	稭	짚고갱이 개	https://ja.wiktionary.org/w/index.php?oldid=2273682
+개	鈣	칼슘 개	https://ja.wiktionary.org/w/index.php?oldid=2033047
+거	举	들다 거	https://ko.wiktionary.org/w/index.php?oldid=4393601
+거	佢	그 거	https://ko.wiktionary.org/w/index.php?oldid=3882598
+거	姖	단정하다 거	https://ko.wiktionary.org/w/index.php?oldid=3889152
+거	岠	큰 산 거	https://en.wiktionary.org/w/index.php?oldid=82075815
+거	怇	업신여기다 거	https://ko.wiktionary.org/w/index.php?oldid=3892062
+거	櫸	느티나무 거	https://ko.wiktionary.org/w/index.php?oldid=4040221
+거	欅	느티나무 거	https://ko.wiktionary.org/w/index.php?oldid=4040219
+거	舉	들 거	https://ko.wiktionary.org/w/index.php?oldid=4393599
+거	虡	종을 거는 틀 거	https://ko.wiktionary.org/w/index.php?oldid=4484592
+거	襷	멜빵 거	https://ko.wiktionary.org/w/index.php?oldid=4039503
+거	阹	우리 거	https://ja.wiktionary.org/w/index.php?oldid=2312650
+거	鱋	가자미 거	https://ja.wiktionary.org/w/index.php?oldid=2090796
+건	䇂	허물 건	https://ja.wiktionary.org/w/index.php?oldid=2197569
+건	䢖	세울 건	https://en.wiktionary.org/w/index.php?oldid=87582673
+걸	搩	멜 걸	https://ja.wiktionary.org/w/index.php?oldid=2153074
+검	俭	검소하다 검	https://ko.wiktionary.org/w/index.php?oldid=3882909
+검	倹	검소하다 검	https://ko.wiktionary.org/w/index.php?oldid=3883048
+검	臉	뺨 검	https://en.wiktionary.org/w/index.php?oldid=95768368
+겁	㤼	겁내다 겁	https://ko.wiktionary.org/w/index.php?oldid=4026981
+겁	㥘	겁낼 겁	https://ja.wiktionary.org/w/index.php?oldid=2077971
+겁	㾀	병약할 겁	https://en.wiktionary.org/w/index.php?oldid=95772391
+겁	极	길마 겁	https://ko.wiktionary.org/w/index.php?oldid=3970032
+격	㐿	치다 격	https://ko.wiktionary.org/w/index.php?oldid=4004381
+격	㦴	싸울 격	https://en.wiktionary.org/w/index.php?oldid=89623071
+격	㪾	사로잡을 격	https://en.wiktionary.org/w/index.php?oldid=89623099
+격	䴗	때까치 격	https://ko.wiktionary.org/w/index.php?oldid=4039860
+격	击	치다 격	https://ko.wiktionary.org/w/index.php?oldid=4485954
+격	墼	날벽돌 격	https://ko.wiktionary.org/w/index.php?oldid=3400025
+격	敋	칠 격	https://en.wiktionary.org/w/index.php?oldid=89565699
+격	郹	땅 이름 격	https://ja.wiktionary.org/w/index.php?oldid=2350654
+견	㭴	떡갈나무 견	https://ko.wiktionary.org/w/index.php?oldid=4039726
+견	䳌	두견이 견	https://ko.wikisource.org/w/index.php?oldid=430858
+견	䶬	용의 등 갈기 견	https://en.wiktionary.org/w/index.php?oldid=83799906
+견	詃	꾈 견	https://ja.wiktionary.org/w/index.php?oldid=2030623
+견	鄄	땅 이름 견	https://ja.wiktionary.org/w/index.php?oldid=2155543
+경	䌹	끌어 죄다 경	https://ko.wiktionary.org/w/index.php?oldid=4039847
+경	儝	기다릴 경	https://ja.wiktionary.org/w/index.php?oldid=2128693
+경	囧	빛나다 경	https://ko.wiktionary.org/w/index.php?oldid=4393218
+경	氫	수소 경	https://ko.wiktionary.org/w/index.php?oldid=3897488
+경	獍	맹수 이름 경	https://ja.wiktionary.org/w/index.php?oldid=2202528
+경	莄	풀줄기 경	https://ko.wikisource.org/w/index.php?oldid=430857
+경	郠	고을 이름 경	https://en.wiktionary.org/w/index.php?oldid=91664447
+경	骾	걸릴 경	https://ja.wiktionary.org/w/index.php?oldid=2033659
+계	㑧	두근거릴 계	https://en.wiktionary.org/w/index.php?oldid=87571034
+계	鍥	새길 계	https://ja.wiktionary.org/w/index.php?oldid=2171628
+계	齘	이 갈 계	https://ja.wiktionary.org/w/index.php?oldid=2034068
+고	㴌	물 이름 고	https://ja.wiktionary.org/w/index.php?oldid=2164543
+고	槔	두레박 고	https://en.wiktionary.org/w/index.php?oldid=92694315
+고	泒	옛 물이름 고	https://ko.wiktionary.org/w/index.php?oldid=3897854
+고	菇	쥐참외 고	https://ja.wiktionary.org/w/index.php?oldid=2035122
+고	蛄	땅강아지 고	https://ko.wikisource.org/w/index.php?oldid=430865
+고	褲	바지 고	https://en.wiktionary.org/w/index.php?oldid=95768530
+고	軱	큰 뼈 고	https://ja.wiktionary.org/w/index.php?oldid=2183577
+고	鋯	지르코늄 고	https://ja.wiktionary.org/w/index.php?oldid=2006223
+곡	嚳	고하다 곡	https://ko.wiktionary.org/w/index.php?oldid=3887281
+곡	硲	산골짜기 곡	https://ko.wiktionary.org/w/index.php?oldid=3901728
+곡	蛐	지렁이 곡	https://ko.wikisource.org/w/index.php?oldid=430865
+곡	髷	고수머리 곡	https://ko.wiktionary.org/w/index.php?oldid=4040242
+곤	滚	흐르다 곤	https://ko.wiktionary.org/w/index.php?oldid=4047477
+곤	睴	큰 눈 툭 불거질 곤	https://en.wiktionary.org/w/index.php?oldid=86565722
+곤	硱	돌 떨어질 곤	https://ja.wiktionary.org/w/index.php?oldid=2128531
+곤	髠	머리깎을 곤	https://ko.wiktionary.org/w/index.php?oldid=3911917
+골	㒴	나다 골	https://ko.wiktionary.org/w/index.php?oldid=4004407
+공	巩	굳다 공	https://ko.wiktionary.org/w/index.php?oldid=3890695
+공	愩	젠 체하다, 심란하다 공	https://ko.wiktionary.org/w/index.php?oldid=3892569
+공	鵼	새 이름 공	https://ja.wiktionary.org/w/index.php?oldid=2144550
+과	㐄	걷다 과	https://ko.wiktionary.org/w/index.php?oldid=4049630
+과	㚌	많을 과	https://ja.wiktionary.org/w/index.php?oldid=1978523
+과	袴	사타구니 과	https://en.wiktionary.org/w/index.php?oldid=92488025
+과	过	지나다 과	https://ko.wiktionary.org/w/index.php?oldid=3908308
+과	餜	떡 과	https://ja.wiktionary.org/w/index.php?oldid=2099227
+관	惯	익숙하다 관	https://ko.wiktionary.org/w/index.php?oldid=3892403
+관	毌	꿰뚫을 관	https://en.wiktionary.org/w/index.php?oldid=95450306
+관	观	보다 관	https://ko.wiktionary.org/w/index.php?oldid=3906360
+광	㹰	동물 광	https://ja.wiktionary.org/w/index.php?oldid=1520379
+광	広	넓다 광	https://ko.wiktionary.org/w/index.php?oldid=4390292
+광	炛	빛 광	https://en.wiktionary.org/w/index.php?oldid=87591570
+광	眶	눈자위 광	https://ja.wiktionary.org/w/index.php?oldid=2191535
+괴	坏	무너지다 괴	https://ko.wiktionary.org/w/index.php?oldid=4032200
+괴	块	덩어리 괴	https://ko.wiktionary.org/w/index.php?oldid=3569476
+괴	壊	무너질 괴	https://ko.wiktionary.org/w/index.php?oldid=4032163
+괴	巜	큰 도랑 괴	https://ko.wiktionary.org/w/index.php?oldid=3890613
+괴	旝	기 괴	https://ja.wiktionary.org/w/index.php?oldid=2290970
+괵	幗	여자의 모자 괵	https://ja.wiktionary.org/w/index.php?oldid=2032742
+괵	掴	치다 괵	https://ko.wiktionary.org/w/index.php?oldid=4039709
+괵	摑	치다 괵	https://ko.wiktionary.org/w/index.php?oldid=4039708
+괵	膕	오금 괵	https://ko.wikisource.org/w/index.php?oldid=430867
+괵	蟈	개구리 괵	https://ko.wikisource.org/w/index.php?oldid=430865
+교	䴔	해오라기 교	https://ko.wiktionary.org/w/index.php?oldid=4039855
+교	侨	더부살이 교	https://ko.wiktionary.org/w/index.php?oldid=4040231
+교	屫	짚신 교	https://en.wiktionary.org/w/index.php?oldid=71836055
+교	搅	흔들다 교	https://ko.wiktionary.org/w/index.php?oldid=4039711
+교	撹	흔들다 교	https://ko.wiktionary.org/w/index.php?oldid=4039713
+교	教	가르치다 교	https://ko.wiktionary.org/w/index.php?oldid=4026766
+교	桥	다리 교	https://ko.wiktionary.org/w/index.php?oldid=3896424
+교	橇	썰매 교	https://ko.wiktionary.org/w/index.php?oldid=4039481
+교	滘	땅 이름 교	https://ja.wiktionary.org/w/index.php?oldid=2146355
+교	漖	강 이름 교	https://ja.wiktionary.org/w/index.php?oldid=2171923
+교	趫	나무에 잘 오를 교	https://fr.wiktionary.org/w/index.php?oldid=40029134
+교	蹻	발돋움할 교	https://ja.wiktionary.org/w/index.php?oldid=2274188
+교	酵	삭힐 교	https://en.wiktionary.org/w/index.php?oldid=88127672
+교	骹	발회목 교	https://ko.wikisource.org/w/index.php?oldid=430867
+교	髜	높을 교	https://ja.wiktionary.org/w/index.php?oldid=2033675
+교	鵁	푸른 백로 교	https://en.wiktionary.org/w/index.php?oldid=87589027
+교	鷮	꿩 교	https://ja.wiktionary.org/w/index.php?oldid=2282023
+교	齩	깨물 교	https://ja.wiktionary.org/w/index.php?oldid=2034079
+구	㐀	언덕 구	https://ko.wiktionary.org/w/index.php?oldid=4049624
+구	㐜	원수 구	https://en.wiktionary.org/w/index.php?oldid=84364091
+구	㓂	도적 구	https://en.wiktionary.org/w/index.php?oldid=92057032
+구	丠	언덕 구	https://ko.wiktionary.org/w/index.php?oldid=3881159
+구	乆	오래다 구	https://ko.wiktionary.org/w/index.php?oldid=3881460
+구	伛	구부리다 구	https://ko.wiktionary.org/w/index.php?oldid=3882356
+구	倶	함께 구	https://ko.wiktionary.org/w/index.php?oldid=4392466
+구	冦	도둑 구	https://en.wiktionary.org/w/index.php?oldid=71792876
+구	区	구분하다 구	https://ko.wiktionary.org/w/index.php?oldid=4392418
+구	宼	도적 구	https://en.wiktionary.org/w/index.php?oldid=77712696
+구	寠	가난할 구	https://en.wiktionary.org/w/index.php?oldid=92200333
+구	忂	가는 모양 구	https://en.wiktionary.org/w/index.php?oldid=87578371
+구	惧	두려워하다 구	https://ko.wiktionary.org/w/index.php?oldid=4040246
+구	旧	옛 구	https://ko.wiktionary.org/w/index.php?oldid=4390309
+구	梂	도토리깍정이 구	https://ko.wikisource.org/w/index.php?oldid=430855
+구	瓯	사발 구	https://ko.wiktionary.org/w/index.php?oldid=3900161
+구	瞘	움펑눈 구	https://ja.wiktionary.org/w/index.php?oldid=2191228
+구	粂	묵은 쌀 구	https://ko.wiktionary.org/w/index.php?oldid=4040691
+구	臞	여윌 구	https://ko.wikisource.org/w/index.php?oldid=430867
+구	蔻	육두구 구	https://ja.wiktionary.org/w/index.php?oldid=2191234
+구	蠷	집게벌레 구	https://ko.wikisource.org/w/index.php?oldid=430865
+구	讴	노래 구	https://ko.wiktionary.org/w/index.php?oldid=4039650
+구	躯	몸 구	https://ko.wiktionary.org/w/index.php?oldid=4040199
+구	鴎	갈매기 구	https://ko.wiktionary.org/w/index.php?oldid=4039526
+구	鸥	갈매기 구	https://ko.wiktionary.org/w/index.php?oldid=4039527
+구	齨	노인의 이 구	https://ja.wiktionary.org/w/index.php?oldid=2034078
+국	䏱	몸 국	https://ja.wiktionary.org/w/index.php?oldid=2197567
+국	囯	나라 국	https://en.wiktionary.org/w/index.php?oldid=94652892
+국	囻	나라 국	https://en.wiktionary.org/w/index.php?oldid=87592215
+국	鵴	뻐꾸기 국	https://ko.wikisource.org/w/index.php?oldid=430858
+군	军	군사 군	https://ko.wiktionary.org/w/index.php?oldid=4392412
+군	羣	무리 군	https://ko.wiktionary.org/w/index.php?oldid=3903801
+궁	㑋	작은 모양 궁	https://ko.wiktionary.org/w/index.php?oldid=4004388
+궁	䓖	궁궁이 궁	https://ko.wiktionary.org/w/index.php?oldid=4039851
+권	䄅	제사 이름 권	https://ko.wiktionary.org/w/index.php?oldid=4004438
+권	権	권세 권	https://ko.wiktionary.org/w/index.php?oldid=4005978
+권	絭	멜빵 권	https://ja.wiktionary.org/w/index.php?oldid=2200165
+권	裷	버선 권	https://en.wiktionary.org/w/index.php?oldid=91730869
+권	鬳	솥 권	https://ja.wiktionary.org/w/index.php?oldid=2310530
+궐	橛	말뚝 궐	https://ko.wiktionary.org/w/index.php?oldid=3896779
+궐	氒	뿌리 궐	https://ja.wiktionary.org/w/index.php?oldid=2278994
+궐	蟨	쥐 궐	https://ko.wiktionary.org/w/index.php?oldid=3414411
+궤	凧	연 궤	https://ko.wiktionary.org/w/index.php?oldid=4039467
+궤	溃	흩어지다 궤	https://ko.wiktionary.org/w/index.php?oldid=3898570
+궤	鞼	무늬 있는 가죽 궤	https://ja.wiktionary.org/w/index.php?oldid=2358628
+귀	尯	고달플 귀	https://en.wiktionary.org/w/index.php?oldid=81447795
+규	䂓	법 규	https://ko.wiktionary.org/w/index.php?oldid=4004437
+규	䲅	복어 규	https://ja.wiktionary.org/w/index.php?oldid=2165529
+규	玌	옥 이름 규	https://ja.wiktionary.org/w/index.php?oldid=2090810
+규	窥	엿보다 규	https://ko.wiktionary.org/w/index.php?oldid=4040183
+균	碅	돌 위태할 균	https://ja.wiktionary.org/w/index.php?oldid=2128530
+균	麕	노루 균	https://ko.wikisource.org/w/index.php?oldid=430863
+극	㦸	창 극	https://en.wiktionary.org/w/index.php?oldid=92198164
+극	氪	크립톤 극	https://ja.wiktionary.org/w/index.php?oldid=2183287
+극	襋	옷깃 극	https://ja.wiktionary.org/w/index.php?oldid=2038808
+근	嫤	여자 글자 근	https://ko.wiktionary.org/w/index.php?oldid=3889268
+근	慬	근심할 근	https://en.wiktionary.org/w/index.php?oldid=92200489
+근	懄	근심할 근	https://en.wiktionary.org/w/index.php?oldid=89896118
+근	斳	미나리 근	https://en.wiktionary.org/w/index.php?oldid=92200638
+글	㐎	음역자 글	https://ko.wiktionary.org/w/index.php?oldid=4050472
+금	㕋	단단한 땅 금	https://en.wiktionary.org/w/index.php?oldid=90453254
+금	㾣	오한 날 금	https://en.wiktionary.org/w/index.php?oldid=90453433
+금	惍	이하다 금	https://ko.wiktionary.org/w/index.php?oldid=3892369
+금	钅	쇠 금	https://ko.wiktionary.org/w/index.php?oldid=4010864
+급	彶	급히 갈 급	https://ko.wiktionary.org/w/index.php?oldid=3501329
+긍	肎	즐길 긍	https://ja.wiktionary.org/w/index.php?oldid=2354439
+기	䢋	어조사 기	https://ko.wiktionary.org/w/index.php?oldid=4004445
+기	几	조짐 기	https://ko.wiktionary.org/w/index.php?oldid=4426307
+기	刉	끊을 기	https://ja.wiktionary.org/w/index.php?oldid=2353650
+기	岓	산 곁에 놓여 있는 돌 기	https://en.wiktionary.org/w/index.php?oldid=90081924
+기	暨	미칠 기	https://ko.wiktionary.org/w/index.php?oldid=3895404
+기	気	기운 기	https://ko.wiktionary.org/w/index.php?oldid=4393296
+기	猉	강아지 기	https://fr.wiktionary.org/w/index.php?oldid=40021971
+기	齮	깨물 기	https://ja.wiktionary.org/w/index.php?oldid=2034083
+기	﨑	산길이 험하다 기	https://ko.wiktionary.org/w/index.php?oldid=3940099
+길	䓀	도라지 길	https://ko.wikisource.org/w/index.php?oldid=430857
+끗	㖝	음역자 끗	https://en.wiktionary.org/w/index.php?oldid=95507495
+나	㑚	어찌 나	https://en.wiktionary.org/w/index.php?oldid=95766884
+날	䖧	벌레가 쏘다 날	https://ko.wiktionary.org/w/index.php?oldid=4004443
+남	㭷	짧은 털 남	https://ko.wiktionary.org/w/index.php?oldid=4004429
+남	婻	예쁠 남	https://ja.wiktionary.org/w/index.php?oldid=2122804
+남	罱	그물 어롱 남	https://ja.wiktionary.org/w/index.php?oldid=2034733
+남	遖	찬미 남	https://ko.wiktionary.org/w/index.php?oldid=4039627
+납	妠	살찌다 납	https://ko.wiktionary.org/w/index.php?oldid=3889090
+납	鈉	메 납	https://ko.wiktionary.org/w/index.php?oldid=4484408
+낭	嚢	주머니 낭	https://ko.wiktionary.org/w/index.php?oldid=4390671
+낭	齉	코막힐 낭	https://ja.wiktionary.org/w/index.php?oldid=2042041
+내	㭆	관등 내	https://en.wiktionary.org/w/index.php?oldid=78242069
+내	内	안 내	https://en.wiktionary.org/w/index.php?oldid=95839232
+냥	孃	아가씨 냥	https://en.wiktionary.org/w/index.php?oldid=87574691
+녈	圼	막다 녈	https://ko.wiktionary.org/w/index.php?oldid=4393237
+녈	夨	머리 기울다 녈	https://ko.wiktionary.org/w/index.php?oldid=4390581
+녈	篞	중피리 녈	https://ko.wiktionary.org/w/index.php?oldid=3902776
+녕	獰	모질 녕	https://en.wiktionary.org/w/index.php?oldid=92201069
+노	㺜	삽살개 노	https://ja.wiktionary.org/w/index.php?oldid=1999483
+농	侬	나 농	https://ko.wiktionary.org/w/index.php?oldid=3882713
+농	辳	농사 농	https://ko.wiktionary.org/w/index.php?oldid=3908282
+농	齈	콧물 농	https://ko.wikisource.org/w/index.php?oldid=430867
+놔	雫	물방울 놔	https://ko.wiktionary.org/w/index.php?oldid=4039464
+뇌	悩	번뇌하다 뇌	https://ko.wiktionary.org/w/index.php?oldid=3892288
+뇨	撓	어지러울 뇨	https://ja.wiktionary.org/w/index.php?oldid=2138265
+뇨	橈	굽을 뇨	https://ja.wiktionary.org/w/index.php?oldid=2036380
+니	倷	너 니	https://ko.wiktionary.org/w/index.php?oldid=3883047
+니	坭	진흙 니	https://ko.wiktionary.org/w/index.php?oldid=3887884
+니	妮	계집종 니	https://ko.wiktionary.org/w/index.php?oldid=3889104
+니	屔	웅덩이 니	https://ko.wiktionary.org/w/index.php?oldid=3890460
+니	抳	가리키다 니	https://ko.wiktionary.org/w/index.php?oldid=3893341
+니	旎	깃발 펄럭이는 모양 니	https://ko.wiktionary.org/w/index.php?oldid=3894909
+니	狔	바람에 너풀거리다 니	https://ko.wiktionary.org/w/index.php?oldid=3899767
+니	秜	돌벼 니	https://ko.wiktionary.org/w/index.php?oldid=4027957
+니	胒	살찌다 니	https://ko.wiktionary.org/w/index.php?oldid=3904192
+니	苨	우거지다, 잔대 니	https://ko.wiktionary.org/w/index.php?oldid=3905046
+니	蚭	그리마 니	https://ko.wiktionary.org/w/index.php?oldid=3905596
+니	跜	꿈틀거리다 니	https://ko.wiktionary.org/w/index.php?oldid=3907828
+니	迡	가깝다 니	https://ko.wiktionary.org/w/index.php?oldid=3908442
+니	鈮	니오븀 니	https://ko.wiktionary.org/w/index.php?oldid=3909584
+니	隬	땅 이름 니	https://en.wiktionary.org/w/index.php?oldid=87583069
+니	馜	진한 향기 니	https://ko.wiktionary.org/w/index.php?oldid=4394543
+단	単	홑 단	https://ko.wiktionary.org/w/index.php?oldid=4390101
+단	団	둥글다 단	https://ko.wiktionary.org/w/index.php?oldid=4390302
+단	毈	알 곯을 단	https://ja.wiktionary.org/w/index.php?oldid=2128703
+단	襢	웃통 벗을 단	https://en.wiktionary.org/w/index.php?oldid=92201708
+달	薘	질경이 달	https://ko.wikisource.org/w/index.php?oldid=430857
+담	惔	편안할 담	https://ja.wiktionary.org/w/index.php?oldid=2209670
+담	氮	질소 담	https://ja.wiktionary.org/w/index.php?oldid=2197862
+담	菼	물억새 담	https://ko.wikisource.org/w/index.php?oldid=430852
+담	藫	이끼 담	https://ko.wikisource.org/w/index.php?oldid=430852
+담	蟫	빈대좀 담	https://ko.wikisource.org/w/index.php?oldid=430865
+담	髧	늘어질 담	https://ja.wiktionary.org/w/index.php?oldid=2033682
+답	䓠	나물 이름 답	https://en.wiktionary.org/w/index.php?oldid=89618959
+답	龖	두 마리 용 답	https://ja.wiktionary.org/w/index.php?oldid=2186723
+답	龘	용 가는 모양 답	https://ko.wiktionary.org/w/index.php?oldid=3912337
+당	傏	당돌할 당	https://en.wiktionary.org/w/index.php?oldid=95423698
+당	凼	저수지 당	https://ko.wiktionary.org/w/index.php?oldid=3884323
+당	钂	창 당	https://ko.wiktionary.org/w/index.php?oldid=3909811
+대	㐲	새 이름 대	https://ko.wiktionary.org/w/index.php?oldid=4004375
+대	亣	크다 대	https://ko.wiktionary.org/w/index.php?oldid=3881839
+대	嬯	미련스러울 대	https://ja.wiktionary.org/w/index.php?oldid=2139675
+대	帯	띠 대	https://ko.wiktionary.org/w/index.php?oldid=4392469
+대	籉	삿갓 대	https://ja.wiktionary.org/w/index.php?oldid=2128699
+대	贷	빌릴 대	https://ko.wiktionary.org/w/index.php?oldid=4393659
+대	隶	미칠 대	https://ko.wiktionary.org/w/index.php?oldid=4390387
+덕	徳	덕 덕	https://ko.wiktionary.org/w/index.php?oldid=3891868
+도	导	이끌다 도	https://ko.wiktionary.org/w/index.php?oldid=3890056
+도	槝	섬 도	https://ja.wiktionary.org/w/index.php?oldid=2036337
+도	涛	물결 도	https://zh.wiktionary.org/w/index.php?oldid=7680791
+도	盗	도둑 도	https://ko.wikisource.org/w/index.php?oldid=430871
+도	衟	길 도	https://en.wiktionary.org/w/index.php?oldid=87591328
+도	釖	칼 도	https://ko.wiktionary.org/w/index.php?oldid=3909546
+도	魛	웅어 도	https://en.wiktionary.org/w/index.php?oldid=88623201
+도	﨩	섬 도	https://ko.wiktionary.org/w/index.php?oldid=3940100
+독	秃	대머리 독	https://ko.wikisource.org/w/index.php?oldid=430867
+돈	扽	움직일 돈	https://en.wiktionary.org/w/index.php?oldid=95767544
+돈	逇	거역할 돈	https://ja.wiktionary.org/w/index.php?oldid=2078017
+돈	魨	복어 돈	https://ko.wikisource.org/w/index.php?oldid=430864
+돌	怢	잊다 돌	https://ko.wiktionary.org/w/index.php?oldid=3892102
+돌	迌	교활한 모양 돌	https://ja.wiktionary.org/w/index.php?oldid=2160029
+돌	鍎	창 돌	https://en.wiktionary.org/w/index.php?oldid=91082481
+동	动	움직일 동	https://ko.wiktionary.org/w/index.php?oldid=3401581
+동	懂	심란할 동	https://en.wiktionary.org/w/index.php?oldid=95767516
+동	砼	콘크리트 동	https://ko.wiktionary.org/w/index.php?oldid=4039456
+동	衕	거리 동	https://ja.wiktionary.org/w/index.php?oldid=2163015
+동	迵	지날 동	https://ja.wiktionary.org/w/index.php?oldid=2038524
+두	殬	망가질 두	https://ja.wiktionary.org/w/index.php?oldid=2358057
+두	蠧	좀 두	https://ko.wikisource.org/w/index.php?oldid=430865
+두	阧	가파르다 두	https://ko.wiktionary.org/w/index.php?oldid=3910158
+둑	㪲	음역자 둑	https://en.wiktionary.org/w/index.php?oldid=82750932
+둔	䜳	음역자 둔	https://en.wiktionary.org/w/index.php?oldid=72128346
+둔	䤜	둔할 둔	https://en.wiktionary.org/w/index.php?oldid=91066768
+둘	㐈	음역자 둘	https://en.wiktionary.org/w/index.php?oldid=87570941
+둥	㪳	음역자 둥	https://en.wiktionary.org/w/index.php?oldid=87157159
+득	嘚	지껄일 득	https://en.wiktionary.org/w/index.php?oldid=87591383
+등	䲢	쑤기미 등	https://ko.wiktionary.org/w/index.php?oldid=4039865
+등	嬁	미녀의 모습 등	https://ja.wiktionary.org/w/index.php?oldid=2100359
+뜰	㐢	음역자 뜰	https://en.wiktionary.org/w/index.php?oldid=87570962
+라	㩡	흔들릴 라	https://en.wiktionary.org/w/index.php?oldid=92260770
+라	亽	구결자 라	https://ja.wiktionary.org/w/index.php?oldid=2078002
+라	罖	그물 라	https://en.wiktionary.org/w/index.php?oldid=87583203
+락	㓢	자를 락	https://en.wiktionary.org/w/index.php?oldid=89623444
+락	硌	산 위의 큰 바위 락	https://en.wiktionary.org/w/index.php?oldid=92201199
+란	亪	구결자 란	https://en.wiktionary.org/w/index.php?oldid=87586659
+란	讕	헐뜯을 란	https://ja.wiktionary.org/w/index.php?oldid=2038218
+란	鑭	금채 란	https://ko.wiktionary.org/w/index.php?oldid=3909803
+란	韊	동개 란	https://ko.wiktionary.org/w/index.php?oldid=3911005
+람	㑣	투미하다 람	https://ko.wiktionary.org/w/index.php?oldid=4004394
+람	囕	입에 넣을 람	https://ja.wiktionary.org/w/index.php?oldid=2107610
+랍	摺	끌 랍	https://ja.wiktionary.org/w/index.php?oldid=2035785
+랍	蝋	밀초 랍	https://ko.wiktionary.org/w/index.php?oldid=4039365
+량	両	둘 량	https://ko.wiktionary.org/w/index.php?oldid=3996337
+려	㑦	성낼 려	https://en.wiktionary.org/w/index.php?oldid=87571032
+려	㾔	종기 려	https://en.wiktionary.org/w/index.php?oldid=91147066
+려	丽	곱다 려	https://ko.wiktionary.org/w/index.php?oldid=4393150
+려	侣	짝 려	https://ko.wiktionary.org/w/index.php?oldid=3882709
+려	庐	농막집 려	https://en.wiktionary.org/w/index.php?oldid=91195056
+려	捛	스승 려	https://en.wiktionary.org/w/index.php?oldid=87581329
+려	棙	채 려	https://ja.wiktionary.org/w/index.php?oldid=2275763
+력	㔏	가를 력	https://en.wiktionary.org/w/index.php?oldid=91538472
+력	叻	싱가포르 력	https://ja.wiktionary.org/w/index.php?oldid=2172615
+력	壢	구덩이 력	https://ja.wiktionary.org/w/index.php?oldid=2170187
+력	歴	지날 력	https://ko.wiktionary.org/w/index.php?oldid=4390285
+력	皪	흰 모양 력	https://ko.wiktionary.org/w/index.php?oldid=4039403
+력	砳	돌소리 력	https://ko.wiktionary.org/w/index.php?oldid=3901652
+력	鎘	솥 력	https://ja.wiktionary.org/w/index.php?oldid=2033171
+력	鬲	솥 력	https://ko.wiktionary.org/w/index.php?oldid=4390409
+련	㝈	쌍둥이 련	https://ko.wikisource.org/w/index.php?oldid=430868
+련	娈	아름다울 련	https://ja.wiktionary.org/w/index.php?oldid=2301273
+련	孿	쌍둥이 련	https://en.wiktionary.org/w/index.php?oldid=95426604
+련	恋	사모하다 련	https://ko.wiktionary.org/w/index.php?oldid=3892186
+련	链	쇠사슬 련	https://ko.wiktionary.org/w/index.php?oldid=3967373
+렬	䴕	딱따구리 렬	https://ko.wiktionary.org/w/index.php?oldid=4039853
+렬	鴷	딱따구리 렬	https://ko.wikisource.org/w/index.php?oldid=430858
+렴	籢	경대 렴	https://en.wiktionary.org/w/index.php?oldid=71954088
+렴	籨	경대 렴	https://en.wiktionary.org/w/index.php?oldid=71954177
+렴	臁	정강이 렴	https://ko.wikisource.org/w/index.php?oldid=430867
+령	㱓	나이 령	https://en.wiktionary.org/w/index.php?oldid=84802836
+령	㾉	파리할 령	https://en.wiktionary.org/w/index.php?oldid=91143700
+령	䰱	신 이름, 용 령	https://ko.wiktionary.org/w/index.php?oldid=4004449
+령	䴒	할미새 령	https://ko.wiktionary.org/w/index.php?oldid=4004452
+령	刢	쪼갤 령	https://ja.wiktionary.org/w/index.php?oldid=2026874
+령	澪	물 이름 령	https://en.wiktionary.org/w/index.php?oldid=92162032
+령	砱	돌구멍 령	https://ko.wiktionary.org/w/index.php?oldid=3901634
+령	龗	용 령	https://ko.wiktionary.org/w/index.php?oldid=3912336
+례	礼	예도 례	https://ko.wiktionary.org/w/index.php?oldid=4002113
+로	㨓	닫을 로	https://en.wiktionary.org/w/index.php?oldid=89346659
+로	㿖	종기 로	https://en.wiktionary.org/w/index.php?oldid=91158248
+로	嘮	지껄일 로	https://ja.wiktionary.org/w/index.php?oldid=2129040
+로	磠	모래 로	https://en.wiktionary.org/w/index.php?oldid=87576865
+로	鏀	가마 로	https://en.wiktionary.org/w/index.php?oldid=87580477
+록	䎑	물 위로 날 록	https://en.wiktionary.org/w/index.php?oldid=91450821
+록	梺	산기슭 록	https://ko.wiktionary.org/w/index.php?oldid=3896464
+록	氯	염소 록	https://ja.wiktionary.org/w/index.php?oldid=2269291
+록	緑	푸르다 록	https://ko.wiktionary.org/w/index.php?oldid=3903357
+롱	㑝	어리석을 롱	https://en.wiktionary.org/w/index.php?oldid=87571017
+롱	滝	젖을 롱	https://en.wiktionary.org/w/index.php?oldid=93759885
+롱	胧	흐릿하다 롱	https://ko.wiktionary.org/w/index.php?oldid=4039370
+롱	鑨	갈 롱	https://ja.wiktionary.org/w/index.php?oldid=2033229
+뢰	㑍	버금 뢰	https://en.wiktionary.org/w/index.php?oldid=87571002
+뢰	洡	고을 이름 뢰	https://en.wiktionary.org/w/index.php?oldid=92200918
+뢰	畾	우레 뢰	https://ja.wiktionary.org/w/index.php?oldid=2146518
+뢰	頼	의뢰할 뢰	https://ko.wiktionary.org/w/index.php?oldid=3997150
+료	尦	다리 꼬일 료	https://en.wiktionary.org/w/index.php?oldid=71834894
+료	爳	구결자 료	https://ja.wiktionary.org/w/index.php?oldid=2291131
+료	鷯	굴뚝새 료	https://ko.wikisource.org/w/index.php?oldid=430858
+룡	竜	용 룡	https://ko.wiktionary.org/w/index.php?oldid=4390447
+룡	龙	용 룡	https://ko.wiktionary.org/w/index.php?oldid=4390445
+루	㒍	지치다 루	https://ko.wiktionary.org/w/index.php?oldid=4004403
+루	㟺	봉우리 루	https://en.wiktionary.org/w/index.php?oldid=78120434
+루	䁖	보다 루	https://ko.wiktionary.org/w/index.php?oldid=4039823
+류	㐬	깃발 류	https://ko.wiktionary.org/w/index.php?oldid=4390192
+류	刘	죽이다, 성 류	https://ko.wiktionary.org/w/index.php?oldid=3884488
+류	栁	버들 류	https://ko.wiktionary.org/w/index.php?oldid=4029211
+류	桺	버들 류	https://ko.wiktionary.org/w/index.php?oldid=4029212
+류	璢	유리 류	https://en.wiktionary.org/w/index.php?oldid=73569822
+류	畱	머무를 류	https://ko.wiktionary.org/w/index.php?oldid=3900531
+류	疁	씨 뿌릴 류	https://ja.wiktionary.org/w/index.php?oldid=2186047
+류	繆	어그러질 류	https://ja.wiktionary.org/w/index.php?oldid=2034671
+류	艈	배 흐를 류	https://en.wiktionary.org/w/index.php?oldid=87585890
+류	飀	바람 소리 류	https://ja.wiktionary.org/w/index.php?oldid=2131932
+류	飂	높이 부는 바람 류	https://ja.wiktionary.org/w/index.php?oldid=2131938
+류	騮	월따말 류	https://ja.wiktionary.org/w/index.php?oldid=2207989
+류	鸓	날다람쥐 류	https://zh.wiktionary.org/w/index.php?oldid=8509632
+륜	仑	생각하다 륜	https://ko.wiktionary.org/w/index.php?oldid=3882105
+률	傈	종족 이름 률	https://ja.wiktionary.org/w/index.php?oldid=2079015
+륭	瀜	물 깊을 륭	https://fr.wiktionary.org/w/index.php?oldid=40021193
+륵	竻	대뿌리 륵	https://ko.wiktionary.org/w/index.php?oldid=3902552
+름	㐭	곳집 름	https://en.wiktionary.org/w/index.php?oldid=92692124
+릉	䔖	마름 릉	https://ko.wikisource.org/w/index.php?oldid=430857
+릉	夌	언덕 릉	https://ko.wiktionary.org/w/index.php?oldid=3888260
+릉	绫	비단 릉	https://ko.wiktionary.org/w/index.php?oldid=3903618
+리	娌	동서 리	https://ko.wikisource.org/w/index.php?oldid=430868
+리	犂	밭 갈 리	https://ko.wiktionary.org/w/index.php?oldid=3400252
+리	鋰	리튬 리	https://ko.wiktionary.org/w/index.php?oldid=3909670
+리	鸝	꾀꼬리 리	https://ko.wiktionary.org/w/index.php?oldid=3912091
+리	𢻠	바를 리	https://ja.wiktionary.org/w/index.php?oldid=2273570
+린	厸	이웃 린	https://ko.wiktionary.org/w/index.php?oldid=4393275
+린	壣	채소밭 린	https://ja.wiktionary.org/w/index.php?oldid=2170191
+림	㵉	젖을 림	https://ja.wiktionary.org/w/index.php?oldid=2164545
+마	㐃	망치 마	https://ko.wiktionary.org/w/index.php?oldid=4004359
+마	㐷	욕하다 마	https://ko.wiktionary.org/w/index.php?oldid=4004379
+마	䗫	두꺼비 마	https://ko.wiktionary.org/w/index.php?oldid=4039522
+마	码	마노, 야드 마	https://ko.wiktionary.org/w/index.php?oldid=3901606
+마	蘑	마고 마	https://ja.wiktionary.org/w/index.php?oldid=2023248
+마	蟆	두꺼비 마	https://ko.wiktionary.org/w/index.php?oldid=4482144
+막	㠳	장막 막	https://en.wiktionary.org/w/index.php?oldid=78850638
+만	卐	만자 만	https://ja.wiktionary.org/w/index.php?oldid=1998218
+만	弯	굽다, 당기다 만	https://ko.wiktionary.org/w/index.php?oldid=4039359
+만	晚	늦을 만	https://ko.wiktionary.org/w/index.php?oldid=3991752
+만	満	차다 만	https://ko.wiktionary.org/w/index.php?oldid=3996313
+만	濷	넘칠 만	https://ja.wiktionary.org/w/index.php?oldid=2146350
+만	鄤	땅 이름 만	https://en.wiktionary.org/w/index.php?oldid=91723948
+말	㑻	건장한 모양 말	https://ja.wiktionary.org/w/index.php?oldid=2078998
+말	㭐	음역자 말	https://en.wiktionary.org/w/index.php?oldid=87572567
+말	昩	어둑어둑할 말	https://ja.wiktionary.org/w/index.php?oldid=2143598
+망	㤀	잊을 망	https://ko.wiktionary.org/w/index.php?oldid=4479544
+망	䍏	그물 망	https://ko.wiktionary.org/w/index.php?oldid=4004441
+망	䰶	망둥이 망	https://en.wiktionary.org/w/index.php?oldid=83862354
+망	奀	여위다, 파리하다 망	https://ko.wiktionary.org/w/index.php?oldid=4031856
+망	朢	보름달 망	https://ko.wiktionary.org/w/index.php?oldid=3895786
+망	牤	황소 망	https://ja.wiktionary.org/w/index.php?oldid=2148746
+망	盳	쳐다보다 망	https://ko.wiktionary.org/w/index.php?oldid=3901222
+망	罓	그물 망	https://ko.wiktionary.org/w/index.php?oldid=4032223
+매	卖	팔다 매	https://ko.wiktionary.org/w/index.php?oldid=3885538
+매	嘪	양의 소리 매	https://en.wiktionary.org/w/index.php?oldid=83798148
+매	売	팔다 매	https://ko.wiktionary.org/w/index.php?oldid=3995889
+매	毎	매양 매	https://ko.wiktionary.org/w/index.php?oldid=4392434
+맥	衇	맥 맥	https://ko.wiktionary.org/w/index.php?oldid=3905786
+맥	麦	보리 맥	https://ko.wiktionary.org/w/index.php?oldid=4482129
+맹	䖟	등에 맹	https://ko.wikisource.org/w/index.php?oldid=430865
+맹	莔	패모 맹	https://ja.wiktionary.org/w/index.php?oldid=2335979
+맹	錳	망간 맹	https://ja.wiktionary.org/w/index.php?oldid=2033144
+맹	黽	맹꽁이 맹	https://ko.wiktionary.org/w/index.php?oldid=4390425
+며	㢱	어미 며	https://ja.wiktionary.org/w/index.php?oldid=1931675
+며	厼	구결자 며	https://en.wiktionary.org/w/index.php?oldid=95423730
+멱	糹	가는 실 멱	https://ko.wiktionary.org/w/index.php?oldid=3902953
+멱	纟	가는 실 멱	https://ko.wiktionary.org/w/index.php?oldid=3903522
+멱	覔	찾을 멱	https://ko.wiktionary.org/w/index.php?oldid=3906282
+면	㒙	낮은 모양 면	https://ko.wiktionary.org/w/index.php?oldid=4004404
+면	丆	구결자 면	https://ko.wiktionary.org/w/index.php?oldid=4426444
+면	蝒	매미 면	https://en.wiktionary.org/w/index.php?oldid=92201646
+명	㗮	음역자 명	https://ja.wiktionary.org/w/index.php?oldid=2115848
+명	凕	쌀쌀하다 명	https://ko.wiktionary.org/w/index.php?oldid=3884198
+명	姳	좋을 명	https://ko.wiktionary.org/w/index.php?oldid=3889165
+모	㑄	업신여길 모	https://en.wiktionary.org/w/index.php?oldid=87570993
+모	栂	소나무 모	https://ja.wiktionary.org/w/index.php?oldid=2169341
+모	橅	법 모	https://ja.wiktionary.org/w/index.php?oldid=2143581
+모	蝐	대모 모	https://ko.wikisource.org/w/index.php?oldid=430865
+목	莯	풀 이름 목	https://en.wiktionary.org/w/index.php?oldid=84880008
+몰	朰	음역자 몰	https://en.wiktionary.org/w/index.php?oldid=87584616
+몽	㒱	꿈 몽	https://ko.wiktionary.org/w/index.php?oldid=4004405
+몽	夣	꿈 몽	https://ko.wiktionary.org/w/index.php?oldid=4026782
+몽	檬	레몬 몽	https://zh.wiktionary.org/w/index.php?oldid=9823236
+몽	溕	가랑비 몽	https://fr.wiktionary.org/w/index.php?oldid=40020807
+몽	靀	보슬비 몽	https://en.wiktionary.org/w/index.php?oldid=88801740
+몽	饛	그릇에 가득찬 모양 몽	https://en.wiktionary.org/w/index.php?oldid=88801753
+묘	㑤	예쁠 묘	https://en.wiktionary.org/w/index.php?oldid=84804007
+묘	嫹	예쁘다 묘	https://ko.wiktionary.org/w/index.php?oldid=3889271
+묘	畝	이랑 묘	https://en.wiktionary.org/w/index.php?oldid=92201115
+무	㱐	호반 무	https://en.wiktionary.org/w/index.php?oldid=79310197
+무	䱕	라브루스, 움직이는 물고기 무	https://ko.wiktionary.org/w/index.php?oldid=4050387
+무	仫	소수민족의 이름 무	https://ko.wiktionary.org/w/index.php?oldid=3882218
+무	婺	별 이름 무	https://ko.wiktionary.org/w/index.php?oldid=3889238
+무	幠	속일 무	https://ko.wiktionary.org/w/index.php?oldid=3890902
+무	橅	어루만질 무	https://ja.wiktionary.org/w/index.php?oldid=2143581
+묵	黙	묵묵하다 묵	https://ko.wiktionary.org/w/index.php?oldid=3912239
+문	彣	문채 문	https://ja.wiktionary.org/w/index.php?oldid=2105944
+물	昒	새벽 물	https://ja.wiktionary.org/w/index.php?oldid=2035942
+미	㳽	물 넓을 미	https://ko.wiktionary.org/w/index.php?oldid=4004433
+미	㴹	자맥질할 미	https://ko.wikisource.org/w/index.php?oldid=430871
+미	嶶	산 이름 미	https://en.wiktionary.org/w/index.php?oldid=87576711
+미	擟	산 이름 미	https://en.wiktionary.org/w/index.php?oldid=82075919
+미	瑂	옥돌 미	https://ja.wiktionary.org/w/index.php?oldid=2090547
+미	躾	가르치다 미	https://ko.wiktionary.org/w/index.php?oldid=4039193
+미	醾	탁주 미	https://en.wiktionary.org/w/index.php?oldid=91774406
+미	醿	탁주 미	https://en.wiktionary.org/w/index.php?oldid=91774454
+미	釄	탁주 미	https://en.wiktionary.org/w/index.php?oldid=91774475
+미	霺	이슬비 미	https://en.wiktionary.org/w/index.php?oldid=87583622
+미	麛	사슴 새끼 미	https://ko.wikisource.org/w/index.php?oldid=430863
+민	慜	총명할 민	https://en.wiktionary.org/w/index.php?oldid=89415730
+민	黾	힘쓸 민	https://ko.wiktionary.org/w/index.php?oldid=4482016
+밀	嘧	피리미딘 밀	https://ko.wiktionary.org/w/index.php?oldid=3887229
+밀	宻	빽빽하다 밀	https://ko.wiktionary.org/w/index.php?oldid=3889811
+밀	峚	산 이름 밀	https://ko.wiktionary.org/w/index.php?oldid=3890571
+밀	櫁	침향 밀	https://ko.wiktionary.org/w/index.php?oldid=3896852
+밀	蔤	연근 밀	https://ko.wiktionary.org/w/index.php?oldid=3905400
+밀	蠠	강잉할 밀	https://en.wiktionary.org/w/index.php?oldid=89392712
+박	䂍	무기 이름 박	https://en.wiktionary.org/w/index.php?oldid=82893132
+박	噗	뿜는 소리 박	https://ja.wiktionary.org/w/index.php?oldid=2146596
+박	圤	흙덩이 박	https://ko.wiktionary.org/w/index.php?oldid=4039685
+박	懪	답답할 박	https://ko.wiktionary.org/w/index.php?oldid=4390650
+박	敀	핍박할 박	https://en.wiktionary.org/w/index.php?oldid=92161394
+박	鑮	종 박	https://ja.wiktionary.org/w/index.php?oldid=2330351
+박	骲	뼈살촉 박	https://ja.wiktionary.org/w/index.php?oldid=2033652
+반	㭧	소반 반	https://en.wiktionary.org/w/index.php?oldid=78639113
+반	㮽	이을 반	https://en.wiktionary.org/w/index.php?oldid=78242033
+반	坢	편편할 반	https://en.wiktionary.org/w/index.php?oldid=83800406
+반	癍	어루러기 반	https://ja.wiktionary.org/w/index.php?oldid=2148747
+반	闆	문 안에서 볼 반	https://ja.wiktionary.org/w/index.php?oldid=2192071
+발	䥽	낫 발	https://ko.wiktionary.org/w/index.php?oldid=4039820
+발	孛	안색 변할 발	https://en.wiktionary.org/w/index.php?oldid=93586076
+발	抜	빼다 발	https://ko.wiktionary.org/w/index.php?oldid=3893295
+발	溌	뿌릴 발	https://ja.wiktionary.org/w/index.php?oldid=2101612
+발	馛	향기로울 발	https://ja.wiktionary.org/w/index.php?oldid=2190023
+방	㑂	헤매다 방	https://ko.wiktionary.org/w/index.php?oldid=4004383
+방	䏾	비 퍼부을 방	https://ja.wiktionary.org/w/index.php?oldid=1846667
+방	庬	두터울 방	https://en.wiktionary.org/w/index.php?oldid=85030990
+방	髈	쌍배 방	https://ja.wiktionary.org/w/index.php?oldid=2033666
+배	㶔	물결 일 배	https://ja.wiktionary.org/w/index.php?oldid=2128696
+배	碚	땅 이름 배	https://ko.wiktionary.org/w/index.php?oldid=3901740
+백	竡	헥토리터 백	https://ko.wiktionary.org/w/index.php?oldid=3902494
+백	鮊	뱅어 백	https://ja.wiktionary.org/w/index.php?oldid=2185123
+번	旙	기 번	https://en.wiktionary.org/w/index.php?oldid=76735348
+벌	䑔	방아 찧을 벌	https://ja.wiktionary.org/w/index.php?oldid=2020805
+벌	浌	물 이름 벌	https://en.wiktionary.org/w/index.php?oldid=92200925
+범	凢	무릇 범	https://ko.wiktionary.org/w/index.php?oldid=3884228
+범	凣	무릇 범	https://ko.wiktionary.org/w/index.php?oldid=3884229
+범	渢	알맞은 소리 범	https://ja.wiktionary.org/w/index.php?oldid=2273691
+범	釩	떨치다 범	https://ko.wiktionary.org/w/index.php?oldid=3909564
+법	佱	법 법	https://ko.wiktionary.org/w/index.php?oldid=3882609
+법	灋	법 법	https://ko.wiktionary.org/w/index.php?oldid=4060025
+벽	䴙	논병아리 벽	https://ko.wiktionary.org/w/index.php?oldid=4039869
+벽	皕	이백 벽	https://en.wiktionary.org/w/index.php?oldid=92456968
+벽	鸊	논병아리 벽	https://ja.wiktionary.org/w/index.php?oldid=2106060
+변	変	변하다 변	https://ko.wiktionary.org/w/index.php?oldid=4390507
+변	昪	기뻐할 변	https://ja.wiktionary.org/w/index.php?oldid=2143597
+변	賆	더할 변	https://fr.wiktionary.org/w/index.php?oldid=40028910
+변	辮	땋을 변	https://fr.wiktionary.org/w/index.php?oldid=40029609
+변	辺	가 변	https://ko.wiktionary.org/w/index.php?oldid=3908292
+별	㔡	클 별	https://en.wiktionary.org/w/index.php?oldid=87571580
+별	暼	해지다 별	https://ko.wiktionary.org/w/index.php?oldid=3895444
+별	虌	고사리 별	https://ko.wikisource.org/w/index.php?oldid=430857
+별	蟞	개미 별	https://ko.wiktionary.org/w/index.php?oldid=3905719
+병	䨻	우렛소리 병	https://ko.wiktionary.org/w/index.php?oldid=4050695
+병	并	아우르다 병	https://ko.wiktionary.org/w/index.php?oldid=3668843
+병	逬	달아날 병	https://ja.wiktionary.org/w/index.php?oldid=2111096
+병	鈵	굳다 병	https://ko.wiktionary.org/w/index.php?oldid=3909589
+병	餅	떡 병	https://ko.wiktionary.org/w/index.php?oldid=4039689
+병	饼	떡 병	https://ko.wiktionary.org/w/index.php?oldid=4039688
+보	宝	보배 보	https://ko.wiktionary.org/w/index.php?oldid=3889641
+보	歩	걷다 보	https://ko.wiktionary.org/w/index.php?oldid=4393189
+보	辅	도울 보	https://ko.wiktionary.org/w/index.php?oldid=3908171
+보	鐠	모포 보	https://ja.wiktionary.org/w/index.php?oldid=2086301
+복	复	회복할 복	https://en.wiktionary.org/w/index.php?oldid=89689045
+복	洑	흐를 복	https://ko.wiktionary.org/w/index.php?oldid=3898021
+복	鳪	꿩 복	https://ko.wiktionary.org/w/index.php?oldid=3912052
+본	呠	꾸짖다 본	https://ko.wiktionary.org/w/index.php?oldid=3886801
+봉	䒠	풀 무성할 봉	https://en.wiktionary.org/w/index.php?oldid=90795877
+봉	賵	부의할 봉	https://en.wiktionary.org/w/index.php?oldid=87573971
+봉	鳯	봉황새 봉	https://ko.wiktionary.org/w/index.php?oldid=3912053
+부	䓨	물동이 부	https://ko.wiktionary.org/w/index.php?oldid=4039870
+부	䘀	메뚜기 부	https://ja.wiktionary.org/w/index.php?oldid=2021374
+부	峊	언덕 부	https://ko.wiktionary.org/w/index.php?oldid=4049656
+부	瓿	단지 부	https://ja.wiktionary.org/w/index.php?oldid=2184457
+부	稃	왕겨 부	https://en.wiktionary.org/w/index.php?oldid=89723148
+부	竎	오를 부	https://ko.wiktionary.org/w/index.php?oldid=4049899
+부	紑	산뜻할 부	https://ja.wiktionary.org/w/index.php?oldid=2034532
+부	緮	비단 부	https://ko.wiktionary.org/w/index.php?oldid=3903401
+부	蛗	메뚜기 부	https://ja.wiktionary.org/w/index.php?oldid=2035360
+부	袝	성한 옷 부	https://fr.wiktionary.org/w/index.php?oldid=40027793
+부	郙	정자 이름 부	https://ja.wiktionary.org/w/index.php?oldid=2350677
+북	踣	넘어질 북	https://ja.wiktionary.org/w/index.php?oldid=2099425
+분	泍	샘솟을 분	https://ja.wiktionary.org/w/index.php?oldid=2159648
+분	豶	불깐 돼지 분	https://ko.wiktionary.org/w/index.php?oldid=4482145
+불	仏	부처 불	https://ko.wiktionary.org/w/index.php?oldid=3882102
+불	巿	슬갑 불	https://ko.wiktionary.org/w/index.php?oldid=4047116
+불	氟	불소 불	https://ja.wiktionary.org/w/index.php?oldid=2036523
+불	甶	귀신 머리 불	https://ko.wiktionary.org/w/index.php?oldid=4392697
+붕	堋	묻다 붕	https://ko.wiktionary.org/w/index.php?oldid=3888029
+붕	蹦	뛰다 붕	https://ko.wiktionary.org/w/index.php?oldid=3907889
+붕	鬅	머리 흐트러지다 붕	https://ko.wiktionary.org/w/index.php?oldid=3911924
+비	㔈	자를 비	https://ko.wiktionary.org/w/index.php?oldid=4045359
+비	䊧	방귀 비	https://ko.wikisource.org/w/index.php?oldid=430867
+비	䕁	갑자기 비	https://ja.wiktionary.org/w/index.php?oldid=2141577
+비	䙍	비빌 비	https://en.wiktionary.org/w/index.php?oldid=78673944
+비	屄	보지 비	https://ko.wikisource.org/w/index.php?oldid=430867
+비	篚	대광주리 비	https://ja.wiktionary.org/w/index.php?oldid=2280849
+비	糒	건량 비	https://ko.wiktionary.org/w/index.php?oldid=3401806
+비	萞	아주까리 비	https://ko.wikisource.org/w/index.php?oldid=430857
+비	螕	진드기 비	https://ko.wikisource.org/w/index.php?oldid=430865
+비	賁	꾸밀 비	https://en.wiktionary.org/w/index.php?oldid=89388848
+비	费	쓸 비	https://ko.wiktionary.org/w/index.php?oldid=3907612
+비	飞	날다 비	https://ko.wiktionary.org/w/index.php?oldid=4390401
+빈	宾	손 빈	https://ko.wiktionary.org/w/index.php?oldid=3889818
+빈	朩	삼줄기 껍질 빈	https://en.wiktionary.org/w/index.php?oldid=89958074
+빈	滨	물가 빈	https://ko.wiktionary.org/w/index.php?oldid=3898642
+빈	獱	수달 빈	https://ko.wikisource.org/w/index.php?oldid=430863
+빈	顮	분개하다 빈	https://ko.wiktionary.org/w/index.php?oldid=3911224
+빙	㵗	물 부딪칠 빙	https://ja.wiktionary.org/w/index.php?oldid=2128695
+빙	仌	얼음 빙	https://ko.wiktionary.org/w/index.php?oldid=4100815
+빙	靐	우렛소리 빙	https://ja.wiktionary.org/w/index.php?oldid=2134015
+빙	馮	업신여길 빙	https://ja.wiktionary.org/w/index.php?oldid=2181269
+사	䀅	그릇 사	https://ja.wiktionary.org/w/index.php?oldid=2121600
+사	䴓	동고비 사	https://ko.wiktionary.org/w/index.php?oldid=4039849
+사	丝	실 사	https://ko.wiktionary.org/w/index.php?oldid=4394090
+사	亊	일 사	https://ko.wiktionary.org/w/index.php?oldid=3881677
+사	亖	넷 사	https://ko.wiktionary.org/w/index.php?oldid=4050489
+사	摣	잡을 사	https://ja.wiktionary.org/w/index.php?oldid=2358631
+사	查	사실할 사	https://en.wiktionary.org/w/index.php?oldid=95767783
+사	皶	코에 열꽃 돋을 사	https://fr.wiktionary.org/w/index.php?oldid=40023070
+사	耜	보습 사	https://ko.wiktionary.org/w/index.php?oldid=3400250
+사	蒒	싸락풀 사	https://ja.wiktionary.org/w/index.php?oldid=2278064
+사	蕬	새삼 사	https://ko.wikisource.org/w/index.php?oldid=430852
+사	虵	뱀 사	https://ko.wiktionary.org/w/index.php?oldid=3905580
+사	螄	다슬기 사	https://ko.wikisource.org/w/index.php?oldid=430865
+사	騃	달릴 사	https://ja.wiktionary.org/w/index.php?oldid=2191127
+사	鷥	해오라기 사	https://ko.wikisource.org/w/index.php?oldid=430858
+산	产	낳다 산	https://ko.wiktionary.org/w/index.php?oldid=4390550
+산	厁	땅 이름 산	https://en.wiktionary.org/w/index.php?oldid=83861504
+산	壭	구결자 산	https://en.wiktionary.org/w/index.php?oldid=87572505
+산	產	낳다 산	https://ko.wiktionary.org/w/index.php?oldid=4390552
+산	笇	셈 산	https://ja.wiktionary.org/w/index.php?oldid=2201252
+산	筭	셈 산	https://ko.wikisource.org/w/index.php?oldid=430871
+살	㐊	음역자 살	https://en.wiktionary.org/w/index.php?oldid=83861536
+삼	㭅	삼나무 삼	https://en.wiktionary.org/w/index.php?oldid=81437287
+삼	䅟	쭉정이 이삭 삼	https://ko.wiktionary.org/w/index.php?oldid=4039858
+삼	弎	셋 삼	https://ko.wiktionary.org/w/index.php?oldid=3891416
+삼	犙	세 살 된 소 삼	https://ja.wiktionary.org/w/index.php?oldid=2126837
+상	䫙	이마 상	https://ko.wikisource.org/w/index.php?oldid=430867
+상	丄	위 상	https://ko.wiktionary.org/w/index.php?oldid=4050485
+상	丧	죽다 상	https://ko.wiktionary.org/w/index.php?oldid=3881202
+상	仩	올리다 상	https://ko.wiktionary.org/w/index.php?oldid=3882216
+상	伤	상하다 상	https://ko.wiktionary.org/w/index.php?oldid=3537961
+상	尚	오히려 상	https://ko.wiktionary.org/w/index.php?oldid=4049247
+상	謪	헤아릴 상	https://en.wiktionary.org/w/index.php?oldid=90363182
+새	䚡	뿔심 새	https://ja.wiktionary.org/w/index.php?oldid=2033011
+색	銫	세슘 색	https://ja.wiktionary.org/w/index.php?oldid=2033100
+색	齰	물 색	https://ja.wiktionary.org/w/index.php?oldid=2034084
+생	鼪	족제비 생	https://ko.wikisource.org/w/index.php?oldid=430863
+서	䑕	쥐 서	https://ko.wikisource.org/w/index.php?oldid=430863
+서	叙	펼 서	https://ko.wiktionary.org/w/index.php?oldid=3886185
+서	圕	도서관 서	https://zh.wiktionary.org/w/index.php?oldid=9924597
+서	撕	일깨울 서	https://fr.wiktionary.org/w/index.php?oldid=40018219
+서	緒	실마리 서	https://ko.wiktionary.org/w/index.php?oldid=3997630
+서	藇	아름다울 서	https://en.wiktionary.org/w/index.php?oldid=86575011
+서	蜍	두꺼비 서	https://ko.wikisource.org/w/index.php?oldid=430865
+서	鼡	쥐 서	https://ko.wiktionary.org/w/index.php?oldid=3912290
+석	㭊	쪼갤 석	https://en.wiktionary.org/w/index.php?oldid=90257626
+석	䄷	섬 석	https://ko.wiktionary.org/w/index.php?oldid=4004440
+석	扸	쪼갤 석	https://en.wiktionary.org/w/index.php?oldid=90305334
+석	穸	광중 석	https://ja.wiktionary.org/w/index.php?oldid=2270314
+석	鮖	돌 석	https://ja.wiktionary.org/w/index.php?oldid=2033762
+선	氙	크세논 선	https://ja.wiktionary.org/w/index.php?oldid=2036521
+선	燹	불붙을 선	https://ko.wikisource.org/w/index.php?oldid=431074
+선	獮	죽일 선	https://en.wiktionary.org/w/index.php?oldid=86565679
+선	癣	옴 선	https://ko.wiktionary.org/w/index.php?oldid=4039569
+선	秈	메벼 선	https://ko.wikisource.org/w/index.php?oldid=430856
+선	脧	줄일 선	https://fr.wiktionary.org/w/index.php?oldid=40034137
+선	蟮	지렁이 선	https://ko.wikisource.org/w/index.php?oldid=430865
+설	䥹	음역자 설	https://ja.wiktionary.org/w/index.php?oldid=2025113
+설	乴	꼬집다 설	https://ko.wiktionary.org/w/index.php?oldid=3881630
+설	契	사람 이름 설	https://en.wiktionary.org/w/index.php?oldid=92454969
+설	禼	사람 이름 설	https://ko.wiktionary.org/w/index.php?oldid=3902085
+설	糏	싸라기 설	https://ja.wiktionary.org/w/index.php?oldid=2154327
+설	艝	썰매 설	https://ko.wiktionary.org/w/index.php?oldid=4039482
+설	説	말씀 설	https://ko.wiktionary.org/w/index.php?oldid=4005889
+설	说	말씀 설	https://ko.wiktionary.org/w/index.php?oldid=3403912
+설	轌	썰매 설	https://ko.wiktionary.org/w/index.php?oldid=3908108
+성	声	소리 성	https://ko.wiktionary.org/w/index.php?oldid=4390569
+성	瑆	옥빛 성	https://ko.wiktionary.org/w/index.php?oldid=3900107
+성	篂	수레 대자리 성	https://en.wiktionary.org/w/index.php?oldid=89808056
+성	郕	땅 이름 성	https://ja.wiktionary.org/w/index.php?oldid=2350683
+세	丗	세상 세	https://ko.wiktionary.org/w/index.php?oldid=3659280
+세	𡜧	조용할 세	https://ja.wiktionary.org/w/index.php?oldid=1989673
+소	㸴	사람 이름 소	https://ja.wiktionary.org/w/index.php?oldid=2140927
+소	䟽	글월 소	https://ko.wikisource.org/w/index.php?oldid=430870
+소	关	웃을 소	https://ko.wiktionary.org/w/index.php?oldid=3998448
+소	囌	군소리 할 소	https://ja.wiktionary.org/w/index.php?oldid=2124844
+소	巣	새집 소	https://ko.wiktionary.org/w/index.php?oldid=3890628
+소	掻	긁다 소	https://ko.wiktionary.org/w/index.php?oldid=4039670
+소	櫯	다목 소	https://ko.wikisource.org/w/index.php?oldid=430854
+소	焼	불사를 소	https://ko.wiktionary.org/w/index.php?oldid=3406326
+소	璅	옥돌 소	https://ko.wiktionary.org/w/index.php?oldid=3900131
+소	莦	모진 풀 소	https://ja.wiktionary.org/w/index.php?oldid=2104620
+소	螦	배좀 소	https://fr.wiktionary.org/w/index.php?oldid=37209484
+소	蠨	발 긴 거미 소	https://ko.wikisource.org/w/index.php?oldid=430865
+속	僳	율속족 속	https://ja.wiktionary.org/w/index.php?oldid=2079014
+속	属	이을 속	https://ko.wiktionary.org/w/index.php?oldid=4392844
+속	洬	비 내릴 속	https://fr.wiktionary.org/w/index.php?oldid=40020463
+속	続	잇다 속	https://ko.wiktionary.org/w/index.php?oldid=3903281
+속	蔌	푸성귀 속	https://ja.wiktionary.org/w/index.php?oldid=2294971
+손	䁚	눈병 손	https://ja.wiktionary.org/w/index.php?oldid=2299980
+손	喰	물말이할 손	https://ja.wiktionary.org/w/index.php?oldid=2032032
+손	猻	원숭이 손	https://ko.wikisource.org/w/index.php?oldid=430863
+송	㧐	곧게 세우다 송	https://ko.wiktionary.org/w/index.php?oldid=4039805
+송	䯳	헝클어질 송	https://en.wiktionary.org/w/index.php?oldid=89782454
+쇄	惢	꽃술 쇄	https://en.wiktionary.org/w/index.php?oldid=87579208
+쇄	晒	쬐다 쇄	https://ko.wiktionary.org/w/index.php?oldid=3895289
+쇄	曬	쬘 쇄	https://ja.wiktionary.org/w/index.php?oldid=2287094
+쇄	洒	물뿌릴 쇄	https://ja.wiktionary.org/w/index.php?oldid=2036609
+수	䢘	땅 이름 수	https://en.wiktionary.org/w/index.php?oldid=83862011
+수	厜	산꼭대기 수	https://ja.wiktionary.org/w/index.php?oldid=2121558
+수	収	거두다 수	https://ko.wiktionary.org/w/index.php?oldid=4393261
+수	嶲	종족 이름 수, 종족 이름 쉬, 고을 이름 전, 제비 휴 수	https://ko.wiktionary.org/w/index.php?oldid=3890605
+수	扌	손 수	https://ko.wiktionary.org/w/index.php?oldid=3970722
+수	数	셈 수	https://ko.wiktionary.org/w/index.php?oldid=4390143
+수	晬	첫 생일 수	https://fr.wiktionary.org/w/index.php?oldid=40018667
+수	泅	헤엄칠 수	https://ko.wikisource.org/w/index.php?oldid=430871
+수	痩	야윌 수	https://ko.wiktionary.org/w/index.php?oldid=3900678
+수	竖	더벅머리 수	https://ko.wiktionary.org/w/index.php?oldid=3902475
+수	脽	꽁무니 수	https://ko.wikisource.org/w/index.php?oldid=430867
+수	苬	지초 수	https://ko.wiktionary.org/w/index.php?oldid=3905048
+수	螋	집게벌레 수	https://ko.wikisource.org/w/index.php?oldid=430865
+수	裋	해진 옷 수	https://en.wiktionary.org/w/index.php?oldid=92474291
+수	雠	원수 수	https://ko.wiktionary.org/w/index.php?oldid=3910631
+수	鮂	버들치 수	https://ko.wiktionary.org/w/index.php?oldid=3912000
+숙	㑉	펴지 않다 숙	https://ko.wiktionary.org/w/index.php?oldid=4004387
+숙	玊	옥 다듬는 장인 숙	https://en.wiktionary.org/w/index.php?oldid=91727119
+숙	鮛	작은 참치 숙	https://ja.wiktionary.org/w/index.php?oldid=2022811
+순	潃	땅이 마를 순	https://en.wiktionary.org/w/index.php?oldid=87590538
+순	蒓	순채 순	https://ja.wiktionary.org/w/index.php?oldid=2278065
+순	衠	참 순	https://en.wiktionary.org/w/index.php?oldid=87591332
+순	郇	나라 이름 순	https://ja.wiktionary.org/w/index.php?oldid=2350682
+순	駨	말이 달려갈 순	https://fr.wiktionary.org/w/index.php?oldid=40032566
+술	沭	내 이름 술	https://en.wiktionary.org/w/index.php?oldid=87971373
+술	絉	끈 술	https://ko.wiktionary.org/w/index.php?oldid=3903166
+숭	㟣	높을 숭	https://en.wiktionary.org/w/index.php?oldid=90762124
+숭	硹	땅 이름 숭	https://en.wiktionary.org/w/index.php?oldid=84975923
+습	㒊	수다스럽다 습	https://ko.wiktionary.org/w/index.php?oldid=4004402
+습	习	익히다 습	https://ko.wiktionary.org/w/index.php?oldid=4393126
+습	啃	입 다시는 소리 습	https://ja.wiktionary.org/w/index.php?oldid=2191220
+습	慴	두려워할 습	https://ja.wiktionary.org/w/index.php?oldid=2097925
+습	鰼	미꾸라지 습	https://en.wiktionary.org/w/index.php?oldid=91620953
+승	乗	탈 승	https://ko.wiktionary.org/w/index.php?oldid=4004019
+승	塍	밭두둑 승	https://en.wiktionary.org/w/index.php?oldid=89379131
+승	枡	되 승	https://ko.wiktionary.org/w/index.php?oldid=4039507
+승	桝	되 승	https://ko.wiktionary.org/w/index.php?oldid=4039508
+승	縄	노끈 승	https://ko.wiktionary.org/w/index.php?oldid=3998073
+승	蕂	참깨 승	https://en.wiktionary.org/w/index.php?oldid=87588521
+승	蝿	파리 승	https://ko.wiktionary.org/w/index.php?oldid=4482012
+시	弒	윗사람 죽일 시	https://ko.wiktionary.org/w/index.php?oldid=3659294
+시	徥	슬슬 걸을 시	https://ko.wiktionary.org/w/index.php?oldid=3413105
+시	礻	보이다 시	https://ko.wiktionary.org/w/index.php?oldid=3901822
+시	絁	깁 시	https://ja.wiktionary.org/w/index.php?oldid=2194955
+시	莳	모종 내다 시	https://ko.wiktionary.org/w/index.php?oldid=4039680
+시	葈	도꼬마리 시	https://ko.wikisource.org/w/index.php?oldid=430852
+시	鉃	화살촉 시	https://ja.wiktionary.org/w/index.php?oldid=2192847
+시	鳲	뻐꾸기 시	https://ko.wikisource.org/w/index.php?oldid=430858
+식	飠	밥, 먹다 식	https://ko.wiktionary.org/w/index.php?oldid=3911444
+식	饣	밥, 먹다 식	https://ko.wiktionary.org/w/index.php?oldid=3911548
+신	㐰	믿을 신	https://en.wiktionary.org/w/index.php?oldid=89683399
+신	㑗	계집 신	https://en.wiktionary.org/w/index.php?oldid=87571009
+신	䪿	정수리 신	https://ko.wikisource.org/w/index.php?oldid=430867
+신	䯂	많다, 뭇 말이 가는 모양 신	https://ko.wiktionary.org/w/index.php?oldid=4004448
+신	砷	비소 신	https://ja.wiktionary.org/w/index.php?oldid=2037743
+신	胂	기지개 켤 신	https://en.wiktionary.org/w/index.php?oldid=92752621
+실	实	열매 실	https://ko.wiktionary.org/w/index.php?oldid=4390255
+실	実	열매 실	https://ko.wiktionary.org/w/index.php?oldid=4390254
+심	㔤	힘쓰다 심	https://ko.wiktionary.org/w/index.php?oldid=4004411
+심	㣺	마음 심	https://ko.wiktionary.org/w/index.php?oldid=4004421
+심	堔	땅 이름 심	https://ko.wiktionary.org/w/index.php?oldid=3888030
+심	嬸	숙모 심	https://ko.wikisource.org/w/index.php?oldid=430868
+심	攳	길 심	https://ja.wiktionary.org/w/index.php?oldid=2273704
+심	椹	오디 심	https://ja.wiktionary.org/w/index.php?oldid=2036272
+심	樳	나무 이름 심	https://ja.wiktionary.org/w/index.php?oldid=2133123
+심	蕈	버섯 심	https://ko.wikisource.org/w/index.php?oldid=430857
+쌍	双	쌍 쌍	https://ko.wiktionary.org/w/index.php?oldid=3885935
+쌍	﨎	쌍 쌍	https://ko.wiktionary.org/w/index.php?oldid=3940098
+아	哑	벙어리 아	https://ko.wiktionary.org/w/index.php?oldid=4039532
+아	唖	벙어리 아	https://ko.wiktionary.org/w/index.php?oldid=4039530
+아	庌	집 아	https://en.wiktionary.org/w/index.php?oldid=89125448
+아	珴	홀 아	https://ja.wiktionary.org/w/index.php?oldid=2037383
+아	襾	덮다 아	https://ko.wiktionary.org/w/index.php?oldid=4390366
+아	讶	의심하다 아	https://ko.wiktionary.org/w/index.php?oldid=4039699
+아	鐚	투구 목가리개 아	https://ja.wiktionary.org/w/index.php?oldid=2280382
+악	㗁	잇몸 악	https://en.wiktionary.org/w/index.php?oldid=92263691
+악	恶	악할 악	https://ko.wiktionary.org/w/index.php?oldid=4039570
+악	悪	악하다 악	https://ko.wiktionary.org/w/index.php?oldid=4027234
+악	谔	곧은 말하다 악	https://ko.wiktionary.org/w/index.php?oldid=4039717
+악	鑩	다는 갈고리 악	https://en.wiktionary.org/w/index.php?oldid=86575110
+악	鳄	악어 악	https://ko.wiktionary.org/w/index.php?oldid=4039724
+안	㷳	불빛 안	https://ko.wiktionary.org/w/index.php?oldid=4476127
+안	鞌	안장 안	https://ko.wiktionary.org/w/index.php?oldid=3910994
+안	鷃	세가락메추라기 안	https://ja.wiktionary.org/w/index.php?oldid=2273595
+안	𤎝	불빛 안	https://ko.wiktionary.org/w/index.php?oldid=4476128
+알	劜	굳세다 알	https://ko.wiktionary.org/w/index.php?oldid=4393147
+알	钀	재갈 알	https://en.wiktionary.org/w/index.php?oldid=86575111
+알	齾	이 빠질 알	https://ko.wiktionary.org/w/index.php?oldid=3912330
+암	䳺	메추라기 암	https://ko.wikisource.org/w/index.php?oldid=430858
+암	俺	나 암	https://ko.wiktionary.org/w/index.php?oldid=4480422
+암	颔	끄덕이다 암	https://ko.wiktionary.org/w/index.php?oldid=4039719
+암	黭	검을 암	https://ja.wiktionary.org/w/index.php?oldid=2162580
+압	圧	누르다 압	https://ko.wiktionary.org/w/index.php?oldid=4393130
+압	岋	흔들릴 압	https://en.wiktionary.org/w/index.php?oldid=95421952
+앙	岇	산 높은 모양 앙	https://en.wiktionary.org/w/index.php?oldid=84728287
+앙	慃	어그러질 앙	https://en.wiktionary.org/w/index.php?oldid=84014480
+앙	胦	배꼽 앙	https://ko.wikisource.org/w/index.php?oldid=430867
+앙	雵	흰 구름 피어나다 앙	https://ko.wiktionary.org/w/index.php?oldid=3910717
+애	毐	음란할 애	https://ja.wiktionary.org/w/index.php?oldid=2321516
+애	皑	희다 애	https://ko.wiktionary.org/w/index.php?oldid=3901076
+애	霭	아지랑이 애	https://ko.wiktionary.org/w/index.php?oldid=3910858
+액	詻	다툴 액	https://en.wiktionary.org/w/index.php?oldid=91290841
+액	阸	막힐 액	https://ja.wiktionary.org/w/index.php?oldid=2312652
+앵	樱	앵두 앵	https://ko.wiktionary.org/w/index.php?oldid=4391911
+앵	鸎	꾀꼬리 앵	https://ko.wikisource.org/w/index.php?oldid=430858
+앵	鹦	앵무새 앵	https://ko.wiktionary.org/w/index.php?oldid=4482136
+야	乛	구결자 야	https://ko.wiktionary.org/w/index.php?oldid=3534740
+야	射	벼슬 이름 야	https://en.wiktionary.org/w/index.php?oldid=95489761
+야	捓	야유할 야	https://ja.wiktionary.org/w/index.php?oldid=2275753
+약	瀹	데칠 약	https://ja.wiktionary.org/w/index.php?oldid=2031211
+약	箬	대껍질 약	https://ja.wiktionary.org/w/index.php?oldid=2174519
+약	薬	약 약	https://ko.wiktionary.org/w/index.php?oldid=3905452
+양	㐮	도울 양	https://en.wiktionary.org/w/index.php?oldid=87570972
+양	昜	볕 양	https://ko.wiktionary.org/w/index.php?oldid=4393240
+양	饟	건량 양	https://ko.wiktionary.org/w/index.php?oldid=3399234
+어	䔡	들깨 어	https://ko.wiktionary.org/w/index.php?oldid=4292111
+어	䥏	서로 맞지 않을 어	https://en.wiktionary.org/w/index.php?oldid=84795777
+어	鋙	어긋날 어	https://en.wiktionary.org/w/index.php?oldid=95117751
+억	㫇	음역자 억	https://en.wiktionary.org/w/index.php?oldid=72029242
+억	亿	억 억	https://ko.wiktionary.org/w/index.php?oldid=4393606
+억	嶷	높을 억	https://ko.wiktionary.org/w/index.php?oldid=3413907
+억	忆	생각하다 억	https://ko.wiktionary.org/w/index.php?oldid=3891982
+언	訁	말씀 언	https://ko.wiktionary.org/w/index.php?oldid=4010801
+언	讠	말씀 언	https://ko.wiktionary.org/w/index.php?oldid=4010811
+언	鰋	메기 언	https://ko.wikisource.org/w/index.php?oldid=430864
+언	齞	이 드러나 보일 언	https://ja.wiktionary.org/w/index.php?oldid=2034070
+얼	乻	땅 이름 얼	https://ko.wiktionary.org/w/index.php?oldid=3881635
+얼	櫱	그루터기 얼	https://ja.wiktionary.org/w/index.php?oldid=2172742
+얼	糱	누룩 얼	https://ko.wiktionary.org/w/index.php?oldid=3902950
+얼	臲	위태하다 얼	https://ko.wiktionary.org/w/index.php?oldid=3904689
+얼	鎳	니켈 얼	https://ko.wiktionary.org/w/index.php?oldid=3909741
+엄	䶮	고명하다 엄	https://ko.wiktionary.org/w/index.php?oldid=4039850
+엄	严	엄하다 엄	https://ko.wiktionary.org/w/index.php?oldid=3881183
+엄	厈	굴바위 엄	https://en.wiktionary.org/w/index.php?oldid=90050228
+엄	渰	구름 일 엄	https://ja.wiktionary.org/w/index.php?oldid=2116753
+엄	腌	절인 고기 엄	https://ja.wiktionary.org/w/index.php?oldid=2129127
+엄	龑	고명할 엄	https://ja.wiktionary.org/w/index.php?oldid=2200138
+업	䲜	물고기 성할 업	https://ko.wiktionary.org/w/index.php?oldid=4050368
+업	业	업 업	https://ko.wiktionary.org/w/index.php?oldid=4390186
+엉	㫈	음역자 엉	https://en.wiktionary.org/w/index.php?oldid=87157153
+에	殪	쓰러질 에	https://ko.wiktionary.org/w/index.php?oldid=3413912
+여	与	주다 여	https://ko.wiktionary.org/w/index.php?oldid=3881081
+여	蕷	참마 여	https://ko.wikisource.org/w/index.php?oldid=430857
+역	垼	굴뚝 역	https://en.wiktionary.org/w/index.php?oldid=87571304
+역	阈	문지방 역	https://ko.wiktionary.org/w/index.php?oldid=4063064
+역	駅	역말 역	https://ko.wiktionary.org/w/index.php?oldid=4482039
+연	㕣	산속 늪 연	https://en.wiktionary.org/w/index.php?oldid=90994229
+연	䓴	목이버섯 연	https://ko.wikisource.org/w/index.php?oldid=430857
+연	揅	갈다 연	https://ko.wiktionary.org/w/index.php?oldid=3966666
+연	研	갈 연	https://ko.wiktionary.org/w/index.php?oldid=4008282
+연	繎	실 약해질 연	https://en.wiktionary.org/w/index.php?oldid=87582370
+연	蜒	그리마 연	https://ko.wikisource.org/w/index.php?oldid=430865
+연	郔	땅 이름 연	https://ja.wiktionary.org/w/index.php?oldid=2350653
+열	湼	개흙 열	https://ko.wiktionary.org/w/index.php?oldid=3898560
+열	热	덥다 열	https://ko.wiktionary.org/w/index.php?oldid=4393666
+열	蠮	나나니벌 열	https://ko.wikisource.org/w/index.php?oldid=430865
+염	䫇	구레나룻 염	https://en.wiktionary.org/w/index.php?oldid=91407401
+염	乵	나아가다 염	https://ko.wiktionary.org/w/index.php?oldid=3881631
+염	偣	깨끗하다 염	https://ko.wiktionary.org/w/index.php?oldid=3883141
+염	厴	조개껍질 염	https://ja.wiktionary.org/w/index.php?oldid=2121557
+염	灔	얼굴이 곱다, 탐스럽다 염	https://ko.wiktionary.org/w/index.php?oldid=4052737
+염	灧	출렁거리다 염	https://ko.wiktionary.org/w/index.php?oldid=4052736
+염	燄	불꽃 염	https://ko.wikisource.org/w/index.php?oldid=431074
+염	盐	소금 염	https://ko.wiktionary.org/w/index.php?oldid=4039682
+염	艷	예쁘다 염	https://ko.wiktionary.org/w/index.php?oldid=4052738
+염	豔	예쁘다 염	https://ko.wiktionary.org/w/index.php?oldid=4052739
+염	阎	마을 염	https://ko.wiktionary.org/w/index.php?oldid=4039639
+엽	擪	누를 엽	https://ja.wiktionary.org/w/index.php?oldid=2280854
+엽	枼	나뭇잎 엽	https://ja.wiktionary.org/w/index.php?oldid=2128705
+엽	楪	들창 엽	https://ja.wiktionary.org/w/index.php?oldid=2036289
+엿	㖲	음역자 엿	https://en.wiktionary.org/w/index.php?oldid=92198160
+엿	㖳	음역자 엿	https://en.wiktionary.org/w/index.php?oldid=92198162
+영	孾	어린아이 영	https://ko.wikisource.org/w/index.php?oldid=430868
+영	栄	영화롭다, 꽃 영	https://ko.wiktionary.org/w/index.php?oldid=3998395
+영	梬	고욤나무 영	https://ko.wikisource.org/w/index.php?oldid=430855
+영	頴	이삭 영	https://ko.wiktionary.org/w/index.php?oldid=4039562
+영	颖	이삭 영	https://ko.wiktionary.org/w/index.php?oldid=4039555
+예	㖂	수다스러울 예	https://en.wiktionary.org/w/index.php?oldid=91668524
+예	䛖	수다스러울 예	https://en.wiktionary.org/w/index.php?oldid=91613520
+예	兒	다시 난 이 예	https://en.wiktionary.org/w/index.php?oldid=95767018
+예	埶	재주 예	https://ja.wiktionary.org/w/index.php?oldid=2282015
+예	惢	꽃술 예	https://en.wiktionary.org/w/index.php?oldid=87579208
+예	橤	꽃술 예	https://en.wiktionary.org/w/index.php?oldid=86565613
+예	瘞	묻을 예	https://ko.wiktionary.org/w/index.php?oldid=3445276
+예	繠	드리워질 예	https://en.wiktionary.org/w/index.php?oldid=87582431
+예	羿	사람 이름 예	https://ja.wiktionary.org/w/index.php?oldid=2094309
+예	艾	다스릴 예	https://en.wiktionary.org/w/index.php?oldid=92201489
+예	蓺	심을 예	https://ko.wiktionary.org/w/index.php?oldid=3905383
+예	蘃	꽃술 예	https://en.wiktionary.org/w/index.php?oldid=92201595
+예	蘙	무성한 모양 예	https://ja.wiktionary.org/w/index.php?oldid=2023249
+예	詍	수다스러울 예	https://en.wiktionary.org/w/index.php?oldid=91668585
+예	郳	나라 이름 예	https://ja.wiktionary.org/w/index.php?oldid=2139840
+예	隷	종 예	https://ko.wiktionary.org/w/index.php?oldid=4032219
+오	㐅	다섯 오	https://ko.wiktionary.org/w/index.php?oldid=4004361
+오	乄	다섯 오	https://ko.wiktionary.org/w/index.php?oldid=3881455
+오	呉	나라 이름 오	https://ko.wiktionary.org/w/index.php?oldid=4485858
+오	廒	곳집 오	https://ja.wiktionary.org/w/index.php?oldid=2032793
+오	杇	흙손 오	https://en.wiktionary.org/w/index.php?oldid=91717460
+오	燠	불 오	https://en.wiktionary.org/w/index.php?oldid=87592529
+오	蘁	거스를 오	https://en.wiktionary.org/w/index.php?oldid=86575012
+오	鋘	흙손 오	https://en.wiktionary.org/w/index.php?oldid=89322900
+온	塭	땅 이름 온	https://ja.wiktionary.org/w/index.php?oldid=2178619
+온	媼	할미 온	https://ko.wiktionary.org/w/index.php?oldid=3889248
+온	温	따뜻하다 온	https://ko.wiktionary.org/w/index.php?oldid=3997600
+올	㐳	불안하다 올	https://ko.wiktionary.org/w/index.php?oldid=4004376
+올	乯	음역자 올	https://en.wiktionary.org/w/index.php?oldid=95507311
+옹	㨣	품을 옹	https://en.wiktionary.org/w/index.php?oldid=87571714
+옹	㺋	돼지 옹	https://en.wiktionary.org/w/index.php?oldid=87574944
+옹	䐥	냄새날 옹	https://en.wiktionary.org/w/index.php?oldid=91307465
+옹	塕	티끌 옹	https://en.wiktionary.org/w/index.php?oldid=95797795
+옹	嵡	산 이름 옹	https://en.wiktionary.org/w/index.php?oldid=87576411
+옹	暡	어두울 옹	https://en.wiktionary.org/w/index.php?oldid=87584183
+옹	瞈	밝지 않을 옹	https://en.wiktionary.org/w/index.php?oldid=87575437
+옹	聬	귀에서 소리 날 옹	https://en.wiktionary.org/w/index.php?oldid=87584169
+옹	螉	나나니벌 옹	https://ko.wikisource.org/w/index.php?oldid=430865
+옹	齆	코 막힐 옹	https://ko.wikisource.org/w/index.php?oldid=430867
+와	卧	누울 와	https://ko.wiktionary.org/w/index.php?oldid=3885639
+와	迗	역천하다 와	https://ko.wiktionary.org/w/index.php?oldid=4050373
+완	烷	불 완	https://ja.wiktionary.org/w/index.php?oldid=2273689
+완	薍	물억새 완	https://ko.wikisource.org/w/index.php?oldid=430852
+왈	聉	무지할 왈	https://ja.wiktionary.org/w/index.php?oldid=2093230
+왕	㑌	절름발이 왕	https://ko.wiktionary.org/w/index.php?oldid=4004389
+왕	尣	절름발이 왕	https://ko.wiktionary.org/w/index.php?oldid=4032208
+왕	徃	갈 왕	https://ko.wiktionary.org/w/index.php?oldid=4393626
+왕	暀	빛 고울 왕	https://en.wiktionary.org/w/index.php?oldid=92200674
+왜	㗏	사람 부르는 소리 왜	https://en.wiktionary.org/w/index.php?oldid=78612198
+외	桅	돛대 외	https://ja.wiktionary.org/w/index.php?oldid=2164592
+요	㑃	헤매다 요	https://ko.wiktionary.org/w/index.php?oldid=4004384
+요	么	작다 요	https://ko.wiktionary.org/w/index.php?oldid=3881462
+요	媱	예쁠 요	https://en.wiktionary.org/w/index.php?oldid=92529418
+요	岆	땅 이름 요	https://en.wiktionary.org/w/index.php?oldid=83800622
+요	舀	퍼낼 요	https://ja.wiktionary.org/w/index.php?oldid=2363283
+용	㐯	쓰다 용	https://ko.wiktionary.org/w/index.php?oldid=4004373
+용	硧	숫돌 용	https://fr.wiktionary.org/w/index.php?oldid=40023543
+용	鰫	전어 용	https://en.wiktionary.org/w/index.php?oldid=84536827
+우	㳓	물 이름 우	https://en.wiktionary.org/w/index.php?oldid=87573732
+우	䋅	음역자 우	https://ja.wiktionary.org/w/index.php?oldid=2025118
+우	亐	어조사 우	https://en.wiktionary.org/w/index.php?oldid=89714703
+우	俁	크다 우	https://ko.wiktionary.org/w/index.php?oldid=3882755
+우	圩	오목할 우	https://en.wiktionary.org/w/index.php?oldid=91717445
+우	杅	사발 우	https://en.wiktionary.org/w/index.php?oldid=86777692
+우	桙	사발 우	https://en.wiktionary.org/w/index.php?oldid=86777694
+우	燠	위로할 우	https://en.wiktionary.org/w/index.php?oldid=87592529
+우	牜	소 우	https://ko.wiktionary.org/w/index.php?oldid=3899545
+우	腢	어깻죽지 우	https://ko.wikisource.org/w/index.php?oldid=430867
+우	芌	토란 우	https://ko.wikisource.org/w/index.php?oldid=430857
+우	邘	땅 이름 우	https://ja.wiktionary.org/w/index.php?oldid=2140066
+우	邮	우편 우	https://ko.wiktionary.org/w/index.php?oldid=3909124
+우	髃	어깻죽지 우	https://ja.wiktionary.org/w/index.php?oldid=2033663
+우	齵	이 바르지 못할 우	https://ja.wiktionary.org/w/index.php?oldid=2034087
+욱	㮋	산앵두 욱	https://ko.wikisource.org/w/index.php?oldid=430854
+운	齳	이 빠질 운	https://ja.wiktionary.org/w/index.php?oldid=2034086
+울	欝	답답할 울	https://ko.wiktionary.org/w/index.php?oldid=4392394
+울	灪	큰물 울	https://ko.wiktionary.org/w/index.php?oldid=3898899
+울	爩	연기 울	https://ja.wiktionary.org/w/index.php?oldid=2352054
+울	𠃗	음역자 울	https://en.wiktionary.org/w/index.php?oldid=83861940
+원	㤪	원망할 원	https://ko.wiktionary.org/w/index.php?oldid=4004423
+원	䲶	원앙 원	https://ko.wikisource.org/w/index.php?oldid=430858
+원	円	둥글다 원	https://ko.wiktionary.org/w/index.php?oldid=4390536
+원	夗	누워 뒹굴 원	https://en.wiktionary.org/w/index.php?oldid=95767283
+원	婉	순할 원	https://ko.wiktionary.org/w/index.php?oldid=4382887
+원	榞	나무 이름 원	https://en.wiktionary.org/w/index.php?oldid=92200825
+원	綩	갓끈 원	https://fr.wiktionary.org/w/index.php?oldid=40024854
+원	衏	즐거울 원	https://en.wiktionary.org/w/index.php?oldid=87591266
+원	貟	수효 원	https://ko.wikisource.org/w/index.php?oldid=430871
+원	逺	멀 원	https://ko.wiktionary.org/w/index.php?oldid=3908802
+월	㞽	산 이름 월	https://ko.wiktionary.org/w/index.php?oldid=4004416
+월	戉	도끼, 별이름 월	https://ko.wiktionary.org/w/index.php?oldid=4389904
+월	粵	말 내킬 월	https://ko.wiktionary.org/w/index.php?oldid=3902890
+월	跀	발 자를 월	https://ja.wiktionary.org/w/index.php?oldid=2169182
+위	伟	크다 위	https://ko.wiktionary.org/w/index.php?oldid=3882361
+위	伪	거짓 위	https://ko.wiktionary.org/w/index.php?oldid=3882386
+위	偽	거짓 위	https://ko.wiktionary.org/w/index.php?oldid=3883166
+위	囲	에워싸다 위	https://ko.wiktionary.org/w/index.php?oldid=4393195
+위	為	하다 위	https://ko.wiktionary.org/w/index.php?oldid=4393551
+위	緭	비단 위	https://ko.wiktionary.org/w/index.php?oldid=3903400
+위	苇	갈대 위	https://ko.wiktionary.org/w/index.php?oldid=4039537
+위	蝛	쥐며느리 위	https://ko.wikisource.org/w/index.php?oldid=430865
+위	讏	잠꼬대 위	https://en.wiktionary.org/w/index.php?oldid=87572746
+위	鍏	보습 위	https://en.wiktionary.org/w/index.php?oldid=87580021
+위	韦	가죽 위	https://ko.wiktionary.org/w/index.php?oldid=4480779
+유	㐡	나약하다 유	https://ko.wiktionary.org/w/index.php?oldid=4004367
+유	㐵	선비 유	https://ko.wiktionary.org/w/index.php?oldid=4004377
+유	丣	닭, 토끼 유	https://ko.wiktionary.org/w/index.php?oldid=3881170
+유	喻	깨우칠 유	https://ko.wiktionary.org/w/index.php?oldid=3399912
+유	寙	게으를 유	https://en.wiktionary.org/w/index.php?oldid=87575181
+유	桵	참나무 유	https://ko.wiktionary.org/w/index.php?oldid=4039472
+유	濰	강 이름 유	https://ja.wiktionary.org/w/index.php?oldid=2163399
+유	瑈	옥 이름 유	https://ja.wiktionary.org/w/index.php?oldid=2090550
+유	葇	향유 유	https://ko.wikisource.org/w/index.php?oldid=430857
+유	蜏	하루살이 유	https://ja.wiktionary.org/w/index.php?oldid=2035395
+유	蝣	하루살이 유	https://ko.wikisource.org/w/index.php?oldid=430865
+유	迶	걸음 유	https://ja.wiktionary.org/w/index.php?oldid=2038525
+유	鈾	우라늄 유	https://ko.wiktionary.org/w/index.php?oldid=3909591
+유	銪	유로퓸 유	https://ko.wiktionary.org/w/index.php?oldid=3909650
+육	㥔	두근거리다 육	https://ko.wiktionary.org/w/index.php?oldid=4004425
+육	宍	고기 육	https://ko.wiktionary.org/w/index.php?oldid=3889558
+육	淯	강 이름 육	https://en.wiktionary.org/w/index.php?oldid=93266297
+육	蒮	부추 육	https://ko.wiktionary.org/w/index.php?oldid=3905340
+윤	䦞	윤달 윤	https://en.wiktionary.org/w/index.php?oldid=87583465
+윤	昀	햇빛 윤	https://ko.wiktionary.org/w/index.php?oldid=4386953
+윤	鋆	금 윤	https://fr.wiktionary.org/w/index.php?oldid=40030444
+윤	閠	윤달 윤	https://en.wiktionary.org/w/index.php?oldid=91724669
+율	䫻	큰 바람 율	https://ja.wiktionary.org/w/index.php?oldid=2002232
+율	鴥	빨리 날 율	https://ja.wiktionary.org/w/index.php?oldid=2274161
+은	㐆	돌아갈 은	https://ko.wiktionary.org/w/index.php?oldid=4010818
+은	㒚	기댈 은	https://ko.wiktionary.org/w/index.php?oldid=4010899
+은	㕶	대답할 은	https://ko.wiktionary.org/w/index.php?oldid=4010914
+은	㙬	지경 은	https://ko.wiktionary.org/w/index.php?oldid=4010915
+은	㡥	쌀 은	https://ko.wiktionary.org/w/index.php?oldid=4010902
+은	㤙	은혜 은	https://ko.wiktionary.org/w/index.php?oldid=4032381
+은	㥯	삼갈 은	https://ko.wiktionary.org/w/index.php?oldid=4010867
+은	㥼	그칠 은	https://ko.wiktionary.org/w/index.php?oldid=4383249
+은	㦩	슬퍼할 은	https://ko.wiktionary.org/w/index.php?oldid=4010906
+은	㴈	찌꺼기 은	https://ko.wiktionary.org/w/index.php?oldid=4010919
+은	㶏	강 이름 은	https://ko.wiktionary.org/w/index.php?oldid=4010828
+은	㹜	개가 싸울 은	https://ko.wiktionary.org/w/index.php?oldid=4011097
+은	㹞	으르렁거릴 은	https://ko.wiktionary.org/w/index.php?oldid=4011099
+은	䅰	풀 이름 은	https://ko.wiktionary.org/w/index.php?oldid=4010833
+은	䇵	악기 이름 은	https://ko.wiktionary.org/w/index.php?oldid=4010912
+은	䌥	꿰맬 은	https://ko.wiktionary.org/w/index.php?oldid=4032255
+은	䓄	풀이 무성한 모양 은	https://ko.wiktionary.org/w/index.php?oldid=4010922
+은	䖐	범의 소리 은	https://ko.wiktionary.org/w/index.php?oldid=4011102
+은	䖜	두 호랑이 싸우는 소리 은	https://ko.wiktionary.org/w/index.php?oldid=4011104
+은	䨸	구름 모양 은	https://ko.wiktionary.org/w/index.php?oldid=4010920
+은	䭡	초대할 은	https://ko.wiktionary.org/w/index.php?oldid=4032257
+은	䴦	짐승 이름 은	https://ko.wiktionary.org/w/index.php?oldid=4011095
+은	嗯	대답할 은	https://ko.wiktionary.org/w/index.php?oldid=4010754
+은	垦	땅끝 은	https://ko.wiktionary.org/w/index.php?oldid=4010768
+은	峎	산 이름 은	https://ko.wiktionary.org/w/index.php?oldid=4010788
+은	峾	물 맴도는 모양 은	https://ko.wiktionary.org/w/index.php?oldid=4010829
+은	嶾	산 높을 은	https://ko.wiktionary.org/w/index.php?oldid=4010784
+은	懚	기댈 은	https://ko.wiktionary.org/w/index.php?oldid=4010791
+은	摁	누를 은	https://ko.wiktionary.org/w/index.php?oldid=4010781
+은	斦	모탕 은	https://ko.wiktionary.org/w/index.php?oldid=4010783
+은	檃	도지개 은	https://ko.wiktionary.org/w/index.php?oldid=4010758
+은	檭	은행나무 은	https://ko.wiktionary.org/w/index.php?oldid=4010764
+은	櫽	바로잡을 은	https://ko.wiktionary.org/w/index.php?oldid=4010868
+은	泿	물가 은	https://ko.wiktionary.org/w/index.php?oldid=4010761
+은	濦	강 이름 은	https://ko.wiktionary.org/w/index.php?oldid=4010766
+은	煾	숯불 은	https://ko.wiktionary.org/w/index.php?oldid=4010787
+은	犾	개가 싸울 은	https://ko.wiktionary.org/w/index.php?oldid=4011098
+은	猌	개 성낼 은	https://ko.wiktionary.org/w/index.php?oldid=4010841
+은	瘾	두드러기 은	https://ko.wiktionary.org/w/index.php?oldid=4010782
+은	磤	우렛소리 은	https://ko.wiktionary.org/w/index.php?oldid=4010790
+은	穏	편안할 은	https://ko.wiktionary.org/w/index.php?oldid=4010805
+은	蒑	풀빛 푸른 은	https://ko.wiktionary.org/w/index.php?oldid=4010765
+은	蒽	풀 이름 은	https://ko.wiktionary.org/w/index.php?oldid=4677516
+은	蘟	나물 이름 은	https://ko.wiktionary.org/w/index.php?oldid=4010763
+은	訚	온화할 은	https://ko.wiktionary.org/w/index.php?oldid=4010812
+은	訢	화평할 은	https://ko.wiktionary.org/w/index.php?oldid=4039829
+은	讔	수수께끼 은	https://ko.wiktionary.org/w/index.php?oldid=4010830
+은	银	은, 은빛, 빛날 은	https://ko.wiktionary.org/w/index.php?oldid=4010890
+은	隐	숨을 은	https://ko.wiktionary.org/w/index.php?oldid=4010889
+은	隠	숨을 은	https://ko.wiktionary.org/w/index.php?oldid=4010757
+은	齦	잇몸 은	https://ko.wiktionary.org/w/index.php?oldid=4010846
+을	釔	이트륨 을	https://ko.wiktionary.org/w/index.php?oldid=3909545
+음	䪩	읊을 음	https://en.wiktionary.org/w/index.php?oldid=85169673
+음	侌	그늘 음	https://ko.wiktionary.org/w/index.php?oldid=4485952
+음	瘖	벙어리 음	https://ja.wiktionary.org/w/index.php?oldid=2275771
+음	荫	그늘 음	https://ko.wiktionary.org/w/index.php?oldid=4039542
+음	趛	빨리 갈 음	https://ja.wiktionary.org/w/index.php?oldid=2169651
+음	飲	마시다 음	https://ko.wiktionary.org/w/index.php?oldid=3451876
+응	応	응하다 응	https://ko.wiktionary.org/w/index.php?oldid=4393684
+의	义	옳다 의	https://ko.wiktionary.org/w/index.php?oldid=4389899
+의	冝	마땅할 의	https://ko.wiktionary.org/w/index.php?oldid=3884045
+의	旖	기 나부낄 의	https://ja.wiktionary.org/w/index.php?oldid=2026140
+의	蚁	개미 의	https://ko.wiktionary.org/w/index.php?oldid=3905589
+의	銥	이리듐 의	https://ko.wiktionary.org/w/index.php?oldid=3909648
+의	鐿	이테르븀 의	https://ko.wiktionary.org/w/index.php?oldid=3909779
+이	㑆	게으르다 이	https://ko.wiktionary.org/w/index.php?oldid=4004386
+이	㑥	업신여길 이	https://en.wiktionary.org/w/index.php?oldid=87571028
+이	㕥	써 이	https://ko.wiktionary.org/w/index.php?oldid=4004413
+이	㠯	써 이	https://ko.wiktionary.org/w/index.php?oldid=4049901
+이	㯩	털 장식 이	https://ko.wiktionary.org/w/index.php?oldid=4004430
+이	㰘	나무 이름 이	https://ko.wiktionary.org/w/index.php?oldid=4004431
+이	乁	흐르다 이	https://ko.wiktionary.org/w/index.php?oldid=3881452
+이	圯	흙다리 이	https://en.wiktionary.org/w/index.php?oldid=91717489
+이	坨	땅 이름 이	https://ko.wiktionary.org/w/index.php?oldid=3887880
+이	尒	너 이	https://ko.wiktionary.org/w/index.php?oldid=3404391
+이	廙	공경할 이	https://ja.wiktionary.org/w/index.php?oldid=2032796
+이	弍	두 이	https://ko.wiktionary.org/w/index.php?oldid=3891415
+이	杝	피나무 이	https://ja.wiktionary.org/w/index.php?oldid=2294062
+이	栭	두공 이	https://ko.wikisource.org/w/index.php?oldid=430855
+이	樲	멧대추나무 이	https://ko.wikisource.org/w/index.php?oldid=430854
+이	歋	서로 웃을 이	https://en.wiktionary.org/w/index.php?oldid=89475375
+이	珆	옥돌 이	https://ko.wiktionary.org/w/index.php?oldid=3899980
+이	羡	고을 이름 이	https://ja.wiktionary.org/w/index.php?oldid=2120429
+이	苢	질경이 이	https://ko.wikisource.org/w/index.php?oldid=430857
+이	蛜	쥐며느리 이	https://ko.wikisource.org/w/index.php?oldid=430865
+이	螔	달팽이 이	https://en.wiktionary.org/w/index.php?oldid=89532099
+익	嗌	목구멍 익	https://ja.wiktionary.org/w/index.php?oldid=2358634
+인	䏰	지렁이 인	https://ja.wiktionary.org/w/index.php?oldid=2299191
+인	䲟	빨판상어 인	https://ko.wiktionary.org/w/index.php?oldid=4039859
+인	囙	인하다 인	https://ko.wiktionary.org/w/index.php?oldid=4393200
+인	岃	산 높은 모양 인	https://en.wiktionary.org/w/index.php?oldid=85539111
+인	朄	작은 북 인	https://ja.wiktionary.org/w/index.php?oldid=2190103
+인	牣	찰 인	https://ko.wiktionary.org/w/index.php?oldid=3409587
+인	銦	인듐 인	https://ko.wiktionary.org/w/index.php?oldid=3909649
+일	壱	한, 갖은한, 혼돈 일	https://ko.wiktionary.org/w/index.php?oldid=3888225
+일	弌	하나 일	https://ko.wiktionary.org/w/index.php?oldid=3891414
+일	轶	앞지르다 일	https://ko.wiktionary.org/w/index.php?oldid=4039512
+일	辷	미끄러질 일	https://en.wiktionary.org/w/index.php?oldid=92201911
+일	镒	무게 이름 일	https://ko.wiktionary.org/w/index.php?oldid=4390672
+입	圦	수문 입	https://ko.wiktionary.org/w/index.php?oldid=4039720
+입	杁	들 입	https://ja.wiktionary.org/w/index.php?oldid=2114046
+입	魞	들 입	https://ja.wiktionary.org/w/index.php?oldid=2033732
+입	鳰	들 입	https://ja.wiktionary.org/w/index.php?oldid=2365497
+잉	㑞	딸려보낼 잉	https://en.wiktionary.org/w/index.php?oldid=87571018
+자	㾅	결점 자	https://ja.wiktionary.org/w/index.php?oldid=2189332
+자	姊	손위 누이 자	https://ko.wiktionary.org/w/index.php?oldid=4393527
+자	孳	부지런할 자	https://ja.wiktionary.org/w/index.php?oldid=2276049
+자	宱	너그러울 자	https://en.wiktionary.org/w/index.php?oldid=90923811
+자	秭	큰 수 자	https://ko.wiktionary.org/w/index.php?oldid=3902206
+자	薺	남가새 자	https://ja.wiktionary.org/w/index.php?oldid=2182239
+자	蚝	쐐기 자	https://en.wiktionary.org/w/index.php?oldid=87589728
+자	骴	삭은 뼈 자	https://ko.wikisource.org/w/index.php?oldid=430867
+자	鷀	가마우지 자	https://ko.wikisource.org/w/index.php?oldid=430858
+작	㑅	짓다 작	https://ko.wiktionary.org/w/index.php?oldid=4004385
+작	䦃	괭이 작	https://ko.wiktionary.org/w/index.php?oldid=4039825
+잘	乽	봉호 잘	https://en.wiktionary.org/w/index.php?oldid=83862382
+잠	䳥	작은 새 잠	https://en.wiktionary.org/w/index.php?oldid=86575158
+잠	湛	맑을 잠	https://ja.wiktionary.org/w/index.php?oldid=2036726
+잠	蘸	담글 잠	https://ja.wiktionary.org/w/index.php?oldid=2294954
+잠	蹔	잠시 잠	https://ja.wiktionary.org/w/index.php?oldid=2026029
+잡	嘁	탄식하다, 부끄러워하다 잡	https://ko.wiktionary.org/w/index.php?oldid=3887213
+잡	帀	두를 잡	https://ko.wiktionary.org/w/index.php?oldid=3890755
+잡	煠	데칠 잡	https://ja.wiktionary.org/w/index.php?oldid=2176606
+장	丬	널조각 장	https://ko.wiktionary.org/w/index.php?oldid=3881213
+장	仧	길다 장	https://ko.wiktionary.org/w/index.php?oldid=3404386
+장	场	마당 장	https://ko.wiktionary.org/w/index.php?oldid=4393238
+장	墏	터 장	https://ja.wiktionary.org/w/index.php?oldid=2177397
+장	嫜	시부모 장	https://ja.wiktionary.org/w/index.php?oldid=2274698
+장	将	장수, 장차 장	https://ko.wiktionary.org/w/index.php?oldid=4392850
+장	膓	창자 장	https://ko.wikisource.org/w/index.php?oldid=430867
+장	蔵	감출 장	https://ko.wiktionary.org/w/index.php?oldid=3947563
+장	酱	장 장	https://ko.wiktionary.org/w/index.php?oldid=4039663
+장	醤	장 장	https://ko.wiktionary.org/w/index.php?oldid=4039665
+장	长	길다 장	https://ko.wiktionary.org/w/index.php?oldid=4390166
+장	駔	준마 장	https://ko.wiktionary.org/w/index.php?oldid=3911651
+재	㒲	재물 재	https://ko.wiktionary.org/w/index.php?oldid=4004406
+재	㢤	비롯할 재	https://ja.wiktionary.org/w/index.php?oldid=2082452
+재	㦲	어조사 재	https://ko.wiktionary.org/w/index.php?oldid=4004426
+재	扗	있다 재	https://ko.wiktionary.org/w/index.php?oldid=4393155
+재	菑	재앙 재	https://ja.wiktionary.org/w/index.php?oldid=2169120
+쟁	争	다투다 쟁	https://ko.wiktionary.org/w/index.php?oldid=4392480
+쟁	崝	가파를 쟁	https://ja.wiktionary.org/w/index.php?oldid=2032649
+쟁	掁	닿다 쟁	https://ko.wiktionary.org/w/index.php?oldid=3893693
+저	㑏	우두커니 저	https://en.wiktionary.org/w/index.php?oldid=92159939
+저	仾	낮다 저	https://ko.wiktionary.org/w/index.php?oldid=3966672
+저	伫	우두커니 서다 저	https://ko.wiktionary.org/w/index.php?oldid=3882388
+저	翥	날아오를 저	https://ja.wiktionary.org/w/index.php?oldid=2131821
+저	諸	김치 저	https://en.wiktionary.org/w/index.php?oldid=92162867
+저	阺	비탈 저	https://ja.wiktionary.org/w/index.php?oldid=2312649
+저	鴡	물수리 저	https://ko.wikisource.org/w/index.php?oldid=430858
+적	㒀	거리낌 없다 적	https://ko.wiktionary.org/w/index.php?oldid=4004400
+적	㣙	걷는 모양 적	https://ko.wiktionary.org/w/index.php?oldid=4004419
+적	积	쌓다 적	https://ko.wiktionary.org/w/index.php?oldid=3902207
+적	籊	가늘고 길 적	https://ja.wiktionary.org/w/index.php?oldid=2128698
+적	頔	음역자 적	https://en.wiktionary.org/w/index.php?oldid=92163223
+전	䏝	저민 고기 전	https://ko.wiktionary.org/w/index.php?oldid=4039813
+전	专	오로지 전	https://ko.wiktionary.org/w/index.php?oldid=4390305
+전	伝	전하다 전	https://ko.wiktionary.org/w/index.php?oldid=4393266
+전	戩	다할 전	https://fr.wiktionary.org/w/index.php?oldid=40017454
+전	旜	기 전	https://en.wiktionary.org/w/index.php?oldid=92200645
+전	氊	모전 전	https://ko.wiktionary.org/w/index.php?oldid=3897357
+전	沺	물가 없을 전	https://zh.wiktionary.org/w/index.php?oldid=9948878
+전	滇	성할 전	https://en.wiktionary.org/w/index.php?oldid=95767925
+전	瘨	앓을 전	https://ja.wiktionary.org/w/index.php?oldid=2294792
+전	碘	요오드 전	https://ja.wiktionary.org/w/index.php?oldid=2037765
+전	磌	돌 떨어지는 소리 전	https://ja.wiktionary.org/w/index.php?oldid=2183476
+전	緾	얽히다 전	https://ko.wiktionary.org/w/index.php?oldid=3903414
+전	転	구르다 전	https://ko.wiktionary.org/w/index.php?oldid=4006330
+전	鄟	나라 이름 전	https://ja.wiktionary.org/w/index.php?oldid=2140063
+절	㑜	새기다 절	https://ko.wiktionary.org/w/index.php?oldid=4004392
+절	㔾	병부 절	https://ko.wiktionary.org/w/index.php?oldid=4032336
+절	节	마디 절	https://ko.wiktionary.org/w/index.php?oldid=3904891
+점	垫	빠지다 점	https://ko.wiktionary.org/w/index.php?oldid=3887904
+점	渐	점점 점	https://ko.wiktionary.org/w/index.php?oldid=3898453
+점	笘	채찍 점	https://fr.wiktionary.org/w/index.php?oldid=40024242
+점	蛅	쐐기 점	https://ko.wiktionary.org/w/index.php?oldid=3905598
+점	覘	엿볼 점	https://fr.wiktionary.org/w/index.php?oldid=40028052
+접	㑙	천한 사람 접	https://ko.wiktionary.org/w/index.php?oldid=4004391
+정	䇸	대자리 정	https://en.wiktionary.org/w/index.php?oldid=92268808
+정	仃	홀로 걸을 정	https://ja.wiktionary.org/w/index.php?oldid=2173990
+정	净	깨끗할 정	https://ko.wiktionary.org/w/index.php?oldid=4103897
+정	啨	감정 정	https://ja.wiktionary.org/w/index.php?oldid=2285645
+정	寊	사람 이름 정	https://en.wiktionary.org/w/index.php?oldid=87575132
+정	屲	바를 정	https://en.wiktionary.org/w/index.php?oldid=82075800
+정	徎	질러갈 정	https://ko.wiktionary.org/w/index.php?oldid=3891772
+정	灯	불꽃 정	https://fr.wiktionary.org/w/index.php?oldid=40021277
+정	琔	옥빛 정	https://ja.wiktionary.org/w/index.php?oldid=2093358
+정	甼	논두렁 정	https://ja.wiktionary.org/w/index.php?oldid=2283956
+정	盯	똑바로 보다 정	https://ko.wiktionary.org/w/index.php?oldid=3901206
+정	艼	구장 정	https://ja.wiktionary.org/w/index.php?oldid=2169762
+정	蟶	긴맛 정	https://ko.wikisource.org/w/index.php?oldid=430864
+정	郑	정나라, 성 정	https://ko.wiktionary.org/w/index.php?oldid=3909155
+정	鋥	칼날 세울 정	https://fr.wiktionary.org/w/index.php?oldid=40030548
+정	阷	언덕 이름 정	https://ja.wiktionary.org/w/index.php?oldid=2312651
+정	静	고요할 정	https://ko.wiktionary.org/w/index.php?oldid=4392478
+정	頲	곧을 정	https://ja.wiktionary.org/w/index.php?oldid=2177140
+정	顁	이마 정	https://ko.wikisource.org/w/index.php?oldid=430867
+제	㐧	차례 제	https://ko.wiktionary.org/w/index.php?oldid=4004368
+제	㑪	무리 제	https://ko.wiktionary.org/w/index.php?oldid=4004395
+제	䃅	흑석 제	https://ko.wiktionary.org/w/index.php?oldid=4039857
+제	䶒	좋을 제	https://ja.wiktionary.org/w/index.php?oldid=2021364
+제	侪	무리 제	https://ko.wiktionary.org/w/index.php?oldid=3882712
+제	厗	당제석 제	https://ko.wiktionary.org/w/index.php?oldid=3885752
+제	徲	왕래할 제	https://ko.wiktionary.org/w/index.php?oldid=3891867
+제	挤	밀칠 제	https://ko.wiktionary.org/w/index.php?oldid=3401634
+제	渧	울 제	https://ja.wiktionary.org/w/index.php?oldid=2346294
+제	穄	검은 기장 제	https://ko.wiktionary.org/w/index.php?oldid=4027955
+제	蠐	굼벵이 제	https://ko.wikisource.org/w/index.php?oldid=430865
+제	隮	오를 제	https://ja.wiktionary.org/w/index.php?oldid=2193268
+제	鮷	큰 메기 제	https://ja.wiktionary.org/w/index.php?oldid=2176809
+제	齐	가지런하다 제	https://ko.wiktionary.org/w/index.php?oldid=3965420
+조	㷖	비칠 조	https://en.wiktionary.org/w/index.php?oldid=84982131
+조	䆆	마른 벼 조	https://en.wiktionary.org/w/index.php?oldid=87577108
+조	䖣	벼룩 조	https://en.wiktionary.org/w/index.php?oldid=89374397
+조	䗢	벼룩 조	https://en.wiktionary.org/w/index.php?oldid=89374510
+조	吊	조상할 조	https://ko.wiktionary.org/w/index.php?oldid=4390235
+조	碉	돌집 조	https://ko.wiktionary.org/w/index.php?oldid=4039022
+조	蓧	삼태기 조	https://ja.wiktionary.org/w/index.php?oldid=2294219
+조	螬	굼벵이 조	https://ko.wikisource.org/w/index.php?oldid=430865
+졸	捽	잡을 졸	https://en.wiktionary.org/w/index.php?oldid=92728791
+졸	炪	불빛 졸	https://en.wiktionary.org/w/index.php?oldid=93664925
+졸	脺	연할 졸	https://en.wiktionary.org/w/index.php?oldid=91090637
+종	䑸	선단 종	https://ja.wiktionary.org/w/index.php?oldid=2142075
+종	傱	종종 걸음칠 종	https://en.wiktionary.org/w/index.php?oldid=95428102
+종	嵷	산 우뚝할 종	https://en.wiktionary.org/w/index.php?oldid=87576492
+종	昮	장인 종	https://ja.wiktionary.org/w/index.php?oldid=2143594
+종	糉	주악 종	https://en.wiktionary.org/w/index.php?oldid=87759088
+종	鬃	상투 종	https://ja.wiktionary.org/w/index.php?oldid=2033695
+좌	矬	키 작을 좌	https://ko.wikisource.org/w/index.php?oldid=430867
+좌	蓌	반절할 좌	https://en.wiktionary.org/w/index.php?oldid=91774576
+주	咒	빌 주	https://ko.wiktionary.org/w/index.php?oldid=3886895
+주	壴	북 주	https://en.wiktionary.org/w/index.php?oldid=90177445
+주	昼	낮 주	https://ko.wiktionary.org/w/index.php?oldid=4390516
+주	盩	때릴 주	https://ja.wiktionary.org/w/index.php?oldid=2184087
+주	罜	작은 어망 주	https://en.wiktionary.org/w/index.php?oldid=89388672
+주	薵	파 주	https://ja.wiktionary.org/w/index.php?oldid=2282007
+주	踌	머뭇거리다 주	https://ko.wiktionary.org/w/index.php?oldid=4039487
+주	躕	머뭇거리다 주	https://ko.wiktionary.org/w/index.php?oldid=4039494
+죽	鬻	죽 죽	https://ko.wiktionary.org/w/index.php?oldid=3911945
+준	㑺	준걸 준	https://ko.wiktionary.org/w/index.php?oldid=4004399
+준	夋	천천히 걷는 모양 준	https://ja.wiktionary.org/w/index.php?oldid=2157078
+준	踳	뒤섞이다 준	https://ko.wiktionary.org/w/index.php?oldid=3907881
+줏	㗟	음역자 줏	https://en.wiktionary.org/w/index.php?oldid=95493681
+중	㐺	무리 중	https://ko.wiktionary.org/w/index.php?oldid=4004380
+중	众	무리 중	https://ko.wiktionary.org/w/index.php?oldid=3882328
+중	狆	오랑캐 중	https://en.wiktionary.org/w/index.php?oldid=92201054
+즉	則	곧 즉	https://en.wiktionary.org/w/index.php?oldid=95669331
+즉	唧	두런거릴 즉	https://ja.wiktionary.org/w/index.php?oldid=2175275
+증	䗀	대합조개 증	https://en.wiktionary.org/w/index.php?oldid=93780383
+증	磳	산기슭 증	https://ja.wiktionary.org/w/index.php?oldid=2128533
+증	証	증명하다 증	https://ko.wiktionary.org/w/index.php?oldid=3997233
+지	㫖	뜻 지	https://ko.wikisource.org/w/index.php?oldid=430870
+지	䵹	거미 지	https://ja.wiktionary.org/w/index.php?oldid=2299668
+지	䶵	피리 지	https://ko.wiktionary.org/w/index.php?oldid=4004453
+지	埊	땅 지	https://ko.wiktionary.org/w/index.php?oldid=3887921
+지	禔	복 지	https://fr.wiktionary.org/w/index.php?oldid=40023851
+지	鼅	거미 지	https://ja.wiktionary.org/w/index.php?oldid=2299244
+직	樴	말뚝 직	https://ja.wiktionary.org/w/index.php?oldid=2133122
+진	㐱	숱이 많을 진	https://ko.wiktionary.org/w/index.php?oldid=4045341
+진	侭	다하다 진	https://ko.wiktionary.org/w/index.php?oldid=3882715
+진	尽	다하다 진	https://ko.wiktionary.org/w/index.php?oldid=3404208
+진	敐	기뻐하는 모양 진	https://en.wiktionary.org/w/index.php?oldid=91392743
+진	昣	밝을 진	https://ja.wiktionary.org/w/index.php?oldid=2099242
+진	真	참 진	https://ko.wiktionary.org/w/index.php?oldid=4392462
+진	臸	이를 진	https://ja.wiktionary.org/w/index.php?oldid=2034960
+진	螓	털매미 진	https://ja.wiktionary.org/w/index.php?oldid=2141650
+진	辴	웃을 진	https://ja.wiktionary.org/w/index.php?oldid=2026042
+진	进	나아가다 진	https://ko.wiktionary.org/w/index.php?oldid=4392408
+진	鎮	진압할 진	https://ko.wiktionary.org/w/index.php?oldid=3438506
+진	陈	베풀다 진	https://ko.wiktionary.org/w/index.php?oldid=3989522
+진	黰	검은 머리 진	https://ko.wiktionary.org/w/index.php?oldid=4480038
+진	𤨁	아름다운 돌 진	https://ja.wiktionary.org/w/index.php?oldid=2083660
+질	㑵	미워하다 질	https://ko.wiktionary.org/w/index.php?oldid=4004397
+질	咥	깨물 질	https://ja.wiktionary.org/w/index.php?oldid=2031938
+질	礩	주춧돌 질	https://ja.wiktionary.org/w/index.php?oldid=2177808
+질	耋	늙은이 질	https://ja.wiktionary.org/w/index.php?oldid=2172271
+집	㗱	씹을 집	https://en.wiktionary.org/w/index.php?oldid=91686299
+집	亼	삼합 집	https://ko.wiktionary.org/w/index.php?oldid=3501321
+집	执	잡다 집	https://ko.wiktionary.org/w/index.php?oldid=3893131
+집	楫	노 집	https://ko.wiktionary.org/w/index.php?oldid=3951346
+집	雦	모으다 집	https://ko.wiktionary.org/w/index.php?oldid=3501362
+집	雧	모으다 집	https://ko.wiktionary.org/w/index.php?oldid=3501366
+징	㠞	까치 콩 징	https://ko.wiktionary.org/w/index.php?oldid=4004417
+차	佌	작다 차	https://ko.wiktionary.org/w/index.php?oldid=3882454
+차	扠	작살 차	https://en.wiktionary.org/w/index.php?oldid=92200522
+차	杈	가지 차	https://ja.wiktionary.org/w/index.php?oldid=2188975
+차	汊	물 갈래지을 차	https://en.wiktionary.org/w/index.php?oldid=93667288
+착	鑡	큰 금덩이 착	https://ja.wiktionary.org/w/index.php?oldid=2099194
+찬	饡	국말이 찬	https://ko.wiktionary.org/w/index.php?oldid=3911547
+창	㒉	실심하다 창	https://ko.wiktionary.org/w/index.php?oldid=4004401
+창	摤	찌를 창	https://en.wiktionary.org/w/index.php?oldid=84975998
+채	瘵	앓을 채	https://ja.wiktionary.org/w/index.php?oldid=2282008
+채	虿	전갈 채	https://ko.wiktionary.org/w/index.php?oldid=3905588
+채	蠆	전갈 채	https://ko.wikisource.org/w/index.php?oldid=430865
+책	拺	붙들다 책	https://ko.wiktionary.org/w/index.php?oldid=3893519
+책	皟	맑을 책	https://en.wiktionary.org/w/index.php?oldid=91791813
+척	踢	찰 척	https://ko.wiktionary.org/w/index.php?oldid=3985197
+척	鶺	할미새 척	https://ko.wikisource.org/w/index.php?oldid=430858
+천	㣤	밟을 천	https://ko.wiktionary.org/w/index.php?oldid=4004420
+천	忏	뉘우치다 천	https://ko.wiktionary.org/w/index.php?oldid=3891995
+천	棈	나무 이름 천	https://ja.wiktionary.org/w/index.php?oldid=2190058
+천	腨	장딴지 천	https://ko.wikisource.org/w/index.php?oldid=430867
+천	茜	꼭두서니 천	https://en.wiktionary.org/w/index.php?oldid=92690469
+철	䒆	배 철	https://en.wiktionary.org/w/index.php?oldid=87579504
+철	铁	쇠 철	https://ko.wiktionary.org/w/index.php?oldid=3909840
+철	驖	구렁말 철	https://ja.wiktionary.org/w/index.php?oldid=2033638
+첨	㐁	핥다 첨	https://ko.wiktionary.org/w/index.php?oldid=4004357
+첨	㑒	다 첨	https://ko.wiktionary.org/w/index.php?oldid=4393185
+첨	佥	여러, 모두 첨	https://ko.wiktionary.org/w/index.php?oldid=4393186
+첨	籡	대나무 첨	https://ko.wiktionary.org/w/index.php?oldid=3966663
+첩	倿	첩 첩	https://ko.wiktionary.org/w/index.php?oldid=3883059
+첩	畳	거듭, 겹쳐질 첩	https://ko.wiktionary.org/w/index.php?oldid=4007901
+청	䴖	푸른 백로 청	https://ko.wiktionary.org/w/index.php?oldid=4039856
+청	厅	관청 청	https://ko.wiktionary.org/w/index.php?oldid=4393547
+청	听	들을 청	https://ko.wiktionary.org/w/index.php?oldid=4010859
+청	碃	푸른 돌 청	https://ja.wiktionary.org/w/index.php?oldid=2182049
+체	䗖	무지개 체	https://ko.wiktionary.org/w/index.php?oldid=4039861
+체	䴘	논병아리 체	https://ko.wiktionary.org/w/index.php?oldid=4039862
+체	搋	가를 체	https://en.wiktionary.org/w/index.php?oldid=89754177
+체	薙	깎을 체	https://ja.wiktionary.org/w/index.php?oldid=2031215
+초	㤘	고집 세다 초	https://ko.wiktionary.org/w/index.php?oldid=4039817
+초	俏	닮을 초	https://ja.wiktionary.org/w/index.php?oldid=2144759
+촉	烛	촛불 촉	https://ko.wiktionary.org/w/index.php?oldid=4039730
+촉	蠋	나비 애벌레 촉	https://ja.wiktionary.org/w/index.php?oldid=2352375
+촌	籿	데시미터 촌	https://ko.wiktionary.org/w/index.php?oldid=3902844
+총	㹅	다 총	https://ko.wiktionary.org/w/index.php?oldid=4004434
+총	䕺	떨기 총	https://ja.wiktionary.org/w/index.php?oldid=2133121
+총	丛	모이다 총	https://ko.wiktionary.org/w/index.php?oldid=3881142
+총	藂	떨기 총	https://ja.wiktionary.org/w/index.php?oldid=2133120
+최	槯	나무 쌓을 최	https://en.wiktionary.org/w/index.php?oldid=92200831
+최	脧	덜 최	https://fr.wiktionary.org/w/index.php?oldid=40034137
+추	㑇	영리하다 추	https://ko.wiktionary.org/w/index.php?oldid=4039840
+추	㑳	고용되다 추	https://ko.wiktionary.org/w/index.php?oldid=4040204
+추	䐐	오금 추	https://ko.wikisource.org/w/index.php?oldid=430867
+추	䝙	이리 추	https://ko.wiktionary.org/w/index.php?oldid=4039854
+추	貙	이리 추	https://ko.wiktionary.org/w/index.php?oldid=4040206
+추	趍	달아날 추	https://ko.wiktionary.org/w/index.php?oldid=3907788
+추	雏	병아리 추	https://ko.wiktionary.org/w/index.php?oldid=4039574
+추	駎	다투어 달릴 추	https://en.wiktionary.org/w/index.php?oldid=87585976
+추	鬌	머리털 빠질 추	https://ja.wiktionary.org/w/index.php?oldid=2236344
+추	鬏	쪽 추	https://ko.wiktionary.org/w/index.php?oldid=3911926
+추	齺	이 부러질 추	https://ja.wiktionary.org/w/index.php?oldid=2034090
+축	㗤	부끄러워하다 축	https://ko.wiktionary.org/w/index.php?oldid=4004414
+축	丒	소 축	https://ko.wiktionary.org/w/index.php?oldid=3533981
+축	斣	맞바꿀 축	https://ja.wiktionary.org/w/index.php?oldid=2208396
+축	鱁	창난젓 축	https://ja.wiktionary.org/w/index.php?oldid=2271390
+춘	䲠	삼치 춘	https://ko.wiktionary.org/w/index.php?oldid=4039864
+출	㑁	짧다 출	https://ko.wiktionary.org/w/index.php?oldid=4004382
+충	㤝	가슴이 두근거리다 충	https://ko.wiktionary.org/w/index.php?oldid=4004422
+충	珫	귀 옥고리 충	https://fr.wiktionary.org/w/index.php?oldid=40022160
+충	茺	익모초 충	https://ko.wikisource.org/w/index.php?oldid=430852
+취	㱖	기다릴 취	https://en.wiktionary.org/w/index.php?oldid=84803211
+측	侧	곁 측	https://ko.wiktionary.org/w/index.php?oldid=3882711
+측	昃	기울 측	https://ko.wiktionary.org/w/index.php?oldid=4032411
+측	昗	해 기울다 측	https://ko.wiktionary.org/w/index.php?oldid=3966664
+측	汄	물굽이 측	https://ko.wiktionary.org/w/index.php?oldid=3897645
+츤	齔	이 갈 츤	https://en.wiktionary.org/w/index.php?oldid=95768957
+츰	闖	엿볼 츰	https://fr.wiktionary.org/w/index.php?oldid=40031300
+치	俿	수레바퀴 치	https://ko.wiktionary.org/w/index.php?oldid=4480408
+치	值	값 치	https://ko.wiktionary.org/w/index.php?oldid=3883053
+치	廌	해태 치	https://ja.wiktionary.org/w/index.php?oldid=2032790
+치	炽	성하다 치	https://ko.wiktionary.org/w/index.php?oldid=4039547
+치	眵	눈곱 치	https://ko.wikisource.org/w/index.php?oldid=430867
+치	茬	풀 우거진 모양 치	https://ja.wiktionary.org/w/index.php?oldid=2363041
+치	郗	고을 이름 치	https://ja.wiktionary.org/w/index.php?oldid=2350680
+치	齝	새김질할 치	https://ja.wiktionary.org/w/index.php?oldid=2034069
+치	齿	이 치	https://ko.wiktionary.org/w/index.php?oldid=4010816
+칙	则	법 칙	https://ko.wiktionary.org/w/index.php?oldid=3884489
+칙	趩	걷는 소리 칙	https://ja.wiktionary.org/w/index.php?oldid=2280400
+친	寴	친할 친	https://en.wiktionary.org/w/index.php?oldid=81447788
+친	藽	무궁화 친	https://fr.wiktionary.org/w/index.php?oldid=40027047
+칠	㐂	기쁠 칠	https://ja.wiktionary.org/w/index.php?oldid=2220576
+칠	㓒	옻 칠	https://ja.wiktionary.org/w/index.php?oldid=2020833
+칠	㯃	옻나무 칠	https://ko.wikisource.org/w/index.php?oldid=430854
+침	伔	맞히다 침	https://ko.wiktionary.org/w/index.php?oldid=3882327
+침	梣	물푸레나무 침	https://en.wiktionary.org/w/index.php?oldid=92161653
+침	鮼	물고기 이름 침	https://ja.wiktionary.org/w/index.php?oldid=2186859
+칩	漐	땀나다 칩	https://ko.wiktionary.org/w/index.php?oldid=3898696
+칩	蛰	숨다 칩	https://ko.wiktionary.org/w/index.php?oldid=3905620
+칩	釞	쇠그릇 칩	https://ko.wiktionary.org/w/index.php?oldid=3909555
+쾌	儈	거간 쾌	https://ko.wikisource.org/w/index.php?oldid=430871
+쾌	筷	젓가락 쾌	https://ja.wiktionary.org/w/index.php?oldid=2092037
+타	吒	꾸짖을 타	https://ko.wiktionary.org/w/index.php?oldid=3401250
+타	垞	언덕 타	https://fr.wiktionary.org/w/index.php?oldid=40013601
+타	尮	절름발이 타	https://en.wiktionary.org/w/index.php?oldid=81447793
+타	岮	비탈 타	https://en.wiktionary.org/w/index.php?oldid=89536467
+타	涶	침 타	https://ko.wikisource.org/w/index.php?oldid=430867
+탁	乇	부탁하다 탁	https://ko.wiktionary.org/w/index.php?oldid=4393154
+탁	伲	너 탁	https://ko.wiktionary.org/w/index.php?oldid=3882405
+탁	桌	높을 탁	https://ko.wiktionary.org/w/index.php?oldid=3990239
+탄	碳	탄소 탄	https://ja.wiktionary.org/w/index.php?oldid=2181137
+탈	梲	벗을 탈	https://ja.wiktionary.org/w/index.php?oldid=2275762
+탐	忐	마음 허할 탐	https://ja.wiktionary.org/w/index.php?oldid=2100128
+탕	簜	왕대 탕	https://ko.wiktionary.org/w/index.php?oldid=3902793
+태	囼	아이 밸 태	https://en.wiktionary.org/w/index.php?oldid=86759972
+태	孡	아이 배다 태	https://ko.wiktionary.org/w/index.php?oldid=3889361
+태	态	모습 태	https://ko.wiktionary.org/w/index.php?oldid=4390509
+태	炲	그을음 태	https://ko.wikisource.org/w/index.php?oldid=431074
+태	駄	실을 태	https://ja.wiktionary.org/w/index.php?oldid=2181562
+택	烢	찢어질 택	https://en.wiktionary.org/w/index.php?oldid=90149113
+탱	㯑	탱자나무 탱	https://en.wiktionary.org/w/index.php?oldid=78251596
+탱	牚	버팀목 탱	https://ko.wiktionary.org/w/index.php?oldid=3899532
+토	菟	새삼 토	https://ko.wikisource.org/w/index.php?oldid=430852
+토	釷	토륨 토	https://ko.wiktionary.org/w/index.php?oldid=3909567
+톨	㐋	음역자 톨	https://ko.wiktionary.org/w/index.php?oldid=4004363
+퇴	䊚	떡 퇴	https://en.wiktionary.org/w/index.php?oldid=92260780
+퇴	䜃	떨어질 퇴	https://en.wiktionary.org/w/index.php?oldid=91534221
+퇴	䨺	구름 모양 퇴	https://ko.wiktionary.org/w/index.php?oldid=4004446
+퇴	䭔	떡 퇴	https://en.wiktionary.org/w/index.php?oldid=89325078
+퇴	搥	던질 퇴	https://en.wiktionary.org/w/index.php?oldid=92200595
+퇴	蓷	익모초 퇴	https://ko.wikisource.org/w/index.php?oldid=430852
+퇴	頽	무너질 퇴	https://ko.wiktionary.org/w/index.php?oldid=3534733
+퇴	魋	붉은 곰 퇴	https://ko.wiktionary.org/w/index.php?oldid=3911964
+투	闘	싸우다, 싸움 투	https://ko.wiktionary.org/w/index.php?oldid=4039520
+투	鬬	만날 투	https://ko.wiktionary.org/w/index.php?oldid=3911940
+투	鬭	싸우다, 싸움 투	https://ko.wiktionary.org/w/index.php?oldid=4052742
+특	忑	마음 허할 특	https://ja.wiktionary.org/w/index.php?oldid=2105070
+틈	闯	엿보다 틈	https://ko.wiktionary.org/w/index.php?oldid=4039964
+파	㗞	소리 지를 파	https://ko.wiktionary.org/w/index.php?oldid=4045345
+파	蔢	박하 파	https://ko.wikisource.org/w/index.php?oldid=430857
+파	袙	휘장 파	https://en.wiktionary.org/w/index.php?oldid=91731007
+파	豝	암퇘지 파	https://ko.wiktionary.org/w/index.php?oldid=4386627
+팔	㭭	고무래 팔	https://ja.wiktionary.org/w/index.php?oldid=2339980
+팔	仈	성씨 팔	https://ja.wiktionary.org/w/index.php?oldid=2213725
+팔	哵	울 팔	https://ja.wiktionary.org/w/index.php?oldid=2026881
+팔	朳	고무래 팔	https://ko.wiktionary.org/w/index.php?oldid=3895934
+팔	汃	물결 치는 소리 팔	https://ko.wiktionary.org/w/index.php?oldid=3897644
+팔	玐	옥 소리 팔	https://ja.wiktionary.org/w/index.php?oldid=2090812
+팔	釟	쇠불리다 팔	https://ko.wiktionary.org/w/index.php?oldid=3909556
+패	鋇	쇠뭉치 패	https://ja.wiktionary.org/w/index.php?oldid=2033109
+팽	㑟	거짓 팽	https://ko.wiktionary.org/w/index.php?oldid=4004393
+팽	闏	문바람 팽	https://en.wiktionary.org/w/index.php?oldid=72051042
+편	䭏	떡 편	https://en.wiktionary.org/w/index.php?oldid=84075148
+편	匾	얇다 편	https://ko.wiktionary.org/w/index.php?oldid=3885305
+편	徧	두루 미칠 편	https://ko.wiktionary.org/w/index.php?oldid=3891822
+편	萹	마디풀 편	https://fr.wiktionary.org/w/index.php?oldid=40026489
+편	貵	재물 늘다 편	https://ko.wiktionary.org/w/index.php?oldid=3907424
+평	胓	굳기름 평	https://en.wiktionary.org/w/index.php?oldid=91664573
+평	駍	수레 소리 평	https://ko.wiktionary.org/w/index.php?oldid=3911640
+포	儤	번 들 포	https://fr.wiktionary.org/w/index.php?oldid=40011493
+포	皰	여드름 포	https://ko.wikisource.org/w/index.php?oldid=430867
+포	脬	오줌통 포	https://ko.wikisource.org/w/index.php?oldid=430867
+포	跑	허빌 포	https://en.wiktionary.org/w/index.php?oldid=95768616
+포	酺	연회 포	https://ja.wiktionary.org/w/index.php?oldid=2294719
+포	麃	큰사슴 포	https://ja.wiktionary.org/w/index.php?oldid=2098785
+포	麭	떡 포	https://ja.wiktionary.org/w/index.php?oldid=2207045
+표	蔈	능소화 표	https://ko.wiktionary.org/w/index.php?oldid=3905385
+표	薸	개구리밥 표	https://ko.wikisource.org/w/index.php?oldid=430852
+표	闝	날래다 표	https://ko.wiktionary.org/w/index.php?oldid=3910118
+풍	丰	풍채 풍	https://en.wiktionary.org/w/index.php?oldid=92199837
+풍	堸	벌레집 풍	https://ja.wiktionary.org/w/index.php?oldid=2294233
+풍	寷	큰 집 풍	https://en.wiktionary.org/w/index.php?oldid=81447789
+풍	酆	나라 이름 풍	https://ja.wiktionary.org/w/index.php?oldid=2350658
+풍	飌	바람 풍	https://ja.wiktionary.org/w/index.php?oldid=2216090
+피	氕	프로튬 피	https://ko.wiktionary.org/w/index.php?oldid=4050350
+피	骳	굽을 피	https://ja.wiktionary.org/w/index.php?oldid=2013796
+필	鮅	송어 필	https://ja.wiktionary.org/w/index.php?oldid=2033751
+하	㙤	틈 하	https://en.wiktionary.org/w/index.php?oldid=84936502
+하	哧	으를 하	https://ja.wiktionary.org/w/index.php?oldid=2358627
+하	圷	낮은땅 하	https://ja.wiktionary.org/w/index.php?oldid=2032152
+하	虾	새우 하	https://ja.wiktionary.org/w/index.php?oldid=2009560
+학	学	배우다 학	https://ko.wiktionary.org/w/index.php?oldid=4389888
+학	疟	학질 학	https://ko.wiktionary.org/w/index.php?oldid=3900590
+학	翯	함치르르할 학	https://ko.wiktionary.org/w/index.php?oldid=3409845
+학	谑	희롱하다 학	https://ko.wiktionary.org/w/index.php?oldid=4040191
+한	娨	오만할 한	https://ja.wiktionary.org/w/index.php?oldid=2096182
+한	螒	베짱이 한	https://ja.wiktionary.org/w/index.php?oldid=2167520
+한	骭	정강이뼈 한	https://ko.wikisource.org/w/index.php?oldid=430867
+할	㔛	부지런할 할	https://ja.wiktionary.org/w/index.php?oldid=2115800
+할	傄	씩씩할 할	https://ja.wiktionary.org/w/index.php?oldid=2078968
+함	㘎	으르렁거리다 함	https://ko.wiktionary.org/w/index.php?oldid=4039863
+함	壏	석비레 함	https://ko.wiktionary.org/w/index.php?oldid=3888170
+함	晗	날새다 함	https://ko.wiktionary.org/w/index.php?oldid=3895292
+함	梒	앵두 함	https://ko.wiktionary.org/w/index.php?oldid=3896436
+함	槛	우리 함	https://ko.wiktionary.org/w/index.php?oldid=3896657
+함	浛	잠기다 함	https://ko.wiktionary.org/w/index.php?oldid=3898167
+함	淊	흙탕 함	https://ko.wiktionary.org/w/index.php?oldid=3898321
+함	琀	빈함옥 함	https://ja.wiktionary.org/w/index.php?oldid=2037386
+함	糮	범벅 함	https://ko.wiktionary.org/w/index.php?oldid=3902949
+함	舰	싸움배 함	https://ko.wiktionary.org/w/index.php?oldid=3904826
+함	蜬	작은 소라 함	https://ko.wiktionary.org/w/index.php?oldid=3905651
+함	蜭	쐐기 함	https://ko.wiktionary.org/w/index.php?oldid=3905652
+함	衘	재갈 함	https://en.wiktionary.org/w/index.php?oldid=87591298
+함	顄	턱 함	https://ko.wiktionary.org/w/index.php?oldid=3911183
+함	顑	부황 들 함	https://ja.wiktionary.org/w/index.php?oldid=2099223
+함	魽	조개 함	https://ko.wiktionary.org/w/index.php?oldid=3911999
+합	䖎	범 합	https://en.wiktionary.org/w/index.php?oldid=84962932
+합	頜	턱 합	https://ja.wiktionary.org/w/index.php?oldid=2099222
+합	鴿	집비둘기 합	https://ko.wikisource.org/w/index.php?oldid=430858
+해	氦	헬륨 해	https://ko.wiktionary.org/w/index.php?oldid=4050353
+해	瑎	검은 옥돌 해	https://fr.wiktionary.org/w/index.php?oldid=40022375
+해	薢	마름 해	https://en.wiktionary.org/w/index.php?oldid=91664764
+해	蠏	게 해	https://ko.wikisource.org/w/index.php?oldid=430864
+해	谐	화하다 해	https://ko.wiktionary.org/w/index.php?oldid=4039704
+행	䯒	정강이뼈 행	https://ja.wiktionary.org/w/index.php?oldid=2033015
+행	哘	일본 지명 행	https://zh.wiktionary.org/w/index.php?oldid=8325118
+행	筕	거친 대자리 행	https://en.wiktionary.org/w/index.php?oldid=87579262
+행	胻	정강이뼈 행	https://ko.wikisource.org/w/index.php?oldid=430867
+행	鴴	참새 행	https://en.wiktionary.org/w/index.php?oldid=87602706
+향	乡	시골 향	https://ko.wiktionary.org/w/index.php?oldid=3534741
+향	蠁	번데기 향	https://ja.wiktionary.org/w/index.php?oldid=2141695
+헌	巘	봉우리 헌	https://en.wiktionary.org/w/index.php?oldid=87576872
+헌	昍	밝을 헌	https://ja.wiktionary.org/w/index.php?oldid=2099243
+헌	献	드리다 헌	https://ko.wiktionary.org/w/index.php?oldid=3899836
+험	险	험할 험	https://ko.wiktionary.org/w/index.php?oldid=4393181
+험	険	험하다 험	https://ko.wiktionary.org/w/index.php?oldid=4393183
+험	験	시험하다 험	https://ko.wiktionary.org/w/index.php?oldid=3911670
+험	验	시험할 험	https://ko.wiktionary.org/w/index.php?oldid=3911743
+혁	㮝	공구 혁	https://en.wiktionary.org/w/index.php?oldid=87572772
+혁	赥	붉을 혁	https://ja.wiktionary.org/w/index.php?oldid=2038328
+현	㹡	성급할 현	https://ja.wiktionary.org/w/index.php?oldid=2077968
+현	县	고을 현	https://ko.wiktionary.org/w/index.php?oldid=4040203
+현	眴	어지러울 현	https://ja.wiktionary.org/w/index.php?oldid=2134133
+현	莧	비름 현	https://ko.wikisource.org/w/index.php?oldid=430857
+현	譞	슬기로울 현	https://en.wiktionary.org/w/index.php?oldid=89930749
+현	贙	나눌 현	https://ja.wiktionary.org/w/index.php?oldid=2174004
+현	顕	나타나다, 밝다 현	https://ko.wiktionary.org/w/index.php?oldid=4040704
+혈	㐖	나라 이름 혈	https://ko.wiktionary.org/w/index.php?oldid=4004366
+혈	緳	띠 혈	https://ko.wiktionary.org/w/index.php?oldid=3903405
+혐	鼸	두더지 혐	https://en.wiktionary.org/w/index.php?oldid=90522044
+협	埉	물가 협	https://ko.wiktionary.org/w/index.php?oldid=3887920
+협	悏	생각할 협	https://fr.wiktionary.org/w/index.php?oldid=40017024
+협	筴	낄 협, 점대 책 협	https://ko.wiktionary.org/w/index.php?oldid=3971931
+협	荚	꼬투리 협	https://ko.wiktionary.org/w/index.php?oldid=4040227
+협	蛺	나비 협	https://ko.wikisource.org/w/index.php?oldid=430865
+협	铗	집게 협	https://ko.wiktionary.org/w/index.php?oldid=4040238
+형	㐩	술독 형	https://ko.wiktionary.org/w/index.php?oldid=4004369
+형	擤	코 풀 형	https://ja.wiktionary.org/w/index.php?oldid=2098126
+형	烱	빛날 형	https://ko.wiktionary.org/w/index.php?oldid=3899089
+형	硎	숫돌 형	https://ja.wiktionary.org/w/index.php?oldid=2327958
+혜	䎚	짧은 깃 혜	https://en.wiktionary.org/w/index.php?oldid=87578800
+혜	憓	사랑하다 혜	https://ko.wiktionary.org/w/index.php?oldid=3892664
+혜	譓	슬기로울 혜	https://ja.wiktionary.org/w/index.php?oldid=2083651
+호	乊	구결자 호	https://en.wiktionary.org/w/index.php?oldid=93409658
+호	戸	집, 지게 호	https://ko.wiktionary.org/w/index.php?oldid=4480835
+호	昈	환히 호	https://ja.wiktionary.org/w/index.php?oldid=2035935
+호	枑	가로막이 호	https://ja.wiktionary.org/w/index.php?oldid=2200297
+호	泘	물 이름 호	https://en.wiktionary.org/w/index.php?oldid=71898329
+호	滹	물가 호	https://en.wiktionary.org/w/index.php?oldid=86565645
+호	烀	삶을 호	https://en.wiktionary.org/w/index.php?oldid=86565657
+호	皡	밝을 호	https://ko.wiktionary.org/w/index.php?oldid=3415236
+호	籇	상앗대 호	https://en.wiktionary.org/w/index.php?oldid=92699195
+호	苸	풀 이름 호	https://en.wiktionary.org/w/index.php?oldid=86575000
+호	蠔	굴 호	https://ja.wiktionary.org/w/index.php?oldid=2035464
+호	衚	거리 호	https://ja.wiktionary.org/w/index.php?oldid=2163016
+호	鶘	사다새 호	https://ko.wikisource.org/w/index.php?oldid=430858
+혹	閄	숨어 있다 갑자기 나와 놀라게 하는 소리 혹	https://ko.wiktionary.org/w/index.php?oldid=4483330
+혼	㛰	결혼할 혼	https://ko.wiktionary.org/w/index.php?oldid=4004415
+혼	煇	불빛 혼	https://ko.wiktionary.org/w/index.php?oldid=3899260
+혼	繉	꿰맬 혼	https://ja.wiktionary.org/w/index.php?oldid=2167364
+홀	寣	아이 울 홀	https://en.wiktionary.org/w/index.php?oldid=87575219
+홍	垬	방죽 홍	https://ja.wiktionary.org/w/index.php?oldid=2190902
+홍	洚	큰물 홍	https://ko.wikisource.org/w/index.php?oldid=431074
+홍	魟	고기 살찌다 홍	https://ko.wiktionary.org/w/index.php?oldid=3911997
+화	㭉	보습 화	https://en.wiktionary.org/w/index.php?oldid=92261224
+화	华	빛나다 화	https://ko.wiktionary.org/w/index.php?oldid=4390181
+화	吙	내쉬는 숨 화	https://ja.wiktionary.org/w/index.php?oldid=2174317
+화	哗	떠들썩하다 화	https://ko.wiktionary.org/w/index.php?oldid=4039669
+화	夥	많을 화	https://ko.wiktionary.org/w/index.php?oldid=3958774
+화	夻	대구 화	https://en.wiktionary.org/w/index.php?oldid=87572748
+화	枠	벚나무 화	https://ko.wiktionary.org/w/index.php?oldid=4039427
+화	柇	관머리 화	https://ko.wiktionary.org/w/index.php?oldid=3896185
+화	画	그림 화	https://ko.wiktionary.org/w/index.php?oldid=4390517
+화	硴	꽃 화	https://ja.wiktionary.org/w/index.php?oldid=2037753
+화	釫	삽 화	https://en.wiktionary.org/w/index.php?oldid=90089660
+화	鏵	삽 화	https://en.wiktionary.org/w/index.php?oldid=89528940
+확	彏	당길 확	https://ja.wiktionary.org/w/index.php?oldid=2152964
+확	扩	넓힐 확	https://ko.wiktionary.org/w/index.php?oldid=3893138
+확	拡	넓히다 확	https://ko.wiktionary.org/w/index.php?oldid=3893494
+환	峘	높은 작은 산 환	https://ja.wiktionary.org/w/index.php?oldid=2127750
+환	槵	무환자나무 환	https://ko.wikisource.org/w/index.php?oldid=430854
+환	歓	기쁠 환	https://ko.wiktionary.org/w/index.php?oldid=4003755
+환	烉	불꽃 환	https://ko.wiktionary.org/w/index.php?oldid=3899034
+환	獾	오소리 환	https://ko.wikisource.org/w/index.php?oldid=430863
+환	荁	오랑캐꽃 환	https://ja.wiktionary.org/w/index.php?oldid=2127749
+환	萈	뿔 가는 산양 환	https://ja.wiktionary.org/w/index.php?oldid=2241776
+환	逭	꾀하다 환	https://ko.wiktionary.org/w/index.php?oldid=3908750
+활	㵈	물 이름 활	https://ja.wiktionary.org/w/index.php?oldid=2164544
+활	奯	훤할 활	https://ja.wiktionary.org/w/index.php?oldid=2029521
+활	阔	넓다 활	https://ko.wiktionary.org/w/index.php?oldid=4040288
+황	宺	넓을 황	https://en.wiktionary.org/w/index.php?oldid=87575086
+황	葟	무성할 황	https://ja.wiktionary.org/w/index.php?oldid=2121632
+황	蟥	말거머리 황	https://ko.wikisource.org/w/index.php?oldid=430865
+황	衁	피 황	https://ja.wiktionary.org/w/index.php?oldid=2282006
+황	謊	잠꼬대할 황	https://en.wiktionary.org/w/index.php?oldid=93580960
+회	㑹	모으다 회	https://ko.wiktionary.org/w/index.php?oldid=4392827
+회	䤧	철기 회	https://en.wiktionary.org/w/index.php?oldid=86575091
+회	会	모으다 회	https://ko.wiktionary.org/w/index.php?oldid=4392826
+회	恛	혼란할 회	https://ja.wiktionary.org/w/index.php?oldid=2100104
+회	桧	전나무 회	https://ko.wiktionary.org/w/index.php?oldid=4039706
+회	絵	그림 회	https://ko.wiktionary.org/w/index.php?oldid=4025939
+회	靧	세수할 회	https://ja.wiktionary.org/w/index.php?oldid=2026796
+획	砉	뼈 바르는 소리 획	https://ja.wiktionary.org/w/index.php?oldid=2287104
+획	窢	역풍 불다 획	https://ko.wiktionary.org/w/index.php?oldid=3902444
+획	获	얻다 획	https://ko.wiktionary.org/w/index.php?oldid=3905171
+획	謢	성내다 획	https://ko.wiktionary.org/w/index.php?oldid=3906894
+횡	吰	종소리 횡	https://ko.wiktionary.org/w/index.php?oldid=3886739
+횡	嚝	종소리 횡	https://ko.wiktionary.org/w/index.php?oldid=3887277
+횡	竑	재다 횡	https://ko.wiktionary.org/w/index.php?oldid=3902474
+횡	鋐	그릇 횡	https://ko.wiktionary.org/w/index.php?oldid=4039911
+횡	鑅	종소리 횡	https://ko.wiktionary.org/w/index.php?oldid=3909786
+효	効	본받다 효	https://ko.wiktionary.org/w/index.php?oldid=4032405
+효	暁	새벽 효	https://ko.wiktionary.org/w/index.php?oldid=3531481
+효	藠	염교 효	https://ja.wiktionary.org/w/index.php?oldid=2126135
+효	髐	백골 모양 효	https://ko.wiktionary.org/w/index.php?oldid=3911777
+효	鴞	부엉이 효	https://ko.wikisource.org/w/index.php?oldid=430858
+후	㱙	썩을 후	https://en.wiktionary.org/w/index.php?oldid=84896611
+후	吽	짖다 후	https://ko.wiktionary.org/w/index.php?oldid=3886775
+후	洉	적시다 후	https://ko.wiktionary.org/w/index.php?oldid=3898001
+후	糇	건량 후	https://ko.wiktionary.org/w/index.php?oldid=3902927
+후	郈	고을 이름 후	https://ja.wiktionary.org/w/index.php?oldid=2350681
+후	鄇	땅 이름 후	https://ja.wiktionary.org/w/index.php?oldid=2350676
+후	骺	뼈끝 후	https://ko.wiktionary.org/w/index.php?oldid=3911776
+후	鮜	메기 후	https://ko.wiktionary.org/w/index.php?oldid=3912007
+훈	勋	공 훈	https://ko.wiktionary.org/w/index.php?oldid=3885018
+훈	勲	공 훈	https://ko.wiktionary.org/w/index.php?oldid=3885133
+훈	晕	무리 훈	https://ko.wiktionary.org/w/index.php?oldid=3895291
+훈	矄	눈 침침하다 훈	https://ko.wiktionary.org/w/index.php?oldid=3901446
+훈	荤	매운채소 훈	https://ko.wiktionary.org/w/index.php?oldid=3905136
+훈	蔒	향풀 훈	https://ko.wiktionary.org/w/index.php?oldid=3905390
+훤	昍	밝다 훤	https://ko.wiktionary.org/w/index.php?oldid=3895118
+훤	禤	성씨 훤	https://ko.wiktionary.org/w/index.php?oldid=3966673
+훼	㑰	게으를 훼	https://en.wiktionary.org/w/index.php?oldid=87571049
+휘	㧑	찢다 휘	https://ko.wiktionary.org/w/index.php?oldid=4039834
+휘	幑	표기 휘	https://en.wiktionary.org/w/index.php?oldid=87577265
+휘	煒	빛 휘	https://ja.wiktionary.org/w/index.php?oldid=2266682
+휭	遤	달릴 휭	https://en.wiktionary.org/w/index.php?oldid=87577105
+휴	孈	어리석고 몸짓 많을 휴	https://ja.wiktionary.org/w/index.php?oldid=2361958
+휴	攜	이끌 휴	https://ko.wiktionary.org/w/index.php?oldid=3946515
+휴	睢	부릅떠 볼 휴	https://ja.wiktionary.org/w/index.php?oldid=2098657
+휴	飍	큰 바람 휴	https://ja.wiktionary.org/w/index.php?oldid=2007928
+휼	遹	구휼할 휼	https://ja.wiktionary.org/w/index.php?oldid=2038603
+휼	霱	상서로운 구름 휼	https://en.wiktionary.org/w/index.php?oldid=80864042
+흉	㐫	흉하다 흉	https://ko.wiktionary.org/w/index.php?oldid=4004371
+흉	㕳	떠들썩할 흉	https://en.wiktionary.org/w/index.php?oldid=84555623
+흑	潶	물 흐릴 흑	https://ja.wiktionary.org/w/index.php?oldid=2198577
+흑	黒	검다 흑	https://ko.wiktionary.org/w/index.php?oldid=4009455
+흔	䜣	기뻐하다 흔	https://ko.wiktionary.org/w/index.php?oldid=4039831
+흔	妡	아름다울 흔	https://en.wiktionary.org/w/index.php?oldid=83798213
+흔	脪	군살이 날 흔	https://ko.wiktionary.org/w/index.php?oldid=4010913
+흔	舋	틈 흔	https://ja.wiktionary.org/w/index.php?oldid=2142134
+흘	㐹	날랠 흘	https://en.wiktionary.org/w/index.php?oldid=71775432
+흘	虼	벼룩 흘	https://ko.wikisource.org/w/index.php?oldid=430865
+흠	㐸	하품 흠	https://en.wiktionary.org/w/index.php?oldid=87570982
+희	屭	힘 들일 희	https://ja.wiktionary.org/w/index.php?oldid=2276075
+희	煕	빛날 희	https://ko.wiktionary.org/w/index.php?oldid=4481712
+희	牺	희생 희	https://ko.wiktionary.org/w/index.php?oldid=4039579
+희	犠	희생 희	https://ko.wiktionary.org/w/index.php?oldid=4039628
+희	蟢	갈거미 희	https://ko.wikisource.org/w/index.php?oldid=430865
+희	𡅕	쌍희 희	https://ja.wiktionary.org/w/index.php?oldid=2107615
+히	屎	끙끙거릴 히	https://en.wiktionary.org/w/index.php?oldid=95767403
+힐	恄	두려워하다 힐	https://ko.wiktionary.org/w/index.php?oldid=3892183
+힐	欯	기뻐하다 힐	https://ko.wiktionary.org/w/index.php?oldid=3896916
+힐	翓	날아오를 힐	https://ja.wiktionary.org/w/index.php?oldid=2117954

@@ -17,8 +17,9 @@ How to build
 Exporting the extended Hanja dictionary
   $ python3 data/hanja/export-hanja.py > hanja-expanded.txt
 
-Pass hanja-expanded.txt to hanja_table_load(). It includes Korean Wiktionary
-glosses under CC BY-SA 4.0. Keep the source notices with any redistributed data.
+Pass hanja-expanded.txt to hanja_table_load(). It includes Korean glosses
+from Wiktionary and Wikisource under CC BY-SA 4.0. Keep the source notices with
+any redistribution.
 Historical glosses in the base dictionary come from libhangul f65009a973.
 
 Download:
