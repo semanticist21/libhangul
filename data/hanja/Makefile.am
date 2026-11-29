@@ -5,4 +5,4 @@ hanjadic_DATA = \
 	mssymbol.txt \
 	$(NULL)
 
-EXTRA_DIST = $(hanjadic_DATA)
+EXTRA_DIST = $(hanjadic_DATA) export-hanja.py wiki-glosses.tsv
