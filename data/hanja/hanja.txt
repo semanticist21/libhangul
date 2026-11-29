@@ -4181,6 +4181,262 @@
 # 희:霼 https://www.kangxizidian.com/kangxi/1379.gif
 # 희:鵗 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L1968
 # 희:齂 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L15209
+#
+# Additional variant relationships cite the CJKV Ideograph Database files at
+# e4f1da248c9737a243f9930b5dc497cef5d5ae16. The gloss is the headword's Korean
+# meaning at the same reading in this file. CC-CEDICT and Unicode links document
+# additional corroboration where noted. Historical glosses cite the original
+# textual records or manuscript images and use new Korean wording.
+# https://kanji-database.sourceforge.net/
+# https://github.com/cjkvi/cjkvi-variants/tree/e4f1da248c9737a243f9930b5dc497cef5d5ae16
+#
+# MIT License for the CJKVI Ideographic Variants Data
+# Copyright (c) 2014 CJKVI Database
+#
+# Permission is hereby granted, free of charge, to any person obtaining a copy
+# of this software and associated documentation files (the "Software"), to deal
+# in the Software without restriction, including without limitation the rights
+# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+# copies of the Software, and to permit persons to whom the Software is
+# furnished to do so, subject to the following conditions:
+#
+# The above copyright notice and this permission notice shall be included in all
+# copies or substantial portions of the Software.
+#
+# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+# IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+# FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+# AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+# LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+# OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+# SOFTWARE.
+#
+# 간:㸔 https://dict.variants.moe.edu.tw/book_piece/018/1735688.png
+# 간:礀 https://dict.variants.moe.edu.tw/dictView.jsp?ID=25064
+# 감:塪 https://dict.variants.moe.edu.tw/book_piece/022/1193346.png
+# 갑:㗐 https://dict.variants.moe.edu.tw/dictView.jsp?ID=6694
+# 강:嗴 https://www.shidianguji.com/zh/book/SK0646/chapter/1l9xacsfycnj6
+# 강:摃 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L10157 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 개:煯 https://dict.variants.moe.edu.tw/book_piece/030/300406.png
+# 거:耟 https://zh.wikisource.org/wiki/康熙字典/耒部/五畫
+# 거:迲 https://encykorea.aks.ac.kr/Article/E0001940
+# 건:㩷 https://zh.wikisource.org/zh-hant/韓非子/外儲說左上
+# 건:藆 https://www.kangxizidian.com/kangxi/1063.gif
+# 경:埛 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L2146 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L11732 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 경:綗 https://dict.variants.moe.edu.tw/dictView.jsp?ID=66419 https://dict.variants.moe.edu.tw/dictView.jsp?ID=66416 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L2290 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L10346 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L14782
+# 경:蘏 https://dict.variants.moe.edu.tw/dictView.jsp?ID=66418 https://dict.variants.moe.edu.tw/dictView.jsp?ID=66416 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L19849 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L10347 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L14781
+# 고:䚌 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L6215
+# 고:䫧 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L6196
+# 고:筶 https://collections.culture.tw/Object?RNO=QUgwMDA0MTMtMDA4&SYSUID=13
+# 고:藳 https://ctext.org/dictionary.pl?char=%E8%97%B3&if=gb
+# 고:韟 https://zh.wikisource.org/zh-hant/管子補註_(四庫全書本)/卷06
+# 공:舼 https://www.kangxizidian.com/kangxi/1010.gif
+# 교:墽 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L5747
+# 교:槗 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L7394 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L384 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L6006 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L4733
+# 구:愳 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L13637 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L4439 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L3522
+# 극:隟 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L24353 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L484 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L15873 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L10242 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 긍:矝 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L15994 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L6497
+# 누:譳 https://www.kangxizidian.com/kangxi/1161.gif
+# 대:襨 https://www11.ihp.sinica.edu.tw/storage/w2_file/4624ezQiLrQ.pdf
+# 돌:㷝 https://db.history.go.kr/item/compareViewer.do?levelId=sy_002_0010_0200_0080
+# 돌:䃐 https://www11.ihp.sinica.edu.tw/storage/w2_file/4624ezQiLrQ.pdf
+# 동:鉖 https://dict.variants.moe.edu.tw/dictView.jsp?ID=106679&q=1
+# 두:兠 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L1284 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0213-variants.txt#L130 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L536 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L554 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 득:棏 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L24343
+# 등:䓁 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L9833 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L6916
+# 람:𢱯 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L11080 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L4007
+# 래:顂 https://www.kangxizidian.com/kangxi/1405.gif
+# 래:𧼛 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L664 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L264 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L302
+# 략:攊 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L23837
+# 려:鏫 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L15612 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L23274
+# 력:瓑 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L6608 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L8184 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L13936
+# 력:蝷 https://www.kangxizidian.com/kangxi/1079.gif
+# 력:讈 https://www.kangxizidian.com/kangxi/1180.gif
+# 렬:烮 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/cjkvi-variants.txt#L1141 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L5534
+# 령:霗 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L16006 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L10368
+# 로:僗 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L1885 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L914 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L902
+# 로:蠦 https://www.kangxizidian.com/kangxi/1087.gif
+# 록:觮 https://www.kangxizidian.com/kangxi/1143.gif
+# 롱:礲 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L14192 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L9332 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L14371
+# 뢰:壨 https://dict.variants.moe.edu.tw/dictView.jsp?ID=81836&q=1
+# 류:磂 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L13983 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L6546
+# 류:蕌 https://www.kangxizidian.com/kangxi/1057.gif
+# 리:梸 https://dict.variants.moe.edu.tw/dictView.jsp?ID=21321&la=1 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L4581 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 망:㒺 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/cjkvi-variants.txt#L1398 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L10681 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L7370 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 맥:絈 https://www.kangxizidian.com/kangxi/0921.gif
+# 면:汅 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L8914 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L6585 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L13312 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 면:靣 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L25873 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L1700 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L16151 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L10440 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 멸:㓕 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L6906 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L5269
+# 몽:矒 https://www.kangxizidian.com/kangxi/0820.gif
+# 무:㽗 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0213-variants.txt#L2263 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L6104
+# 무:柕 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L7161 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L5854 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L13018
+# 무:畞 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L983 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L8369 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L6101
+# 문:渂 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L8956 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L6562 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L13307
+# 문:芠 https://www.kangxizidian.com/kangxi/1019.gif
+# 미:嬍 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L18297 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L7444
+# 미:斖 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L1390 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L170
+# 미:睂 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L14252 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L8899 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L6395 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 민:冺 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L9061 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L2148 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L6635 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L13334 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 민:崏 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L4314 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L3153 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L2641 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 반:鑻 https://www.kangxizidian.com/kangxi/1327.gif
+# 벌:傠 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L558 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L1501
+# 벽:檘 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L7482 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L6051 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L13106
+# 벽:礔 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L23930 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L16091 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L10400
+# 보:暜 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L8732 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L1551 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L5421 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L4294 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 보:靌 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L5452 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L2920
+# 복:畗 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L13798 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L6656
+# 봉:浲 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L9636 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L6983 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L20318
+# 봉:蘕 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L19161 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L12149
+# 분:喯 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L3738 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L1672 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L1554
+# 분:燓 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L12477 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L1571 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L5559
+# 비:壀 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L2349 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L1982 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L1806
+# 비:夶 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L8162 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L1513 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L6413 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L4931 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 사:䣃 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L1104 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L1045
+# 사:恖 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L12972 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L713 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L4039 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L3239
+# 삼:檆 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L9659
+# 상:鐌 https://www.kangxizidian.com/kangxi/1322.gif
+# 상:鑜 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L24720 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L23211
+# 생:苼 https://www.kangxizidian.com/kangxi/1025.gif
+# 서:偦 https://www.kangxizidian.com/kangxi/0111.gif
+# 선:奾 https://www.kangxizidian.com/kangxi/0255.gif
+# 선:磰 https://www.kangxizidian.com/kangxi/0836.gif
+# 선:赻 https://dict.variants.moe.edu.tw/dictView.jsp?ID=56800 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L28337 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L17486
+# 설:絬 https://www.kangxizidian.com/kangxi/0923.gif
+# 섬:撡 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L10797 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L4852 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L12677
+# 섭:𦁗 https://www.kangxizidian.com/kangxi/0929.gif
+# 성:偗 https://www.kangxizidian.com/kangxi/0110.gif
+# 성:曐 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L8614 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L5346 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L4258 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 성:鯹 https://www.kangxizidian.com/kangxi/1473.gif
+# 소:䜹 https://dict.variants.moe.edu.tw/dictView.jsp?ID=46650 https://www.shidianguji.com/character/%F0%A8%A3%BA https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L15214 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L9815
+# 손:薞 https://www.kangxizidian.com/kangxi/1061.gif
+# 송:愯 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L9921
+# 송:梥 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L6737 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L859 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L5622 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L4467 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 수:俢 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L730 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L796 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L323 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L393
+# 수:嬘 https://www.kangxizidian.com/kangxi/0272.gif
+# 수:涭 https://www.kangxizidian.com/kangxi/0627.gif
+# 수:潄 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L9597 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L6991 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L5332 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 수:遀 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L24377 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L15891 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L10253
+# 쉬:琗 https://www.kangxizidian.com/kangxi/0734.gif
+# 승:焺 https://www.kangxizidian.com/kangxi/0675.gif
+# 시:宩 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L5577 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 시:翤 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L19595 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L10882 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L7499
+# 신:妽 https://www.kangxizidian.com/kangxi/0257.gif
+# 신:峷 https://www.kangxizidian.com/kangxi/0312.gif
+# 신:訙 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L23044 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L8781
+# 신:訫 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L765 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L923 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L320 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L321
+# 심:侺 https://www.kangxizidian.com/kangxi/0103.gif
+# 십:趇 https://www.kangxizidian.com/kangxi/1216.gif
+# 쌍:孇 https://www.kangxizidian.com/kangxi/0274.gif
+# 안:錌 https://www.kangxizidian.com/kangxi/1309.gif
+# 애:塧 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L24360 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L10235
+# 애:昹 https://www.kangxizidian.com/kangxi/0494.gif
+# 액:磀 https://www.kangxizidian.com/kangxi/0829.gif
+# 양:蝆 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L13213
+# 양:霷 https://www.kangxizidian.com/kangxi/1379.gif
+# 어:秗 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L26203 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L16666 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L17456
+# 언:墕 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L2390 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L2052 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L1838
+# 언:椻 https://www.kangxizidian.com/kangxi/0538.gif
+# 엄:嶖 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L4404 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L3218 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L12096 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 연:渁 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L9412 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L6798 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L5187
+# 연:渆 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L9414 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L6799 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L5191
+# 연:鼝 https://www.kangxizidian.com/kangxi/1527.gif
+# 엽:㒯 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L7489 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L13665
+# 엽:曗 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L8776 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L5483 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L12877
+# 영:嬫 https://www.kangxizidian.com/kangxi/0272.gif
+# 영:璄 https://www.kangxizidian.com/kangxi/0741.gif
+# 영:盁 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L14760 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L85 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L8784 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L6335
+# 영:礯 https://www.kangxizidian.com/kangxi/0838.gif
+# 오:圫 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L2157 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L18930 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 오:謸 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L23458 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L13762 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L16353
+# 옥:箼 https://www.kangxizidian.com/kangxi/0891.gif
+# 온:鞰 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L16350 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L17396
+# 외:愄 https://www.kangxizidian.com/kangxi/0393.gif
+# 요:嶤 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L4539 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0213-variants.txt#L2108 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L3288 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L12151
+# 용:勈 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L1860 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L1724 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0213-variants.txt#L182 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L893 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L875 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 용:嫆 https://www.kangxizidian.com/kangxi/0268.gif
+# 우:媀 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L15625
+# 우:怣 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L2971 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L2975 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L2550
+# 우:翢 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L6337
+# 우:迃 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L22376 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L14778 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L9518
+# 우:鏂 https://www.kangxizidian.com/kangxi/1319.gif
+# 욱:𢒰 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L8094 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L12331
+# 원:獂 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L4284
+# 위:徫 https://www.kangxizidian.com/kangxi/0370.gif
+# 위:蜲 https://www.kangxizidian.com/kangxi/1081.gif
+# 유:婑 https://www.kangxizidian.com/kangxi/0264.gif
+# 유:渪 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L9811 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L7118 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L5438
+# 유:濻 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L9918 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L7163 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L13558
+# 육:袬 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L11186 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L7652
+# 음:阥 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L24281 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L55 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L15800 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L10194
+# 이:狏 https://www.kangxizidian.com/kangxi/0710.gif
+# 이:顊 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L25707 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L10560
+# 일:囸 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L8515 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L5280 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L4193 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 자:熫 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L12375 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L7258 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L5513
+# 잠:簮 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L17606 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L7018 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 잠:蝅 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L16991 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L693 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L12992 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L8526
+# 잡:譗 https://www.kangxizidian.com/kangxi/1178.gif
+# 장:蘠 https://www.kangxizidian.com/kangxi/1069.gif
+# 저:奃 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L2955
+# 저:葅 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L18994 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L2802 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L11963 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L15418 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 전:腞 https://www.kangxizidian.com/kangxi/0988.gif
+# 전:蒃 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L17490 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L9938 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L6988
+# 절:嶻 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L22415
+# 정:徰 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L4670 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L992 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L3882 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L3113
+# 조:瞾 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L12605 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L867 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L7412 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L5624
+# 조:𠄬 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L5804 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L4602
+# 졸:稡 https://www.kangxizidian.com/kangxi/0851.gif
+# 종:徸 https://www.kangxizidian.com/kangxi/0371.gif
+# 종:踨 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L21960 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L14451 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L9316
+# 주:㴻 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/cjkvi-variants.txt#L1106 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L13498
+# 주:紸 https://www.kangxizidian.com/kangxi/0920.gif
+# 주:胕 https://www.kangxizidian.com/kangxi/0978.gif
+# 지:祬 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L13750 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L9368 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L6639
+# 지:𥏾 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L8719 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L5431
+# 질:苵 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L22355
+# 찬:熶 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L12844 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L7590 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L5737
+# 창:仺 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L788 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L331 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L399
+# 창:誯 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L3453 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L843 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L1463 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L1397 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 책:蔶 https://www.edrdg.org/pub/Nihongo/kanjidic2.xml.gz
+# 천:拪 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L22676 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L9677
+# 첨:沗 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L9235 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L1325 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L6812 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L5164
+# 첩:偼 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/cjkvi-variants.txt#L376 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L350 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L11373
+# 청:暒 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L8703 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L996 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L4297 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 체:霴 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L23957 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L16115 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L17302
+# 초:仦 https://www.kangxizidian.com/kangxi/0094.gif
+# 초:椘 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L7099 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L5855 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L4638
+# 초:焣 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L12360 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L5509
+# 초:鼦 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L22846 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L2449 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L14023 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L9046
+# 총:謥 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L14612
+# 추:礈 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L2587 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L2136 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L1898
+# 충:祌 https://www.kangxizidian.com/kangxi/0841.gif
+# 치:葘 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L19014 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L2800 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L11930 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L15463
+# 치:輺 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L20773 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L2471 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L14641 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L9421
+# 치:鍿 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/cjkvi-variants.txt#L1760 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L24769 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L2493 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L15469 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L17070
+# 탈:敓 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L21948
+# 통:㷁 https://db.history.go.kr/goryeo/level.do?levelId=kr_077_0010_0530_0880&types=o
+# 통:憅 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L13442 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L4297 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L3424
+# 퇴:垖 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L2338 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L2014 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L1792 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 퇴:蘈 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L3488
+# 패:伂 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L16485
+# 풍:凬 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L26576 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L16556 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L10597
+# 풍:靊 https://dict.variants.moe.edu.tw/book_piece/024/337144.png
+# 하:夓 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L154 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L2259 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L1981 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 학:雤 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L28144 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L17987 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L18172
+# 학:鶮 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L28024 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L11087
+# 학:鸖 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L28027 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L1285 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L17878 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L11083
+# 한:僴 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/cjkvi-variants.txt#L388 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L1039 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L441 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L11419 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 한:猂 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L13129 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L2042 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L4119 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L3297 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 함:醎 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L27569 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L2600 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L18062 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L11102
+# 혜:櫘 https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/%E9%9F%BB%E6%9B%B8/%E5%BB%A3%E9%9F%BB.csv#L16185
+# 호:昦 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L8543 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L2098 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L5322 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L12823 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 호:虝 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L555 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L12458 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L8312
+# 홍:娂 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L2504 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L18993
+# 홍:潂 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L9082 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L6667 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L5071
+# 확:爴 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L11070 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L2088 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L3999
+# 후:㷞 https://sillok.history.go.kr/id/kva_11902113_004
+# 훈:𤋱 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/cjkvi-variants.txt#L1165 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L7440 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L13644
+# 훤:藼 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L19108 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/jisx0212-variants.txt#L254 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/koseki-variants.txt#L12022 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L8166 https://www.mdbg.net/chinese/dictionary?page=cedict
+# 희:焈 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/hydzd-variants.txt#L12640 https://github.com/cjkvi/cjkvi-variants/blob/e4f1da248c9737a243f9930b5dc497cef5d5ae16/twedu-variants.txt#L5637 https://www.mdbg.net/chinese/dictionary?page=cedict
 
 ㄱㄴ순:ㄱㄴ順:
 ㄱ자집:ㄱ字집:
@@ -6784,7 +7040,7 @@
 간:恳:정성 간, 간절할 간, 懇의 간체자
 간:旰:해질 간
 간:简:簡의 중국 간체자, 본자 훈음은 대쪽 간
-간:㸔:
+간:㸔:보다
 간:簳:
 간:瞯:유니한 영어 풀이 · to peep; to spy
 간:㵎:유니한 영어 풀이 · brook, mountain stream
@@ -6823,7 +7079,7 @@
 간:癷:
 간:皯:얼굴 기미 간
 간:硍:돌 소리
-간:礀:
+간:礀:산골짜기에 흐르는 시내
 간:筸:
 간:粯:강희자전 원문 · 米屑也
 간:繝:강희자전 원문 · 錦文也
@@ -7796,7 +8052,7 @@
 감:歁:광운 원문 · 食未飽也
 감:鹼:
 감:堿:유니한 영어 풀이 · salty
-감:塪:
+감:塪:움푹 팬 곳
 감:惂:광운 원문 · 憂困也
 감:撖:성씨
 감:汵:강희자전 원문 · 水入舟隟也
@@ -8731,7 +8987,7 @@
 갑:㓣:유니한 영어 풀이 · to sink into; to pierce, (ancient form of 割) to cut; to hack; to reap
 갑:㕅:유니한 영어 풀이 · big; extremely; great; vast; extensive; tall
 갑:㕉:유니한 영어 풀이 · to dig a hole; to tuck in; to put the finger into
-갑:㗐:
+갑:㗐:말이 많다
 갑:㧁:유니한 영어 풀이 · to close, shut the door with a bang, to soar, (ancient form 闔) a Chinese family name
 갑:㪉:유니한 영어 풀이 · to combine; to unite; to gather, to close; to shut
 갑:㭱:匣과 같은 글자, 匣의 훈음은 궤 갑, 상자 갑, 궤짝 갑
@@ -8974,7 +9230,7 @@
 강:匟:평상 강
 강:唴:어린아이 울 강, 울어 기진할 강
 강:啌:유니한 영어 풀이 · animal disease
-강:嗴:
+강:嗴:어린아이가 울음을 그치지 않는 모양을 뜻하는 嗴哴에 쓰임
 강:囥:유니한 영어 풀이 · hide
 강:堽:언덕, 지명에 쓰는 글자
 강:夅:유니한 영어 풀이 · to descend; to come down from heaven. to send down
@@ -8982,7 +9238,7 @@
 강:嵹:강희자전 풀이 · 산
 강:弜:광운 풀이 · 강하다
 강:弶:유니한 영어 풀이 · a snare
-강:摃:
+강:摃:扛의 이체자 · 마주 들 강
 강:摾:강희자전 원문 · 施罟於道也
 강:椌:
 강:槺:유니한 영어 풀이 · (榔槺) cumbersome
@@ -10126,7 +10382,7 @@
 개:溉:물 댈 개, 씻을 개, 물 천천히 흐를 개, 漑와 同字
 개:炌:강희자전 원문 · 明火也
 개:炏:강희자전 원문 · 熾火盛也
-개:煯:
+개:煯:불에 쬐어 말리다
 개:犗:거세한 수소
 개:琾:강희자전 원문 · 大圭也
 개:瓂:강희자전 풀이 · 사람 이름에 쓰는 글자
@@ -11545,7 +11801,7 @@
 거:炬:횃불 거, 불 땔 거, 햇불 거
 거:踞:걸터앉을 거
 거:鋸:톱 거, 다리 꺾는 형벌 거
-거:迲:
+거:迲:풀을 묶은 한 단
 거:裾:옷 뒷자락 거
 거:袪:소매 거, 소매 아귀 거
 거:蘧:패랭이꽃 거, 석죽화 거, 마음에 든든할 거
@@ -11567,7 +11823,7 @@
 거:柜:유니한 영어 풀이 · cabinet, cupboard; shop counter
 거:㨿:유니한 영어 풀이 · to receive, as communications from a subordinate, to rely on, to lean on, evidence; proof, according to; whereas
 거:㩀:據의 이체자, 據의 훈음은 의지할 거, 기댈 거, 웅거할 거, 짚을 거
-거:耟:
+거:耟:쟁기나 보습
 거:簴:
 거:㞐:유니한 영어 풀이 · (an ancient form of 居), to dwell; to remain, to be in (various states and conditions), to occupy, the course of one's life
 거:鐻:북채
@@ -12411,7 +12667,7 @@
 건:毽:유니한 영어 풀이 · a shuttlecock
 건:漧:강희자전 풀이 · 乾(하늘 건, 마를 건)의 옛 글자
 건:瀽:유니한 영어 풀이 · splash (water); pour (liquid)
-건:藆:
+건:藆:풀 이름에 쓰는 글자
 건:踺:가는 모양
 건:鑳:鍵의 이체자, 鍵의 훈음은 열쇠 건, 수레 굴대 건, 열쇄 건
 건:騝:광운 원문 · 騮馬黃脊
@@ -12423,7 +12679,7 @@
 건:㨴:유니한 영어 풀이 · to turn over; to collapse; (Cant.) to lift (a lid); to uncover
 건:㩃:유니한 영어 풀이 · to take or capture (a city, etc.), to gather or to collect
 건:㩮:들어 올리다, 벗겨 드러내다
-건:㩷:
+건:㩷:손으로 들어 올리다
 건:㸫:犍과 같은 글자, 犍의 훈음은 불친 소 건, 짐승이름 건, 촉나라 고을이름 건
 건:䇂:
 건:䇟:腱과 같은 글자, 腱의 훈음은 힘줄 건
@@ -15336,7 +15592,7 @@
 경:㯳:檠과 같은 글자, 檠의 훈음은 도지개 경
 경:澃:강희자전 원문 · 淸也
 경:挭:유니한 영어 풀이 · fish-bones, things that stick in the throat; unyielding, blunt of speech; (Cant.) to stir, mix, agitate; to wade
-경:埛:
+경:埛:坰의 이체자 · 들 경
 경:麖:강희자전 원문 · 似鹿而小，黑色
 경:燝:
 경:牼:유니한 영어 풀이 · ox shank, person's name
@@ -15348,7 +15604,7 @@
 경:剠:고래 경, 鯨과 同字
 경:桱:강희자전 원문 · 經絲具
 경:浭:유니한 영어 풀이 · river in Hebei province; (Cant.) a ford; to wade
-경:綗:
+경:綗:絅의 이체자 · 안감 없이 지은 겉옷
 경:莄:
 경:誙:강희자전 원문 · 觕也
 경:鶊:유니한 영어 풀이 · oriole
@@ -15419,7 +15675,7 @@
 경:苘:유니한 영어 풀이 · Indian mallow
 경:菮:풀 이름
 경:葝:광운 원문 · 山薤
-경:蘏:
+경:蘏:絅의 이체자 · 안감 없이 지은 겉옷
 경:蟼:광운 원문 · 蟼蟆蛙類也
 경:誩:유니한 영어 풀이 · to quarrel; to wrangle
 경:赹:강희자전 원문 · 獨行也
@@ -18929,7 +19185,7 @@
 고:狜:유니한 영어 풀이 · mother cattle
 고:翱:유니한 영어 풀이 · soar, roam
 고:薧:유니한 영어 풀이 · dried food
-고:藳:
+고:藳:벼나 보리의 줄기, 글의 초고
 고:鼛:북
 고:㛈:
 고:库:곳집 고, 庫의 간체자
@@ -18976,7 +19232,7 @@
 고:禞:祰의 이체자 · 광운 원문 · 禱也
 고:秙:강희자전 원문 · 秙䆂禾不實也
 고:稒:강희자전 풀이 · 고을 이름
-고:筶:
+고:筶:신의 뜻을 묻는 데 쓰는 점 도구
 고:箛:대나무 이름
 고:篐:
 고:絝:유니한 영어 풀이 · trousers; breeches leggings; drawers
@@ -18994,7 +19250,7 @@
 고:鈲:강희자전 원문 · 鐵鈲也
 고:銬:유니한 영어 풀이 · shackles, manacle
 고:鋯:
-고:韟:
+고:韟:활을 넣는 집
 고:骷:해골 고
 고:髚:강희자전 풀이 · 높다
 고:髛:강희자전 풀이 · 밝다
@@ -19037,11 +19293,11 @@
 고:䓢:풀 이름
 고:䔌:유니한 영어 풀이 · name of a variety of grass, (Pueraria thunbergiana); the white birch
 고:䔯:유니한 영어 풀이 · salted; pickled leeks or scallions
-고:䚌:
+고:䚌:보다
 고:䜂:광운 원문 · 相欺
 고:䣗:광운 원문 · 鄉名在范陽
 고:䧸:鴣와 같은 글자, 鴣의 훈음은 자고 고
-고:䫧:
+고:䫧:얼굴이 크다
 고:䭅:유니한 영어 풀이 · cakes, (same as 餬) congee; porridge; gruel
 고:䯌:유니한 영어 풀이 · the sacrum; the coccyx; the end of the spine; the rump; the buttocks
 고:䯨:敲의 옛 글자, 敲의 훈음은 두드릴 고
@@ -22833,7 +23089,7 @@
 공:碽:치는 소리
 공:篢:유니한 영어 풀이 · the name of bamboo hat
 공:糼:강희자전 풀이 · 功(공 공)의 이체자
-공:舼:
+공:舼:작은 배
 공:蒆:
 공:躻:
 공:輁:광운 원문 · 輁軸所以支棺也
@@ -29035,7 +29291,7 @@
 교:蟜:유니한 영어 풀이 · insect
 교:譑:광운 원문 · 多言
 교:儌:갈 교
-교:墽:
+교:墽:땅이 메마르다
 교:漖:
 교:獟:강희자전 풀이 · 짐승 이름
 교:礉:강희자전 원문 · 實也
@@ -29087,7 +29343,7 @@
 교:敽:묶다
 교:敿:묶다
 교:曒:유니한 영어 풀이 · bright; clear appearance
-교:槗:
+교:槗:橋의 이체자 · 다리 교
 교:滘:
 교:灚:강희자전 원문 · 攪水聲
 교:烄:광운 원문 · 交木然也
@@ -30530,7 +30786,7 @@
 구:彄:유니한 영어 풀이 · nock at end of bow; stretch
 구:忂:
 구:怐:유니한 영어 풀이 · (Cant.) 怐豆 to stare
-구:愳:
+구:愳:懼의 이체자 · 두려워할 구
 구:慦:강희자전 원문 · 悅也，謹也
 구:扏:광운 풀이 · 느리다
 구:搝:강희자전 원문 · 手舉也
@@ -37408,7 +37664,7 @@
 극:㦸:
 극:茍:유니한 영어 풀이 · to be circumspect, cautious in one's behaviour (distinguish DKW 30790 gou3)
 극:鋴:
-극:隟:
+극:隟:隙의 이체자 · 틈 극
 극:㞃:유니한 영어 풀이 · tired; weary
 극:蕀:광운 원문 · 遠志別名
 극:㥛:유니한 영어 풀이 · with expedition; urgent; hasty, anxious; worried, respectfully serious; to take careful precautions; to do something in a serious manner, to love; to like; to be fond of; to be kind to
@@ -40735,7 +40991,7 @@
 긍:亘:뻗칠
 긍:亙:뻗칠 긍
 긍:殑:까무라칠 긍
-긍:矝:
+긍:矝:矜의 이체자 · 불쌍히 여길 긍, 자랑할 긍
 긍:堩:강희자전 원문 · 道也
 긍:絚:밧줄
 긍:緪:밧줄
@@ -53027,7 +53283,7 @@
 누:獳:유니한 영어 풀이 · looking like a fierce dog; angry
 누:羺:광운 원문 · 羺䍲胡羊
 누:譨:강희자전 풀이 · 사람 이름에 쓰는 글자
-누:譳:
+누:譳:말을 하지 못하다
 누:鐞:
 누:㜌:유니한 영어 풀이 · a different name for breasts, to breast-feed; to feed a baby with milk, stingy; niggardly; miserly
 누:㝹:유니한 영어 풀이 · (corrupted form) a hare, a small rabbit, a family name
@@ -58567,7 +58823,7 @@
 대:帯:
 대:帒:유니한 영어 풀이 · a bag, a sack; a case; a pocket, a pouch
 대:憝:유니한 영어 풀이 · to dislike, to abhor, to hate
-대:襨:
+대:襨:무당이 굿에서 입는 옷
 대:濧:유니한 영어 풀이 · to soak or be soaked; to dip; to immerse
 대:薱:강희자전 원문 · 薱薱，茂也
 대:襶:유니한 영어 풀이 · ignorant; naive; unsophisticated
@@ -65946,8 +66202,8 @@
 돌:飿:유니한 영어 풀이 · (餶飿) glutinous rice
 돌:鶟:강희자전 원문 · 鶦鳥
 돌:鼵:강희자전 풀이 · 집쥐를 닮았으나 꼬리가 짧은 쥐
-돌:㷝:
-돌:䃐:
+돌:㷝:구들, 온돌
+돌:䃐:구들, 온돌
 돌:䠈:유니한 영어 풀이 · hard to move forward, to trample; to tread upon
 돌가산:돌假山:
 돌각:突角:
@@ -66232,7 +66488,7 @@
 동:赨:광운 원문 · 赤蟲
 동:迵:
 동:酮:유니한 영어 풀이 · ketones
-동:鉖:
+동:鉖:낚시 도구
 동:鉵:강희자전 원문 · 鉏大貌
 동:霘:
 동:駧:광운 원문 · 馬急走也
@@ -68625,7 +68881,7 @@
 두:餖:유니한 영어 풀이 · food item set out for show only
 두:㞳:산 이름
 두:㪷:강희자전 풀이 · 斗(말 두)의 속자
-두:兠:
+두:兠:兜의 이체자 · 투구 두, 둘러쌀 두
 두:㺶:
 두:阧:
 두:﨣:
@@ -69503,7 +69759,7 @@
 득:淂:강희자전 풀이 · 물, 물의 모양
 득:嘚:
 득:锝:유니한 영어 풀이 · technetium (element 43, Tc)
-득:棏:
+득:棏:나무 이름
 득:鍀:유니한 영어 풀이 · technetium (element 43, Tc)
 득:㝶:得의 옛 글자, 得의 훈음은 얻을 득
 득:䙷:得의 옛 글자, 得의 훈음은 얻을 득
@@ -69690,7 +69946,7 @@
 등:墱:자드락길 등
 등:凳:걸상 등
 등:籐:대 기구 등
-등:䓁:
+등:䓁:等의 이체자 · 가지런할 등, 무리 등
 등:蹬:유니한 영어 풀이 · step on, tread on; lose energy
 등:䒭:等과 같은 글자, 等의 훈음은 가지런할 등, 무리 등
 등:簦:유니한 영어 풀이 · large umbrella with a long handle, used for street stalls
@@ -71489,7 +71745,7 @@
 람:䆾:유니한 영어 풀이 · big; large; thin; light, rugged; uneven, a deep cave
 람:䌫:纜의 이체자, 纜의 훈음은 닻줄 람
 람:䨬:유니한 영어 풀이 · rained for a long time
-람:𢱯:
+람:𢱯:攬의 이체자 · 잡을 람
 람기:嵐氣:
 람도벌:濫盜伐:
 람동광:籃銅鑛:
@@ -71702,7 +71958,7 @@
 래:来:유니한 영어 풀이 · come, coming; return, returning
 래:淶:강 이름 래
 래:騋:큰 말 래
-래:顂:
+래:顂:머리가 긴 모양
 래:勑:위로할 래
 래:徕:올 래, 徠의 간체자
 래:莱:명아주 래
@@ -71737,7 +71993,7 @@
 래:㾢:유니한 영어 풀이 · a malignant disease, a chronic disease
 래:䂾:유니한 영어 풀이 · to polish; to grind; to rub
 래:䧒:유니한 영어 풀이 · steps leading up to a building
-래:𧼛:
+래:𧼛:來의 이체자 · 올 래
 래감:來勘:
 래거:來去:
 래거:來居:
@@ -71833,7 +72089,7 @@
 략:略:다스릴 략, 간략할 략
 략:掠:노략질할 략
 략:畧:다스릴 략, 간략할 략, 略과 同字
-략:攊:
+략:攊:입을 치다
 략:圙:
 략:撂:유니한 영어 풀이 · put down, put aside; drop
 략:洜:
@@ -72303,7 +72559,7 @@
 려:蠇:
 려:郘:정자 이름
 려:鋁:유니한 영어 풀이 · aluminium/aluminum (element 13, Al)
-려:鏫:
+려:鏫:鑗의 이체자 · 벗기다
 려:鑗:강희자전 풀이 · 벗기다
 려:馿:驢의 이체자, 驢의 훈음은 나귀 려
 려:騹:
@@ -72433,15 +72689,15 @@
 력:擽:유니한 영어 풀이 · tickle; ticklish, funny
 력:爏:강희자전 풀이 · 불의 모습
 력:瓅:강희자전 풀이 · 밝게 빛나는 진주
-력:瓑:
+력:瓑:瓅의 이체자 · 밝게 빛나는 진주
 력:砳:
 력:秝:유니한 영어 풀이 · (Cant.) excessively thin
 력:蒚:광운 원문 · 蒲臺頭名
 력:藶:유니한 영어 풀이 · Draba nemorosa
 력:蚸:
-력:蝷:
+력:蝷:메뚜기의 일종
 력:觻:강희자전 풀이 · 고을 이름
-력:讈:
+력:讈:교묘하게 말하다
 력:赲:강희자전 원문 · 赲趩，行貌
 력:鎘:
 력:靋:강희자전 원문 · 霖靋，雨不止貌
@@ -72951,7 +73207,7 @@
 렬:挘:유니한 영어 풀이 · to pluck, pick, tear; (Cant.) rubbing action
 렬:栵:유니한 영어 풀이 · hedge
 렬:浖:유니한 영어 풀이 · (Cant.) intensifier
-렬:烮:
+렬:烮:烈의 이체자 · 세찰 렬, 매울 렬
 렬:煭:烈의 옛 글자 · 세찰 렬, 매울 렬
 렬:爄:강희자전 원문 · 止火也
 렬:睙:강희자전 원문 · 轉視也
@@ -73192,7 +73448,7 @@
 령:袊:강희자전 원문 · 衣袊也
 령:閝:강희자전 풀이 · 문 위의 창
 령:阾:강희자전 원문 · 阪也
-령:霗:
+령:霗:零의 이체자 · 조용히 오는 비 령, 떨어질 령
 령:駖:광운 원문 · 駖蓋車騎聲
 령:魿:강희자전 원문 · 魿蟲連行紆行者
 령:麢:광운 원문 · 大羊
@@ -73428,7 +73684,7 @@
 로:鲈:농어 로, 鱸의 간체자
 로:鸬:가마우지 로, 鸕의 간체자
 로:鹭:해오라기 로, 鷺의 간체자
-로:僗:
+로:僗:勞의 이체자 · 일할 로
 로:哰:말 알아듣지 못할 로
 로:嘮:
 로:嚕:아까워할 로
@@ -73460,7 +73716,7 @@
 로:蕗:유니한 영어 풀이 · genus Leucaena; butterbur; Petasites japonicus
 로:虂:강희자전 원문 · 蔠葵，繁虂也
 로:蟧:유니한 영어 풀이 · (Cant.) 蠄蟧, a spider
-로:蠦:
+로:蠦:빈대의 일종
 로:軂:강희자전 원문 · 軂軇，身長貌
 로:銠:유니한 영어 풀이 · rhodium (element 45, Rh)
 로:鏀:
@@ -73893,7 +74149,7 @@
 록:粶:강희자전 풀이 · 불에 튀긴 쌀
 록:膔:강희자전 원문 · 腹鳴也
 록:螰:광운 원문 · 螇螰蟲𨎥蛄也
-록:觮:
+록:觮:옛 중국 오음 가운데 각에 해당하는 음
 록:趢:강희자전 원문 · 䟒趢也
 록:蹗:강희자전 풀이 · 걷는 모양
 록:錴:
@@ -74019,7 +74275,7 @@
 롱:壠:유니한 영어 풀이 · mound, grave; ridge in field
 롱:巃:유니한 영어 풀이 · lofty
 롱:哢:지저귈 롱
-롱:礲:
+롱:礲:礱의 이체자 · 갈 롱
 롱:䏊:聾과 같은 글자, 聾의 훈음은 귀머거리 롱
 롱:嚨:목구멍 롱
 롱:竉:유니한 영어 풀이 · a hole; a cleft; empty
@@ -74125,7 +74381,7 @@
 뢰:赉:줄 뢰, 賚의 간체자
 뢰:赖:힘 입을 뢰, 賴의 간체자
 뢰:镭:유니한 영어 풀이 · radium (element 88, Ra)
-뢰:壨:
+뢰:壨:땅에서 우레가 일어나다
 뢰:擂:유니한 영어 풀이 · rub, grind; grind with a mortar and pestle; triturate
 뢰:檑:유니한 영어 풀이 · logs rolled down to defend a city
 뢰:櫴:
@@ -74788,14 +75044,14 @@
 류:畱:
 류:疁:
 류:癅:유니한 영어 풀이 · a swelling, tumor
-류:磂:
+류:磂:硫의 이체자 · 유황 류
 류:禷:제사 이름
 류:綹:유니한 영어 풀이 · skein; tuft, lock; wrinkle
 류:纝:강희자전 원문 · 黑索也
 류:艈:
 류:蒥:광운 원문 · 蒥荑藥名
 류:蓅:나물 이름
-류:蕌:
+류:蕌:쑥을 닮은 채소
 류:藰:강희자전 풀이 · 풀 이름
 류:蘱:강희자전 풀이 · 지명에 쓰는 글자
 류:蘲:
@@ -75444,7 +75700,7 @@
 리:悡:㥎의 이체자 · 유니한 영어 풀이 · (abbreviated form) to resent; to hate, to neglect; negligent, joy; delight; gratification
 리:攡:강희자전 원문 · 張也
 리:梩:유니한 영어 풀이 · a hod, a basket in which to carry earth
-리:梸:
+리:梸:梨의 이체자 · 배나무, 배
 리:浰:강희자전 원문 · 疾流也
 리:犛:유니한 영어 풀이 · a black ox, a yak
 리:猁:유니한 영어 풀이 · a kind of monkey
@@ -78877,7 +79133,7 @@
 망:亾:
 망:鋩:유니한 영어 풀이 · point of a sword; sharp point
 망:蠎:蟒의 이체자, 蟒의 훈음은 이무기 망
-망:㒺:
+망:㒺:罔의 이체자 · 그물 망, 없을 망
 망:㤀:
 망:兦:없을 망
 망:㕵:
@@ -80197,7 +80453,7 @@
 맥:蓦:말탈 맥, 驀의 간체자
 맥:帞:강희자전 원문 · 帞頭，幧頭也
 맥:眿:
-맥:絈:
+맥:絈:머리에 쓰는 천
 맥:蛨:광운 원문 · 虴蛨蟲
 맥:衇:
 맥:㵹:유니한 영어 풀이 · waves; breakers; billows, dense; thick
@@ -80960,7 +81216,7 @@
 면:麪:밀가루 면
 면:糆:밀가루 면, 麪과 同字
 면:湎:빠질 면
-면:靣:
+면:靣:面의 이체자 · 낯 면
 면:丏:가릴 면
 면:偭:향할 면
 면:㴐:유니한 영어 풀이 · great current, flood, flowing water
@@ -80980,7 +81236,7 @@
 면:嬵:강희자전 풀이 · 여성 인명에 쓰는 글자
 면:宀:움집
 면:檰:
-면:汅:
+면:汅:沔의 이체자 · 물 흐를 면
 면:矈:유니한 영어 풀이 · dense, detailed, fine
 면:矊:강희자전 원문 · 瞳子黑也
 면:矏:광운 원문 · 密也
@@ -81513,7 +81769,7 @@
 멸:蔑:업신여길 멸, 없을 멸
 멸:衊:모독할 멸
 멸:篾:대 껍질 멸
-멸:㓕:
+멸:㓕:滅의 이체자 · 멸망할 멸, 멸할 멸
 멸:蠛:유니한 영어 풀이 · flies, small insects produced in damp places
 멸:搣:유니한 영어 풀이 · (Cant.) to tear, peel, twist with the fingers
 멸:櫗:강희자전 원문 · 木索也
@@ -84477,7 +84733,7 @@
 몽:蠓:유니한 영어 풀이 · midges; sandflies
 몽:㠓:산 이름
 몽:饛:
-몽:矒:
+몽:矒:눈이 어두워 잘 보이지 않다
 몽:霿:강희자전 원문 · 晦也
 몽:䤓:강희자전 원문 · 𥶶生衣也
 몽:䝉:
@@ -85070,13 +85326,13 @@
 무:愗:강희자전 원문 · 怐愗，愚貌
 무:敄:유니한 영어 풀이 · to put forth effort
 무:暓:
-무:柕:
+무:柕:楙의 이체자 · 무성할 무, 아름다울 무, 모과나무 무
 무:橆:
 무:潕:중국 후난의 강
 무:熃:강희자전 원문 · 主火也
 무:牳:소 이름
 무:璑:강희자전 풀이 · 옥의 이름
-무:畞:
+무:畞:畝의 이체자 · 밭이랑
 무:畮:밭이랑, 畝의 正字
 무:胟:강희자전 원문 · 將指也
 무:袰:
@@ -85101,7 +85357,7 @@
 무:㵲:유니한 영어 풀이 · (same as 潕) name of a river
 무:㶃:
 무:㷻:無의 이체자, 無의 훈음은 없을 무
-무:㽗:
+무:㽗:畝의 이체자 · 밭이랑
 무:䀤:유니한 영어 풀이 · insight (version) of jealousy
 무:䉑:유니한 영어 풀이 · black skinned bamboo
 무:䋷:유니한 영어 풀이 · a kind of thick, loosely-woven raw silk fabric
@@ -87849,11 +88105,11 @@
 문:呡:유니한 영어 풀이 · the corners of the mouth the lips
 문:妏:
 문:彣:
-문:渂:
+문:渂:汶의 이체자 · 내 이름 문, 수치 문, 물이름 문
 문:珳:옥의 무늬
 문:璺:유니한 영어 풀이 · a crack, as in porcelain
 문:肳:유니한 영어 풀이 · the corners of the mouth, the lips
-문:芠:
+문:芠:풀 이름
 문:菛:강희자전 풀이 · 약재 이름 菛苳에 쓰는 글자
 문:虋:유니한 영어 풀이 · asparagus a variety of red-stalked millet
 문:螡:蚊의 이체자, 蚊의 훈음은 모기 문
@@ -89643,7 +89899,7 @@
 미:咩:양 울 미
 미:咪:양 울 미, 咩와 同字
 미:堳:유니한 영어 풀이 · land allotment feudal noble; alta
-미:嬍:
+미:嬍:美의 이체자 · 아름다울 미, 맛이 좋을 미
 미:孊:강희자전 원문 · 修孊，婦官名
 미:嵄:강희자전 풀이 · 산
 미:嶶:
@@ -89652,7 +89908,7 @@
 미:擟:
 미:攗:광운 원문 · 水芰名也
 미:攠:강희자전 원문 · 弊也
-미:斖:
+미:斖:亹의 이체자 · 힘쓸 미, 문채가 있는 모양 미
 미:渳:강희자전 원문 · 㱃也
 미:溦:유니한 영어 풀이 · drizzle; (variant) valley; (variant) mold
 미:灖:강희자전 풀이 · 물이 흐르는 모양
@@ -89661,7 +89917,7 @@
 미:猸:유니한 영어 풀이 · a ferret-badger (genus Melogale)
 미:瑂:
 미:癓:강희자전 원문 · 足上瘡
-미:睂:
+미:睂:眉의 이체자 · 눈썹 미, 노인 미
 미:睸:유니한 영어 풀이 · (Cant.) to close, shut
 미:瞇:유니한 영어 풀이 · to close (the eyes); to squint
 미:矀:강희자전 원문 · 伺視也
@@ -91041,12 +91297,12 @@
 민:闷:번민할 민, 悶의 간체자
 민:闽:閩의 중국 간체자, 본자 훈음은 종족이름 민
 민:鳘:대구 민, 鰵의 간체자
-민:冺:
+민:冺:泯의 이체자 · 망할 민, 빠질 민
 민:刡:유니한 영어 풀이 · to scrape; to pare
 민:勄:
 민:垊:
 민:姄:강희자전 풀이 · 여성 인명에 쓰는 글자
-민:崏:
+민:崏:岷의 이체자 · 산이름 민
 민:怋:광운 풀이 · 어지럽다
 민:抿:유니한 영어 풀이 · pucker up lips in smile; press
 민:捪:광운 원문 · 撫也
@@ -92881,7 +93137,7 @@
 반:鉡:강희자전 원문 · 鍫也
 반:鋬:유니한 영어 풀이 · the part of the utensil that is held by the hand
 반:鎜:盤의 옛 글자 · 소반 반
-반:鑻:
+반:鑻:허리띠의 고리
 반:闆:
 반:靽:유니한 영어 풀이 · leather strap on the back of a horse
 반:飰:飯의 이체자, 飯의 훈음은 밥 반
@@ -99923,7 +100179,7 @@
 벌:罸:죄 벌, 벌줄 벌, 罰과 同字
 벌:罚:죄 벌, 벌줄 벌, 罰의 간체자
 벌:阀:공훈 벌, 가문 벌, 閥의 간체자
-벌:傠:
+벌:傠:伐의 이체자 · 칠 벌
 벌:垡:유니한 영어 풀이 · plow soil; place name
 벌:栰:
 벌:浌:
@@ -101152,8 +101408,8 @@
 벽:憵:유니한 영어 풀이 · (Cant.) to rush
 벽:挀:강희자전 풀이 · 찢어지다
 벽:揊:치는 소리
-벽:檘:
-벽:礔:
+벽:檘:檗의 이체자 · 황벽나무 벽, 황백나무 벽
+벽:礔:霹의 이체자 · 벼락 벽
 벽:礕:강희자전 풀이 · 돌이 부딪치는 소리
 벽:稫:광운 원문 · 稫稄禾密滿也
 벽:糪:광운 원문 · 飯半生皃
@@ -103283,7 +103539,7 @@
 보:褓:포대기 보
 보:珤:寶의 古字, 보배 보
 보:湺:보
-보:靌:
+보:靌:寶의 이체자 · 보배 보
 보:簠:제기 이름 보
 보:俌:도울 보
 보:黼:수 보
@@ -103311,7 +103567,7 @@
 보:埗:유니한 영어 풀이 · (same as 埠) a wharf, dock, jetty; a trading center, port; place name (for example, 深水埗 in Hong Kong)
 보:媬:유니한 영어 풀이 · governess; nurse
 보:寚:유니한 영어 풀이 · precious; rear; valuable treasure; bullion a jewel
-보:暜:
+보:暜:普의 이체자 · 널리 보, 넓을 보
 보:歨:步의 이체자, 步의 훈음은 걸을 보, 걸음 보
 보:烳:강희자전 풀이 · 불의 모습
 보:煲:유니한 영어 풀이 · to heat; to boil a saucepan
@@ -104921,7 +105177,7 @@
 복:椱:광운 원문 · 機持繒者
 복:獛:
 복:畐:유니한 영어 풀이 · to fill; a roll of cloth
-복:畗:
+복:畗:福의 이체자 · 복 복
 복:癁:강희자전 풀이 · 병
 복:稪:
 복:穙:광운 원문 · 穙𥡜也
@@ -106567,7 +106823,7 @@
 봉:桻:강희자전 원문 · 木末也
 봉:槰:강희자전 원문 · 草木盛貌
 봉:樥:강희자전 원문 · 梁上槅也
-봉:浲:
+봉:浲:漨의 이체자 · 물줄기 이름
 봉:湗:강희자전 풀이 · 깊은 진흙
 봉:溄:
 봉:漨:물줄기 이름
@@ -106578,7 +106834,7 @@
 봉:盽:䀱의 이체자 · 유니한 영어 풀이 · to examine; to observe; to survey; to study
 봉:竼:유니한 영어 풀이 · bamboo cover for boat
 봉:纄:
-봉:蘕:
+봉:蘕:蓬의 이체자 · 쑥 봉
 봉:覂:유니한 영어 풀이 · to throw a rider
 봉:鎽:
 봉:鑝:강희자전 원문 · 首著兜鉾也
@@ -110238,7 +110494,7 @@
 분:鲼:가오리 분, 鱝의 간체자
 분:倴:사람이름 분, 둔한 사람 분
 분:兝:유니한 영어 풀이 · decigram
-분:喯:
+분:喯:噴의 이체자 · 뿜을 분, 뿜어낼 분
 분:坋:坌의 이체자, 坌의 훈음은 먼지 분
 분:奙:畚의 오자 · 삼태기 분
 분:妢:
@@ -110256,7 +110512,7 @@
 분:渀:
 분:瀵:강희자전 풀이 · 물줄기 이름
 분:炃:강희자전 풀이 · 불꽃
-분:燓:
+분:燓:焚의 이체자 · 불사를 분
 분:獖:광운 원문 · 守犬
 분:瓰:유니한 영어 풀이 · a decigram, one-tenth of a gram
 분:竕:유니한 영어 풀이 · deciliter
@@ -113553,8 +113809,8 @@
 비:噽:유니한 영어 풀이 · mound, lump; stealthily
 비:嚊:헐떡거릴 비
 비:坒:유니한 영어 풀이 · to compare; to match; to equal
-비:壀:
-비:夶:
+비:壀:埤의 이체자 · 더할 비
+비:夶:比의 이체자 · 견줄 비
 비:奜:크다
 비:婔:광운 원문 · 江婔神女
 비:嬶:유니한 영어 풀이 · a wife (vulgar)
@@ -116462,7 +116718,7 @@
 사:蒒:
 사:蕬:
 사:鍦:강희자전 원문 · 短矛也
-사:䣃:
+사:䣃:卸의 이체자 · 풀 사
 사:写:베낄 사, 冩의 略字
 사:泻:토할 사, 쏟을 사, 瀉의 간체자
 사:丝:絲의 간체자
@@ -116507,7 +116763,7 @@
 사:孠:
 사:峫:유니한 영어 풀이 · mountain in Shandong province
 사:嵖:유니한 영어 풀이 · name of a mountain; (Cant.) to obstruct
-사:恖:
+사:恖:思의 이체자 · 생각할 사
 사:挱:유니한 영어 풀이 · to feel or fondle with the fingers
 사:揸:유니한 영어 풀이 · handful; to grasp, seize, pick up with fingers; (Cant.) to take, carry
 사:摣:
@@ -123439,7 +123695,7 @@
 삼:弎:
 삼:曑:강희자전 원문 · 商星也
 삼:椮:유니한 영어 풀이 · leafless; fish trap
-삼:檆:
+삼:檆:소나무를 닮은 나무
 삼:毝:
 삼:涁:강희자전 원문 · 漏也
 삼:犙:
@@ -125513,8 +125769,8 @@
 상:褬:강희자전 원문 · 𧚅褬，衣敝也
 상:襐:광운 원문 · 未笄冠者之首飾也
 상:鏯:
-상:鐌:
-상:鑜:
+상:鐌:비단의 일종
+상:鑜:鋿의 이체자 · 갈다
 상:騻:말
 상:鯗:말린 물고기
 상:鱌:강희자전 풀이 · 물고기 이름
@@ -128737,7 +128993,7 @@
 생:殅:강희자전 원문 · 死而更生也
 생:湦:강희자전 풀이 · 사람 이름에 쓰는 글자
 생:珄:광운 원문 · 金色
-생:苼:
+생:苼:옛 노나라의 지명
 생:貹:
 생:﨡:
 생:㗂:유니한 영어 풀이 · to keep the mouth shut; to be careful how one speak, (non-classical form of 省) to examine; to watch; (Cant.) to scour
@@ -129996,7 +130252,7 @@
 서:庻:여러 서, 뭇 서, 庶의 略字
 서:糈:유니한 영어 풀이 · sacrificial rice; rations; pay
 서:緒:緖의 略字
-서:偦:
+서:偦:재주와 지혜가 있는 사람
 서:俆:강희자전 풀이 · 지명에 쓰는 글자
 서:圕:
 서:垿:
@@ -132258,7 +132514,7 @@
 선:傓:매우 성할 선
 선:僲:
 선:塇:
-선:奾:
+선:奾:여성 이름에 쓰는 글자
 선:嫸:강희자전 풀이 · 남의 말을 가로막기를 좋아하다
 선:廯:강희자전 원문 · 廩廯也
 선:搧:유니한 영어 풀이 · fan; strike on face; stir up
@@ -132271,7 +132527,7 @@
 선:烍:강희자전 원문 · 熂也
 선:珗:강희자전 원문 · 石次玉也
 선:碹:
-선:磰:
+선:磰:흰 흙
 선:禒:강희자전 원문 · 祭餘肉
 선:秈:
 선:箲:유니한 영어 풀이 · a bamboo brush
@@ -132284,7 +132540,7 @@
 선:蜁:광운 원문 · 蜁蝸蝸螺也
 선:褼:강희자전 원문 · 褊褼，衣貌
 선:謆:유니한 영어 풀이 · beguile, cajole
-선:赻:
+선:赻:尟의 이체자 · 적다
 선:跴:유니한 영어 풀이 · step on, tread on; search for
 선:蹮:
 선:鄯:유니한 영어 풀이 · district in Gansu during the Tang dynasty
@@ -134169,7 +134425,7 @@
 설:疶:강희자전 원문 · 痢也
 설:禼:
 설:糏:
-설:絬:
+설:絬:단단하다
 설:膤:
 설:艝:
 설:蔎:향기로운 풀
@@ -134740,7 +134996,7 @@
 섬:铦:가래 섬, 銛의 간체자
 섬:闪:번쩍할 섬, 피할 섬, 閃의 간체자
 섬:嬐:광운 원문 · 嬐然齊也
-섬:撡:
+섬:撡:摻의 이체자 · 섬섬할 섬
 섬:攕:강희자전 원문 · 好手貌
 섬:晱:강희자전 원문 · 晱電也
 섬:炶:강희자전 원문 · 火行貌
@@ -134968,7 +135224,7 @@
 섭:䤮:유니한 영어 풀이 · iron, golden ornaments
 섭:䯀:빠른 말
 섭:䯅:빠른 말
-섭:𦁗:
+섭:𦁗:비단의 일종
 섭간:섭間:
 섭검영:葉劍英:
 섭관:攝官:
@@ -135081,7 +135337,7 @@
 성:煋:강희자전 원문 · 火熱也
 성:郕:
 성:鋮:사람 이름
-성:偗:
+성:偗:곧거나 길쭉한 모양
 성:箵:유니한 영어 풀이 · bamboo screen used in fishing
 성:絾:강희자전 원문 · 織絾也
 성:荿:강희자전 풀이 · 풀
@@ -135093,7 +135349,7 @@
 성:骍:붉은 소 성, 누른말 성, 활 물쩡물쩡할 성, 騂의 간체자
 성:墭:광운 원문 · 塸器
 성:娍:강희자전 풀이 · 여성 이름에 쓰는 글자
-성:曐:
+성:曐:星의 이체자 · 별 성, 희뜩희뜩할 성, 세월 성, 성시 성
 성:殸:유니한 영어 풀이 · stone chimes
 성:皨:星의 옛 글자 · 별 성, 희뜩희뜩할 성, 세월 성, 성시 성
 성:睲:강희자전 원문 · 視也
@@ -135104,7 +135360,7 @@
 성:鍟:유니한 영어 풀이 · (Cant.) rust
 성:鮏:강희자전 풀이 · 물고기 이름
 성:鯎:
-성:鯹:
+성:鯹:비린내
 성:㙚:유니한 영어 풀이 · red colored hard and solid mud (soil; clay; earth)
 성:㝭:유니한 영어 풀이 · (non-classical form) to awake (from errors, illusions, etc.), to come to one's sense, (interchangeable 惺) clever; wise, wavering; indecisive
 성:㨘:擤과 같이 손가락으로 코를 풀다. 광둥어로는 문질러 닦다, 꾸짖다, 공으로 때리다
@@ -138022,7 +138278,7 @@
 소:䘘:깨끗할 소
 소:䙼:볼 소
 소:䛾:알 소
-소:䜹:
+소:䜹:酥의 이체자 · 우유나 양젖으로 만든 유제품
 소:䝪:복채 소
 소:䨭:霄의 이체자, 霄의 훈음은 하늘 소, 진눈깨비 소
 소:䬰:가볍게 먹는 음식 소
@@ -141227,7 +141483,7 @@
 손:潠:유니한 영어 풀이 · to blow out; to puff out
 손:猻:
 손:蕵:광운 원문 · 烏蕵草
-손:薞:
+손:薞:소리쟁이를 닮은 먹을 수 있는 풀
 손:顨:강희자전 원문 · 𩔊之義亦𨕖具也
 손:㢲:巽과 같은 글자, 巽의 훈음은 사양할 손, 낮은체 할 손, 부드러울 손, 괘 이름 손, 동과 남의 사이방향 손
 손:䁚:
@@ -141572,12 +141828,12 @@
 송:凇:산유화 송
 송:庺:松의 옛 글자 · 소나무 송, 향풀 송, 땅이름 송, 솔 송
 송:彸:유니한 영어 풀이 · restless, agitated
-송:愯:
+송:愯:두려워하다
 송:憽:강희자전 원문 · 惺憽，了慧人也
 송:捒:강희자전 풀이 · 공경하다
 송:枀:松의 이체자 · 소나무 송, 향풀 송, 땅이름 송, 솔 송
 송:枩:유니한 영어 풀이 · pine tree; fir tree
-송:梥:
+송:梥:松의 이체자 · 소나무 송, 향풀 송, 땅이름 송, 솔 송
 송:楤:
 송:檧:강희자전 원문 · 小籠也
 송:蜙:강희자전 풀이 · 벌레 이름
@@ -142463,7 +142719,7 @@
 수:鎪:유니한 영어 풀이 · to engrave (metal or wood)
 수:䜿:
 수:誶:꾸짖을 수
-수:潄:
+수:潄:漱의 이체자 · 양치질할 수, 빨래할 수
 수:稤:
 수:篲:유니한 영어 풀이 · broomstick
 수:酧:酬의 이체자, 酬의 훈음은 술 권할 수, 갚을 수
@@ -142528,7 +142784,7 @@
 수:馊:유니한 영어 풀이 · spoiled, rotten, stale, rancid
 수:馐:드릴 수, 반찬 수, 饈의 간체자
 수:䍁:유니한 영어 풀이 · (simplified form of 繸) the hem or border of a garment, a tassel
-수:俢:
+수:俢:修의 이체자 · 닦을 수, 옳게할 수, 정리할 수, 꾸밀 수
 수:傁:유니한 영어 풀이 · old man
 수:凁:싸늘할 수, 얻을 수
 수:厜:
@@ -142540,7 +142796,7 @@
 수:埀:垂의 이체자, 垂의 훈음은 드리울 수, 변방 수, 거의 수, 남길 수
 수:娷:강희자전 풀이 · 사람 이름에 쓰는 글자
 수:媭:유니한 영어 풀이 · sister
-수:嬘:
+수:嬘:여성 이름에 쓰는 글자
 수:嶿:
 수:幁:강희자전 원문 · 頭幁也
 수:廀:숨기다
@@ -142554,7 +142810,7 @@
 수:氺:아래물
 수:汓:강희자전 풀이 · 물 위에 떠서 가다
 수:浽:강희자전 풀이 · 물줄기 이름
-수:涭:
+수:涭:물이 흐르는 모양
 수:煫:燧의 이체자 · 봉화 수, 불 수, 나무 문질러 불낼 수
 수:獀:유니한 영어 풀이 · to gather; to hunt or search for
 수:璓:강희자전 풀이 · 옥의 이름
@@ -142581,7 +142837,7 @@
 수:譢:강희자전 풀이 · 사람 이름에 쓰는 글자
 수:賥:광운 풀이 · 재물
 수:軗:
-수:遀:
+수:遀:隨의 이체자 · 따를 수, 괘 이름 수, 나라이름 수, 맡길 수
 수:鄋:북쪽의 나라 이름
 수:醙:광운 원문 · 白酒
 수:鎀:강희자전 원문 · 鋌也
@@ -148410,7 +148666,7 @@
 쉬:淬:칼 담글 쉬, 물들일 쉬, 범할 쉬
 쉬:焠:물들일 쉬, 칼날 물에 담글 쉬, 지질 쉬, 태울 쉬
 쉬:伜:유니한 영어 풀이 · deputy, vice-
-쉬:琗:
+쉬:琗:구슬이나 옥의 빛
 쉬:㳃:유니한 영어 풀이 · (non-classical of 淬) to temper iron, or steel for making swords, etc. (also used figuratively), to dip into water; to soak; to dye
 쉬:䘹:유니한 영어 풀이 · clothes that have no lining (usually for summer wear)
 쉬광핑:許廣平:
@@ -149031,7 +149287,7 @@
 승:橳:
 승:洆:강희자전 원문 · 潛洆，沒也
 승:溗:강희자전 풀이 · 물줄기 이름
-승:焺:
+승:焺:쇠를 녹여 부어 만드는 焺點에 쓰는 글자
 승:畻:강희자전 원문 · 稻田畦也
 승:竔:유니한 영어 풀이 · liter
 승:脀:강희자전 원문 · 騃也
@@ -149552,7 +149808,7 @@
 시:枲:수삼 시, 도꼬마리 시
 시:諰:눈 휘둥글할 시, 곧은말 시
 시:釃:술 거를 시
-시:翤:
+시:翤:翅의 이체자 · 날개 시, 깃 시, 뿐 시
 시:鍉:숟가락 시, 열쇠 시
 시:絁:
 시:腮:顋의 이체자, 顋의 훈음은 뺨 시, 볼 시
@@ -149587,7 +149843,7 @@
 시:兘:始의 옛 글자 · 비로소 시, 처음 시, 시작할 시, 별이름 시
 시:呞:강희자전 원문 · 牛噍也
 시:咶:핥을 시, 이야기할 시
-시:宩:
+시:宩:屎의 이체자 · 똥 시, 변 시
 시:崼:강희자전 풀이 · 산
 시:嵵:
 시:徥:
@@ -152204,7 +152460,7 @@
 신:柛:강희자전 원문 · 柛謂弊踣也
 신:璶:강희자전 원문 · 石之似玉者
 신:㾕:유니한 영어 풀이 · a chill, a cold, malaria, shivering with cold, a shudder; a shiver; tremble
-신:峷:
+신:峷:뿔 달린 개 모습으로 나타나는 신
 신:鋠:광운 원문 · 圓鐵
 신:㜪:유니한 영어 풀이 · (same as 嫀) name of a family or a clan, name of country (in ancient times)
 신:烬:燼의 간체자, 燼의 훈음은 깜부기불 신, 불똥 신, 재난의 뒤 신
@@ -152216,7 +152472,7 @@
 신:赆:노자 신, 노수 신, 贐의 간체자
 신:卂:빠를 신, 급히 날 신
 신:吲:비웃을 신
-신:妽:
+신:妽:여성 이름에 쓰는 글자
 신:孞:
 신:屾:광운 원문 · 二山也
 신:弞:강희자전 풀이 · 나무 이름
@@ -152242,9 +152498,9 @@
 신:茞:풀 이름
 신:莀:유니한 영어 풀이 · to farm; a farmer; agriculture
 신:裑:강희자전 원문 · 衽、裀、袾、𧘏，裑也
-신:訙:
+신:訙:訊의 이체자 · 물을 신, 다스릴 신, 죄 조사할 신, 알릴 신, 꾸짖을 신
 신:訠:矧의 이체자, 矧의 훈음은 하물며 신, 잇속 드러날 신
-신:訫:
+신:訫:信의 이체자 · 믿을 신, 밝힐 신, 맏길 신, 이틀 밤을 잘 신, 사신 신
 신:訷:광운 원문 · 訷說信也
 신:鉮:
 신:阠:광운 원문 · 東方陵名
@@ -155517,7 +155773,7 @@
 심:镡:칼날 아래 코등이 심, 鐔의 간체자
 심:鲟:심어 심, 鱘의 간체자
 심:㖊:유니한 영어 풀이 · fathom
-심:侺:
+심:侺:머리를 앞으로 내미는 모양
 심:吢:개가 토할 심
 심:噚:유니한 영어 풀이 · fathom
 심:堔:
@@ -156325,7 +156581,7 @@
 십:瓧:유니한 영어 풀이 · decagram
 십:竍:유니한 영어 풀이 · decaliter
 십:籵:유니한 영어 풀이 · decameter, ten meters
-십:趇:
+십:趇:달리는 모양
 십:䦹:유니한 영어 풀이 · name of a county in today's Sichuan Province
 십가련좌법:十家連坐法:
 십가장:十家長:
@@ -156843,7 +157099,7 @@
 쌍:双:雙의 略字
 쌍:䨇:雙과 같은 글자, 雙의 훈음은 짝 쌍
 쌍:艭:유니한 영어 풀이 · ship
-쌍:孇:
+쌍:孇:여성 이름에 쓰는 글자
 쌍:欆:강희자전 원문 · 棹，船羽也
 쌍:﨎:
 쌍:㕠:雙과 같은 글자, 雙의 훈음은 짝 쌍
@@ -159454,7 +159710,7 @@
 안:荌:강희자전 풀이 · 풀
 안:軅:
 안:銨:유니한 영어 풀이 · ammonium
-안:錌:
+안:錌:무른 쇠
 안:鞌:
 안:頇:유니한 영어 풀이 · large face, flat face; stupid
 안:騴:광운 원문 · 馬尾白也
@@ -161944,14 +162200,14 @@
 애:唲:어리광 부릴 애, 응석 부릴 애
 애:嘊:비틀거릴 애
 애:堐:
-애:塧:
+애:塧:隘의 이체자 · 좁을 애
 애:娾:광운 원문 · 喜樂
 애:嬡:유니한 영어 풀이 · (your) daughter
 애:嵦:유니한 영어 풀이 · a raised site; pleasant
 애:懓:
 애:懝:광운 원문 · 騃也
 애:敳:유니한 영어 풀이 · to govern forcefully
-애:昹:
+애:昹:별 이름
 애:濭:강희자전 원문 · 晻濭，鬱隂也
 애:燰:강희자전 원문 · 煨火也
 애:猚:강희자전 풀이 · 물줄기 이름
@@ -162482,7 +162738,7 @@
 액:峉:강희자전 원문 · 山高大貌
 액:涱:
 액:砨:강희자전 원문 · 砥砨，玉名
-액:磀:
+액:磀:옛 문헌에 나오는 짐승 이름
 액:苊:유니한 영어 풀이 · acenaphthene
 액:蚅:
 액:豟:
@@ -164087,10 +164343,10 @@
 양:羏:강희자전 원문 · 美善也
 양:羕:유니한 영어 풀이 · overflow
 양:蛘:벌레 이름
-양:蝆:
+양:蝆:개미의 일종
 양:躟:강희자전 원문 · 𠉫躟，惶劇也
 양:鐊:강희자전 원문 · 馬頭飾也
-양:霷:
+양:霷:음력 10월의 옛 이름
 양:鬤:강희자전 원문 · 𩬹鬤，亂毛貌
 양:鰑:강희자전 풀이 · 물고기 이름
 양:鴹:강희자전 풀이 · 새 이름
@@ -165914,7 +166170,7 @@
 어:仒:구결에 쓰는 글자
 어:唹:고요히 웃을 어
 어:棜:유니한 영어 풀이 · branch, fork; tray
-어:秗:
+어:秗:飫의 이체자 · 먹기 싫을 어, 배부를 어
 어:箊:대나무 이름
 어:篽:광운 원문 · 禁苑也
 어:蓹:
@@ -167010,11 +167266,11 @@
 언:谚:상말 언, 諺의 간체자
 언:谳:죄 의논할 언, 讞의 간체자
 언:嘕:기꺼워할 언, 즐거워할 언, 빙그레할 언
-언:墕:
+언:墕:堰의 이체자 · 방죽 언
 언:娮:
 언:嵃:강희자전 원문 · 㟞嵃，山峻貌
 언:愝:강희자전 원문 · 愝惼，性狹也
-언:椻:
+언:椻:나무를 쌓아 만든 장벽
 언:牪:강희자전 원문 · 牛件也
 언:甗:유니한 영어 풀이 · earthenware vessel in two parts
 언:篶:강희자전 원문 · 黑竹
@@ -167436,7 +167692,7 @@
 엄:厳:굳셀 엄, 공경할 엄, 엄할 엄, 嚴과 同字
 엄:噞:고기 우물거릴 엄
 엄:孍:
-엄:嶖:
+엄:嶖:崦의 이체자 · 해 지는 산 이름 엄
 엄:欕:엄나무 엄
 엄:硽:강희자전 풀이 · 돌 이름
 엄:覎:지명
@@ -170226,8 +170482,8 @@
 연:椼:나무 이름
 연:樮:
 연:橪:광운 원문 · 橪支香草
-연:渁:
-연:渆:
+연:渁:淵의 이체자 · 못 연, 깊을 연, 북소리 둥둥할 연, 모래톱 연
+연:渆:淵의 이체자 · 못 연, 깊을 연, 북소리 둥둥할 연, 모래톱 연
 연:渕:유니한 영어 풀이 · surge up, bubble up, gush forth
 연:溎:유니한 영어 풀이 · river in Guangxi province
 연:烻:강희자전 풀이 · 빛
@@ -170245,7 +170501,7 @@
 연:酀:고을 이름
 연:驠:강희자전 원문 · 馬白州也
 연:鼘:광운 풀이 · 북소리
-연:鼝:
+연:鼝:북이 둥둥 울리는 소리
 연:㒄:유니한 영어 풀이 · brittle and friable, fear; dread; fright; scare
 연:㓴:유니한 영어 풀이 · to cut in two, to slash
 연:㕣:
@@ -174051,7 +174307,7 @@
 엽:曅:빛날 엽, 번개 번쩍거릴 엽, 曄과 同字
 엽:饁:유니한 영어 풀이 · carry meal to workers in field
 엽:瞱:강희자전 원문 · 目動貌
-엽:曗:
+엽:曗:曄의 이체자 · 빛날 엽, 번개 번쩍거릴 엽
 엽:擛:강희자전 원문 · 擛擛，動貌
 엽:晔:빛날 엽, 번개 번쩍거릴 엽, 曄의 간체자
 엽:烨:불 이글글할 엽, 번쩍번쩍할 엽, 번쩍거릴 엽, 燁의 간체자
@@ -174068,7 +174324,7 @@
 엽:皣:광운 원문 · 草木白華
 엽:瞸:강희자전 원문 · 瞼也
 엽:鐷:강희자전 원문 · 鋌也，鐶也
-엽:㒯:
+엽:㒯:燁의 이체자 · 불 이글글할 엽, 번쩍번쩍할 엽, 번쩍거릴 엽
 엽:㩎:유니한 영어 풀이 · (same as 擪) to press with a finger; to tuck in; to put the finger into; to put in; to stow away
 엽:㷸:燁의 이체자, 燁의 훈음은 불 이글글할 엽, 번쩍번쩍할 엽, 번쩍거릴 엽
 엽:䈎:유니한 영어 풀이 · a leaf; page of a book; leaf of a door; lobe of the lungs or liver
@@ -174287,7 +174543,7 @@
 영:颍:물 이름 영, 성씨 영, 강이름 영, 潁의 간체자
 영:颕:유니한 영어 풀이 · rice tassel; sharp point; clever
 영:颖:穎의 간체자
-영:嬫:
+영:嬫:여성 이름에 쓰는 글자
 영:孆:嬰의 이체자, 嬰의 훈음은 어릴 영, 더할 영, 머리치장할 영, 물요괴 영, 갓난아이 영
 영:孾:
 영:巆:강희자전 원문 · 岭巆，山深貌
@@ -174306,10 +174562,10 @@
 영:櫿:나무 이름
 영:溁:물 돌아나갈 영, 물도는 모양 영, 濚과 同字
 영:爃:
-영:璄:
-영:盁:
+영:璄:옥의 빛
+영:盁:盈의 이체자 · 가득할 영, 넘칠 영, 물 흐를 영, 찰 영
 영:矨:강희자전 원문 · 短小貌
-영:礯:
+영:礯:돌의 일종
 영:緓:
 영:萾:강희자전 원문 · 菊也
 영:蝧:
@@ -177097,7 +177353,7 @@
 오:廒:
 오:璈:옛 악기
 오:㹳:유니한 영어 풀이 · a kind of ape (gibbon)
-오:圫:
+오:圫:墺의 이체자 · 방 구들 오, 물가 언덕 오, 뭍 오
 오:嵨:강희자전 풀이 · 산 이름
 오:嶅:유니한 영어 풀이 · numerous small rocks on a mountain; used in mountain and place names
 오:擙:유니한 영어 풀이 · to reach
@@ -177154,7 +177410,7 @@
 오:蔜:강희자전 풀이 · 풀
 오:蘁:
 오:螐:광운 원문 · 蚅螐蠋蟲也大如指白色
-오:謸:
+오:謸:謷의 이체자 · 중얼거릴 오, 거만할 오
 오:趶:강희자전 원문 · 股也
 오:逜:강희자전 원문 · 寤也
 오:遻:유니한 영어 풀이 · meet
@@ -178967,7 +179223,7 @@
 옥:剭:목 벨 옥
 옥:媉:아름다운 모양
 옥:砡:강희자전 원문 · 齊頭貌
-옥:箼:
+옥:箼:대나무가 빽빽하다
 옥:軉:
 옥:鳿:광운 원문 · 鸀鳿鳥
 옥:㓇:
@@ -179599,7 +179855,7 @@
 온:氲:기운 어릴 온, 기운 성할 온, 氳의 俗字
 온:醖:술 빚을 온, 醞의 俗字
 온:馧:광운 풀이 · 향기롭다
-온:鞰:
+온:鞰:韞의 이체자 · 감출 온, 붉은 빛 온
 온:榲:유니한 영어 풀이 · pillar; Cryptomeria
 온:蒕:광운 원문 · 葐蒕盛皃
 온:塭:
@@ -181897,7 +182153,7 @@
 외:鳂:鰃의 간체자, 鰃의 훈음은 물고기 이름
 외:峞:유니한 영어 풀이 · high and uneven
 외:徻:유니한 영어 풀이 · a wide room
-외:愄:
+외:愄:마음이 어질다
 외:溾:강희자전 풀이 · 물줄기 이름
 외:瘣:강희자전 풀이 · 병
 외:葨:풀 이름
@@ -183035,7 +183291,7 @@
 요:窔:유니한 영어 풀이 · corner
 요:䁏:유니한 영어 풀이 · farsightedness (as a physical defect); hypermetropia, to look from a distance
 요:䆗:유니한 영어 풀이 · deep and dark; profound, (same as 窈) tranquil; placid; serene, soft and pleasing; plausible; exquisite; very pleasant
-요:嶤:
+요:嶤:嶢의 이체자 · 높을 요, 산이높은 요
 요:珧:유니한 영어 풀이 · mother-of-pearl
 요:芺:강희자전 원문 · 苦芺，草也
 요:葽:유니한 영어 풀이 · type of grain, Polygala japonica
@@ -184007,10 +184263,10 @@
 용:鲬:유니한 영어 풀이 · a flathead (fish)
 용:鳙:鱅의 중국 간체자, 본자 훈음은 용어 용
 용:傇:강희자전 원문 · 衆也
-용:勈:
+용:勈:勇의 이체자 · 날랠 용, 용맹할 용
 용:塎:강희자전 원문 · 埫塎，不安貌
 용:媶:강희자전 원문 · 妦媶，美貌
-용:嫆:
+용:嫆:여성 이름에 쓰는 글자
 용:嫞:
 용:彮:강희자전 원문 · 垂帶飾貌
 용:恿:유니한 영어 풀이 · instigate, incite; to alarm
@@ -185017,7 +185273,7 @@
 우:喁:서로 부를 우
 우:竽:큰 생황 우
 우:俁:
-우:迃:
+우:迃:迂의 이체자 · 굽을 우, 피할 우, 멀 우
 우:疣:유니한 영어 풀이 · wart; tumor; goiter; papule
 우:耰:고무래 우, 곰방메 우
 우:禺:유니한 영어 풀이 · district; mountain in Zhejiang
@@ -185067,9 +185323,9 @@
 우:鱿:갑오징어
 우:龋:충치 우, 齲의 간체자
 우:吘:부를 우
-우:媀:
+우:媀:여자가 남자를 질투하다
 우:峟:강희자전 풀이 · 산
-우:怣:
+우:怣:尤의 이체자 · 가장 우, 더욱 우, 탓할 우
 우:慪:유니한 영어 풀이 · annoyed
 우:扝:광운 원문 · 揚也
 우:挧:
@@ -185084,7 +185340,7 @@
 우:獶:광운 원문 · 獶獀犬名
 우:盓:광운 원문 · 盤盓旋流也
 우:祤:광운 원문 · 祋祤縣在馮翊
-우:翢:
+우:翢:깃털로 꾸민 의장용 깃발
 우:芌:
 우:荢:
 우:萭:강희자전 풀이 · 풀
@@ -185096,7 +185352,7 @@
 우:鄅:광운 원문 · 鄅子國在琅耶其後以國爲姓
 우:鄾:등(鄧)에 있는 고을 이름
 우:酑:강희자전 풀이 · 마시다
-우:鏂:
+우:鏂:문고리를 다는 금속 장식
 우:陓:광운 원문 · 陽陓澤名
 우:駀:말 이름
 우:骬:광운 원문 · 𩩲骭缺盆骨也
@@ -186612,7 +186868,7 @@
 욱:㰲:불다, 불어서 날리다
 욱:䉛:유니한 영어 풀이 · bamboo basket for washing rice, implements used to move the silkworm
 욱:䜡:유니한 영어 풀이 · to smell a fragrance
-욱:𢒰:
+욱:𢒰:彧의 이체자 · 빛날 욱, 문채날 욱, 무성할 욱
 욱광:旭光:
 욱기:욱氣:
 욱렬:郁烈:
@@ -187732,7 +187988,7 @@
 원:惌:유니한 영어 풀이 · to bear a grudge against
 원:朊:강희자전 원문 · 月光微也
 원:榬:강희자전 원문 · 絡絲籰也
-원:獂:
+원:獂:돼지의 일종
 원:盶:강희자전 원문 · 視也
 원:禐:강희자전 원문 · 佩也
 원:笎:강희자전 풀이 · 대나무 이름
@@ -189971,11 +190227,11 @@
 위:蝛:
 위:躗:유니한 영어 풀이 · exaggerate
 위:㗸:
-위:徫:
+위:徫:걸어가는 모양
 위:湋:물줄기 이름
 위:硊:유니한 영어 풀이 · the name of a place in Wuhu county, Anhui province
 위:縅:유니한 영어 풀이 · to threaten, intimidate
-위:蜲:
+위:蜲:쥐며느리
 위:䦱:문을 열다, 문이 비스듬하다
 위:嶎:유니한 영어 풀이 · luxuriant, elegant
 위:愇:강희자전 풀이 · 한스러워하다
@@ -191229,9 +191485,9 @@
 유:㽥:유니한 영어 풀이 · fertile fields; good land (during the Epoch of Spring and Autumn) name of a place in Zheng Guo (today's Henan Province LuShan Xian)
 유:卣:중술통 유
 유:痏:유니한 영어 풀이 · a bruise or contusion
-유:婑:
+유:婑:아름다운 모양
 유:楺:광운 원문 · 屈木
-유:渪:
+유:渪:濡의 이체자 · 적실 유, 막힐 유, 곱고 윤택할 유
 유:甤:蕤의 이체자, 蕤의 훈음은 더북할 유
 유:㺄:유니한 영어 풀이 · (same as 狳) (a variant of 貐) a kind of beast
 유:䘱:裕의 이체자, 裕의 훈음은 넉넉할 유, 너그러울 유
@@ -191294,7 +191550,7 @@
 유:毺:毹의 이체자 · 유니한 영어 풀이 · rug
 유:渘:물줄기 이름
 유:湵:강희자전 풀이 · 물줄기 이름
-유:濻:
+유:濻:瀢의 이체자 · 물고기가 잇달아 움직이는 모양
 유:瀢:강희자전 풀이 · 물고기가 잇달아 움직이는 모양
 유:燸:강희자전 원문 · 溫也，燒也
 유:牰:광운 원문 · 牛黑眥
@@ -194840,7 +195096,7 @@
 육:蒮:
 육:蘛:광운 원문 · 茂也
 육:蜟:강희자전 원문 · 復蜟，蟬未蛻者
-육:袬:
+육:袬:育의 이체자 · 기를 육, 날 육, 자랄 육
 육:逳:유니한 영어 풀이 · (Cant.) to move, touch, hit
 육:㣃:유니한 영어 풀이 · (same as 鬻) to sell; to buy, to nourish
 육:㥔:
@@ -197064,7 +197320,7 @@
 음:瘖:
 음:婬:간통할 음, 새서방질할 음, 음탕할 음
 음:霠:강희자전 원문 · 雲覆日
-음:阥:
+음:阥:陰의 이체자 · 그늘 음
 음:霒:강희자전 원문 · 雲覆日也
 음:荫:蔭의 간체자
 음:阴:陰의 중국 간체자, 본자 훈음은 음기 음, 부인에게 예 가르칠 음, 몰래 음, 세월 음, 그늘 음
@@ -199619,7 +199875,7 @@
 이:毦:광운 원문 · 氅毦羽毛飾也
 이:洢:강희자전 풀이 · 물줄기 이름
 이:熪:강희자전 원문 · 燫熪，火不絕貌
-이:狏:
+이:狏:개를 닮고 꼬리가 흰 상상의 짐승
 이:瓵:광운 원문 · 甌瓿也
 이:笖:강희자전 원문 · 筍也
 이:箷:유니한 영어 풀이 · a bamboo rack, clothes horse
@@ -199642,7 +199898,7 @@
 이:鉺:유니한 영어 풀이 · erbium (element 68, Er)
 이:陑:강희자전 풀이 · 지명에 쓰는 글자
 이:隭:
-이:顊:
+이:顊:頤의 이체자 · 턱 이, 턱 끄덕거릴 이, 기를 이, 늙은이 이, 괘 이름 이
 이:鮞:곤이 알 이
 이:鴯:유니한 영어 풀이 · swallow
 이:鶍:
@@ -205422,7 +205678,7 @@
 일:驲:역말 일, 역마 일, 馹의 간체자
 일:劮:기쁠 일
 일:呹:풀 뜯어 먹을 일, 재빠를 일
-일:囸:
+일:囸:日의 이체자 · 날 일
 일:夁:壹의 옛 글자 · 한 일, 하나 일
 일:嬄:강희자전 원문 · 嬄𡡕，婦人貌
 일:弌:
@@ -209075,7 +209331,7 @@
 자:溂:
 자:溠:중국 후베이의 강
 자:濨:광운 원문 · 澗水名也
-자:熫:
+자:熫:炙의 이체자 · 고기구을 자, 고기구이 자
 자:玼:유니한 영어 풀이 · beautiful color of gem; flaw in
 자:珁:瓷의 이체자, 瓷의 훈음은 오지그릇 자
 자:甆:유니한 영어 풀이 · crockery, porcelain, chinaware
@@ -213483,7 +213739,7 @@
 잠:蹔:
 잠:蘸:
 잠:埁:강희자전 풀이 · 흙
-잠:簮:
+잠:簮:簪의 이체자 · 비녀 잠
 잠:熸:유니한 영어 풀이 · put out
 잠:篸:유니한 영어 풀이 · a basket, hod, scuttle; a hairclasp
 잠:賺:유니한 영어 풀이 · make money, earn; gain, profit
@@ -213501,7 +213757,7 @@
 잠:昝:유니한 영어 풀이 · a dual pronoun, I, you and me, we two
 잠:硶:
 잠:臢:유니한 영어 풀이 · dirty; filthy
-잠:蝅:
+잠:蝅:蠶의 이체자 · 누에 잠
 잠:譧:강희자전 원문 · 譧𧧛，言不正也
 잠:趈:강희자전 원문 · 坐立不動貌
 잠:鐕:광운 원문 · 無蓋釘也
@@ -213882,7 +214138,7 @@
 잡:沞:광운 원문 · 湆沞纔濕
 잡:疀:강희자전 원문 · 𠝡也，古田器，揚麥杴也
 잡:砸:유니한 영어 풀이 · smash, crush, break; pound, mash
-잡:譗:
+잡:譗:말에 두서가 없다
 잡:鉔:강희자전 원문 · 香毬也
 잡:雥:광운 풀이 · 새 떼
 잡:韴:광운 원문 · 斷聲
@@ -214342,7 +214598,7 @@
 장:斨:유니한 영어 풀이 · axe
 장:粻:유니한 영어 풀이 · provisions
 장:樁:유니한 영어 풀이 · stake, post; affair, matter
-장:蘠:
+장:蘠:맥문동
 장:醤:醬의 略字
 장:摪:
 장:賍:노획물, 장물, 뇌물
@@ -218014,7 +218270,7 @@
 저:伹:유니한 영어 풀이 · dull, slow, unskillful
 저:筯:
 저:泞:유니한 영어 풀이 · mud; miry, muddy, stagnant
-저:葅:
+저:葅:菹의 이체자 · 김치 저, 푸서리 저
 저:趄:유니한 영어 풀이 · weak, lame
 저:翥:
 저:竚:유니한 영어 풀이 · stand and wait for long time
@@ -218056,7 +218312,7 @@
 저:坥:강희자전 풀이 · 지렁이 똥을 이르던 말
 저:坾:강희자전 원문 · 積塵也
 저:墸:
-저:奃:
+저:奃:크다
 저:她:유니한 영어 풀이 · she, her
 저:媎:강희자전 풀이 · 중국 강족이 어머니를 부르던 말
 저:庅:유니한 영어 풀이 · an interrogative particle
@@ -220437,11 +220693,11 @@
 전:緾:
 전:羴:유니한 영어 풀이 · rank odor of sheep or goats
 전:脠:강희자전 원문 · 生肉醬也
-전:腞:
+전:腞:무늬를 새기다
 전:臇:
 전:葏:강희자전 원문 · 草茂貌
 전:葥:풀 이름
-전:蒃:
+전:蒃:篆의 이체자 · 문체이름 전, 전자 전
 전:蕇:광운 원문 · 葶藶
 전:蜔:유니한 영어 풀이 · inlaid shell-work
 전:蟤:광운 원문 · 蜿蟤蛇名
@@ -224683,7 +224939,7 @@
 절:卩:병부
 절:晣:강희자전 원문 · 晣晣，明也
 절:蕝:유니한 영어 풀이 · handful
-절:嶻:
+절:嶻:중국 산 이름에 쓰는 글자
 절:絕:끊을 절, 으뜸 절, 멸할 절, 그칠 절
 절:㔾:
 절:绝:유니한 영어 풀이 · to cut, sever, break off, terminate
@@ -226598,7 +226854,7 @@
 정:嵿:강희자전 풀이 · 산 이름
 정:帄:
 정:徎:
-정:徰:
+정:徰:征의 이체자 · 칠 정, 갈 정
 정:忊:강희자전 원문 · 忊𢣙，恨也
 정:悜:유니한 영어 풀이 · obscure
 정:挰:광운 원문 · 舉也
@@ -232009,7 +232265,7 @@
 조:曌:유니한 영어 풀이 · Wǔ Zétiān (a self-coined name)
 조:沠:
 조:珇:강희자전 원문 · 珪上起也
-조:瞾:
+조:瞾:照의 이체자 · 비출 조, 비칠 조
 조:縧:유니한 영어 풀이 · silk cord, ribbon
 조:蓧:
 조:垗:제물이나 제사
@@ -232169,7 +232425,7 @@
 조:䳂:유니한 영어 풀이 · a kind of small bird, sound of birds, the feathered; birds
 조:䵲:유니한 영어 풀이 · raw hemp, mildewed hemp; freckles
 조:昭:밝을 조
-조:𠄬:
+조:𠄬:棗의 이체자 · 대추나무 조
 조가:朝家:
 조가:弔歌:
 조가:朝歌:
@@ -234975,7 +235231,7 @@
 졸:脺:
 졸:捽:
 졸:㐒:
-졸:稡:
+졸:稡:벼가 이삭을 내밀고도 이삭이 차지 않는 모양
 졸:椊:유니한 영어 풀이 · to fit a handle into a socket; a plug or cork
 졸:踤:강희자전 원문 · 觸也
 졸:卆:군사 졸, 卒과 同字
@@ -235206,7 +235462,7 @@
 종:蓗:유니한 영어 풀이 · a plant; five-fold
 종:鬃:
 종:賨:유니한 영어 풀이 · tribute paid in cloth by the tribes in Szechwan and Yunnan under the Han dynasty
-종:踨:
+종:踨:蹤의 이체자 · 자취 종
 종:徖:강희자전 풀이 · 편안하다
 종:忪:유니한 영어 풀이 · quiet, calm, tranquil, peaceful
 종:倊:강희자전 풀이 · 곤란한 모양
@@ -235244,7 +235500,7 @@
 종:嵷:
 종:幒:광운 원문 · 㡓也
 종:徔:
-종:徸:
+종:徸:걸어가는 모양
 종:昮:
 종:暰:강희자전 풀이 · 번갯불
 종:歱:유니한 영어 풀이 · to visit; to imitate
@@ -237188,9 +237444,9 @@
 주:譸:유니한 영어 풀이 · deceive, cheat; hurried, bustling
 주:籀:유니한 영어 풀이 · recite, read; style of calligraphy
 주:黈:유니한 영어 풀이 · yellow; augment, increase
-주:㴻:
+주:㴻:澍의 이체자 · 단비 주
 주:邾:나라이름 주
-주:紸:
+주:紸:솜을 채워 넣다
 주:䛆:유니한 영어 풀이 · (same as 咒) to curse; to swear
 주:麈:큰사슴 주
 주:伷:胄의 이체자, 胄의 훈음은 후사 주, 투구 주
@@ -237324,7 +237580,7 @@
 주:䲤:유니한 영어 풀이 · a kind of clam
 주:䶇:유니한 영어 풀이 · a rat
 주:調:아침 주
-주:胕:
+주:胕:몸 안의 장기
 주가:株價:
 주가:主家:
 주가:住家:
@@ -243477,7 +243733,7 @@
 지:遅:더딜 지
 지:㫖:
 지:秖:마침 지
-지:祬:
+지:祬:祗의 이체자 · 공경할 지
 지:䘭:유니한 영어 풀이 · the pleats on the lapel of a garment of thin silk
 지:輊:유니한 영어 풀이 · low rear portion of cart
 지:胝:유니한 영어 풀이 · callous, corn
@@ -243594,7 +243850,7 @@
 지:䵹:
 지:禔:
 지:𥎵:知의 이체자, 知의 훈음은 알 지
-지:𥏾:
+지:𥏾:智의 이체자 · 슬기 지, 지혜 지
 지가:地價:
 지가:紙價:
 지가:地家:
@@ -248947,7 +249203,7 @@
 질:胅:강희자전 원문 · 骨差也
 질:腟:새살 날 질, 음도 질, 膣과 同字
 질:臷:강희자전 풀이 · 나라 이름
-질:苵:
+질:苵:피를 닮은 잡풀
 질:螏:강희자전 원문 · 螏䖿，蟲名
 질:螲:강희자전 풀이 · 벌레 이름
 질:詄:강희자전 풀이 · 잊다
@@ -251281,7 +251537,7 @@
 찬:儏:
 찬:囋:기릴 찬
 찬:殩:강희자전 풀이 · 상가에 음식을 보내다
-찬:熶:
+찬:熶:爨의 이체자 · 불땔 찬
 찬:爘:
 찬:篹:유니한 영어 풀이 · to collect; edit; a bamboo basket
 찬:籑:
@@ -252169,7 +252425,7 @@
 창:阊:유니한 영어 풀이 · gate of heaven; main gate of a palace
 창:鲳:병어 창, 鯧의 간체자
 창:鸧:꾀꼬리
-창:仺:
+창:仺:倉의 이체자 · 곳집 창
 창:僘:광운 원문 · 僘寬也
 창:刅:해칠 창
 창:嗆:새 먹을 창
@@ -252186,7 +252442,7 @@
 창:琩:광운 원문 · 耳璫
 창:螥:유니한 영어 풀이 · the house-fly
 창:裮:강희자전 원문 · 披衣不帶也
-창:誯:
+창:誯:唱의 이체자 · 노래 창, 노래부를 창
 창:賶:강희자전 원문 · 積貨也
 창:鯧:병어 창
 창:鼚:북소리
@@ -253287,7 +253543,7 @@
 책:粣:강희자전 원문 · 糝也
 책:萗:策의 오자 · 채찍 책, 꾀 책
 책:蓛:
-책:蔶:
+책:蔶:살평상, 簀의 이체자
 책:虴:강희자전 원문 · 虴蛨，蟲名
 책:諎:강희자전 원문 · 大聲也
 책:迮:유니한 영어 풀이 · to rise; contracted; cramped
@@ -254166,7 +254422,7 @@
 천:賎:유니한 영어 풀이 · mean, low; cheap, worthless
 천:栫:유니한 영어 풀이 · fence
 천:韉:언치 천
-천:拪:
+천:拪:遷의 이체자 · 옮길 천
 천:剶:광운 원문 · 𠜖也
 천:奷:강희자전 풀이 · 여성 인명에 쓰는 글자
 천:荈:광운 풀이 · 차나무의 이름
@@ -256654,7 +256910,7 @@
 첨:悿:강희자전 원문 · 弱也
 첨:湉:유니한 영어 풀이 · gentle flow; tranquil
 첨:掭:유니한 영어 풀이 · to manipulate; a pricker for a lamp-wick
-첨:沗:
+첨:沗:添의 이체자 · 더할 첨
 첨:裧:
 첨:冿:강희자전 풀이 · 나아가다
 첨:噡:광운 원문 · 噡言語也
@@ -256943,7 +257199,7 @@
 첩:谍:염탐할 첩, 이간할 첩, 諜의 간체자
 첩:贴:붙을 첩, 붙일 첩, 貼의 간체자
 첩:辄:輒의 중국 간체자, 본자 훈음은 문득 첩
-첩:偼:
+첩:偼:倢의 이체자 · 빠를 첩
 첩:媫:
 첩:崨:광운 원문 · 崨䃳山連延也
 첩:惵:강희자전 원문 · 思懼貌
@@ -257174,7 +257430,7 @@
 청:厛:
 청:夝:晴의 옛 글자, 晴의 훈음은 갤 청
 청:掅:유니한 영어 풀이 · (Cant.) to lift up; to seize, grab
-청:暒:
+청:暒:晴의 이체자 · 갤 청
 청:氰:유니한 영어 풀이 · cyanogen; ethane dinitrile
 청:甠:
 청:碃:
@@ -258609,7 +258865,7 @@
 체:鉪:강희자전 원문 · 鉪殺也，言殺草也
 체:銐:광운 원문 · 除利也
 체:鐟:
-체:霴:
+체:霴:靆의 이체자 · 구름 낄 체
 체:骵:體의 이체자, 體의 훈음은 몸 체
 체:鬀:
 체:鬄:강희자전 원문 · 髲也
@@ -259131,7 +259387,7 @@
 초:耖:밭 거듭 갈 초
 초:鍫:가래 초
 초:齠:이를 갈 초
-초:椘:
+초:椘:楚의 이체자 · 회초리 초, 초나라 초
 초:䎐:유니한 영어 풀이 · hairy
 초:憷:유니한 영어 풀이 · painful; suffering; privation
 초:岹:유니한 영어 풀이 · peak; cliff, precipice
@@ -259154,7 +259410,7 @@
 초:锹:가래 초, 鍬의 간체자
 초:鹪:뱁새 초, 鷦의 간체자
 초:龆:이를 갈 초, 齠의 간체자
-초:仦:
+초:仦:어린아이
 초:仯:강희자전 원문 · 驚悚貌
 초:僺:강희자전 원문 · 僥俏，長貌
 초:儊:유니한 영어 풀이 · rough and rugged
@@ -259172,7 +259428,7 @@
 초:欩:광운 풀이 · 건강하다
 초:潐:광운 풀이 · 다하다
 초:濋:물줄기 이름
-초:焣:
+초:焣:炒의 이체자 · 볶을 초
 초:煍:유니한 영어 풀이 · to color by smoke
 초:燞:
 초:璴:
@@ -259200,7 +259456,7 @@
 초:韒:유니한 영어 풀이 · a sheath, scabbard
 초:騲:유니한 영어 풀이 · the female of certain animals such as horses, a mare
 초:麨:
-초:鼦:
+초:鼦:貂의 이체자 · 담비 초, 돈피 초
 초:齼:강희자전 원문 · 齒傷醋也
 초:㗹:
 초:㤘:
@@ -261213,7 +261469,7 @@
 총:繱:강희자전 원문 · 帛赤白色
 총:茐:
 총:蟌:
-총:謥:
+총:謥:말이 급하다
 총:鍯:강희자전 원문 · 大鑿，平木器
 총:鏓:광운 원문 · 大鑿平木器
 총:㞱:유니한 영어 풀이 · dusk; twilight
@@ -262445,7 +262701,7 @@
 추:瞅:유니한 영어 풀이 · to see; to look at; to gaze
 추:矁:유니한 영어 풀이 · to see; to look at; to gaze
 추:硾:유니한 영어 풀이 · weight
-추:礈:
+추:礈:墜의 이체자 · 떨어질 추, 잃을 추, 추락할 추
 추:秌:秋와 같은 글자, 秋의 훈음은 가을 추, 세월 추, 때 추, 말이 뛰놀 추, 성씨 추
 추:穐:가을 추, 세월 추, 때 추, 말이 뛰놀 추, 성씨 추, 秋의 古字
 추:箃:광운 원문 · 竹柴別名
@@ -264721,7 +264977,7 @@
 충:嘃:강희자전 풀이 · 먹는 모양
 충:爞:광운 원문 · 爞爞炎炎熏也
 충:痋:강희자전 풀이 · 병
-충:祌:
+충:祌:신의 이름
 충:㓍:
 충:㥙:
 충:㧤:유니한 영어 풀이 · (non-classical form) to jump; to leap; to bounce; (in general) get angry and leave away, to bump; (Cant.) to poke, jab
@@ -266426,7 +266682,7 @@
 치:茌:유니한 영어 풀이 · name of a district in Shandong
 치:茬:
 치:荎:강희자전 풀이 · 나무 이름
-치:葘:
+치:葘:菑의 이체자 · 따비밭 치
 치:藢:강희자전 원문 · 紫芋也
 치:袮:유니한 영어 풀이 · (same as 你) deity
 치:襧:
@@ -266434,9 +266690,9 @@
 치:誃:유니한 영어 풀이 · part
 치:誺:광운 풀이 · 잘못하다
 치:跮:유니한 영어 풀이 · hasty walking
-치:輺:
+치:輺:輜의 이체자 · 짐수레 치, 휘장 친 수레 치
 치:鉹:광운 원문 · 甑也
-치:鍿:
+치:鍿:錙의 이체자 · 저울눈 치, 조금 치
 치:駤:강희자전 원문 · 𩧅駤，馬躊蹰不前也
 치:鶅:광운 원문 · 東方雉也
 치:黹:바느질하다
@@ -270996,7 +271252,7 @@
 탈:奪:빼앗을 탈, 잃어버릴 탈, 좁은 길 탈, 깎을 탈
 탈:侻:간사할 탈, 가벼울 탈, 간략할 탈
 탈:梲:
-탈:敓:
+탈:敓:힘으로 빼앗다
 탈:夺:빼앗을 탈, 잃어버릴 탈, 좁은 길 탈, 깎을 탈, 奪의 간체자
 탈:捝:
 탈:脱:벗어날 탈, 간략할 탈, 뼈 바를 탈, 그르칠 탈, 벗을 탈, 脫과 同字
@@ -273677,8 +273933,8 @@
 통:侗:유니한 영어 풀이 · big; ignorant; rude, rustic
 통:筩:대나무통 통, 낚시 통
 통:樋:대 홈 통, 어름나무 통
-통:㷁:
-통:憅:
+통:㷁:고려의 화약 무기인 화통을 적을 때 쓰던 글자
+통:憅:慟의 이체자 · 서러울 통, 애통할 통
 통:熥:유니한 영어 풀이 · heat up by steaming
 통:綂:統의 이체자, 統의 훈음은 거느릴 통, 벼리 통, 실마디 통, 근본 통, 이을 통
 통:恸:서러울 통, 애통할 통, 慟의 간체자
@@ -274736,7 +274992,7 @@
 퇴:尵:강희자전 원문 · 𡯥尵，馬病
 퇴:䫋:유니한 영어 풀이 · female attendants or servants, (same as 隤) to fall in ruins; to collapse
 퇴:颓:유니한 영어 풀이 · ruined, decayed; disintegrate
-퇴:垖:
+퇴:垖:堆의 이체자 · 흙무더기 퇴
 퇴:塠:강희자전 풀이 · 떨어지다
 퇴:嵟:광운 풀이 · 높다
 퇴:弚:강희자전 원문 · 弚靡，不窮貌
@@ -274746,7 +275002,7 @@
 퇴:穨:유니한 영어 풀이 · ruined, decayed; to disintegrate
 퇴:脮:강희자전 원문 · 𦞙脮，踵疾
 퇴:藬:광운 원문 · 牛蘈草也
-퇴:蘈:
+퇴:蘈:자줏빛 꽃이 피는 풀
 퇴:螁:
 퇴:蹆:유니한 영어 풀이 · (Cant.) to move in a straight line
 퇴:蹪:강희자전 원문 · 疐也
@@ -278012,7 +278268,7 @@
 패:贝:貝의 중국 간체자, 본자 훈음은 조개 패, 재물 패, 비단 패
 패:败:헐어질 패, 무너질 패, 깨어질 패, 썪을 패, 패할 패, 敗의 간체자
 패:钡:유니한 영어 풀이 · barium (element 56, Ba)
-패:伂:
+패:伂:넘어지다
 패:姵:강희자전 풀이 · 여성 이름에 쓰는 글자
 패:昁:강희자전 원문 · 𥄔或从日
 패:梖:유니한 영어 풀이 · a palm-tree
@@ -282606,7 +282862,7 @@
 풍:风:유니한 영어 풀이 · wind; air; manners, atmosphere
 풍:僼:
 풍:凨:바람 풍, 흘레할 풍, 울릴 풍, 풍속 풍, 경치 풍, 위엄 풍, 병풍 풍, 모양 풍, 風과 同字
-풍:凬:
+풍:凬:風의 이체자 · 바람 풍
 풍:堸:
 풍:寷:
 풍:栤:강희자전 원문 · 析木聲
@@ -282616,7 +282872,7 @@
 풍:猦:강희자전 원문 · 猦𤝕，獸名
 풍:碸:유니한 영어 풀이 · a sulfone (chemical compound)
 풍:霻:
-풍:靊:
+풍:靊:구름이 두껍게 낀 모양
 풍:颪:유니한 영어 풀이 · (Japanese) wind blowing down from the mountains
 풍:飌:
 풍:麷:강희자전 원문 · 煑麥也
@@ -284521,7 +284777,7 @@
 하:哬:꾸짖을 하
 하:嗬:유니한 영어 풀이 · (Cant.) interrogative particle
 하:圷:
-하:夓:
+하:夓:夏의 이체자 · 여름 하
 하:疜:강희자전 원문 · 痢疾也
 하:碋:강희자전 원문 · 𥗿碋，山貌
 하:碬:유니한 영어 풀이 · whetstone
@@ -285781,11 +286037,11 @@
 학:蠚:유니한 영어 풀이 · to sting
 학:謞:강희자전 풀이 · 사람 이름에 쓰는 글자
 학:貈:강희자전 풀이 · 벌레 이름
-학:雤:
+학:雤:鷽의 이체자 · 메까치 학
 학:靏:
 학:鴬:유니한 영어 풀이 · oriole, green finch
-학:鶮:
-학:鸖:
+학:鶮:鶴의 이체자 · 두루미 학
+학:鸖:鶴의 이체자 · 두루미 학
 학:㕡:壑과 같은 글자, 壑의 훈음은 골짜기 학
 학:㰒:
 학:㶅:유니한 영어 풀이 · (same as 澩) dried up mountain creeks, a tributary of Weishui (in ancient times), sound of the roaring waves and billows
@@ -286297,10 +286553,10 @@
 한:鷳:소리개 한
 한:扞:막을 한
 한:狠:유니한 영어 풀이 · vicious, cruel; severely, extreme
-한:僴:
+한:僴:僩의 이체자 · 노할 한
 한:覵:훔쳐보다, 엿보다
 한:瞷:유니한 영어 풀이 · spy, peep; cornea
-한:猂:
+한:猂:悍의 이체자 · 사나울 한, 모질 한
 한:邗:고을 이름 한
 한:骭:
 한:撊:유니한 영어 풀이 · fierce; wrathful
@@ -287726,7 +287982,7 @@
 함:䧟:陷과 같은 글자, 陷의 훈음은 빠질 함
 함:淊:
 함:凾:상자 함
-함:醎:
+함:醎:鹹의 이체자 · 짤 함
 함:顑:
 함:圅:담을 함
 함:㴠:
@@ -295361,7 +295617,7 @@
 혜:懳:
 혜:榽:광운 원문 · 榽蘇木名似檀
 혜:橀:광운 원문 · 橀木名
-혜:櫘:
+혜:櫘:작은 관
 혜:璤:
 혜:蒵:강희자전 풀이 · 풀
 혜:螇:강희자전 원문 · 螇螰，蛁蟟也
@@ -295670,7 +295926,7 @@
 호:戸:
 호:戽:유니한 영어 풀이 · to bale out water
 호:摢:강희자전 원문 · 擁障也
-호:昦:
+호:昦:昊의 이체자 · 하늘 호, 큰 모양 호, 여름하늘 호
 호:枦:
 호:椃:강희자전 풀이 · 나무 이름
 호:槴:강희자전 원문 · 籍書具
@@ -295694,7 +295950,7 @@
 호:薅:유니한 영어 풀이 · to weed; to eradicate
 호:藃:광운 원문 · 藃縮也
 호:虍:범
-호:虝:
+호:虝:虎의 이체자 · 범 호
 호:衚:
 호:軤:성씨
 호:鈩:유니한 영어 풀이 · fireplace, stove, oven, furnace
@@ -297740,10 +297996,10 @@
 홍:叿:광운 원문 · 叿叿市人聲
 홍:嗊:노래 홍
 홍:垬:
-홍:娂:
+홍:娂:妅의 이체자 · 여성 인명에 쓰는 글자
 홍:屸:산 이름
 홍:渱:강희자전 풀이 · 물소리
-홍:潂:
+홍:潂:洪의 이체자 · 큰물 홍, 넓을 홍
 홍:灴:유니한 영어 풀이 · to bake, to roast; to dry at a fire
 홍:焢:강희자전 원문 · 火氣貌
 홍:硔:
@@ -300168,7 +300424,7 @@
 확:挄:
 확:曤:강희자전 풀이 · 밝다
 확:檴:나무
-확:爴:
+확:爴:攫의 이체자 · 붙잡을 확, 움킬 확
 확:瓁:강희자전 풀이 · 물줄기 이름
 확:矆:강희자전 원문 · 大視也
 확:篗:유니한 영어 풀이 · a tool used for holding or winding thread; kite string
@@ -304383,7 +304639,7 @@
 후:㰭:즐거움, 기쁨
 후:㱙:
 후:㴟:
-후:㷞:
+후:㷞:김후(金㷞) 등 조선 시대 사람의 이름에 쓰인 글자
 후:㸸:유니한 영어 풀이 · calf, bull; bullock; ox (castrated), (a variant) domesticated animals
 후:㺅:猴와 같은 글자, 猴의 훈음은 원숭이 후
 후:㻈:
@@ -305137,7 +305393,7 @@
 훈:䵫:유니한 영어 풀이 · (same as 纁) light red (same as 黦) yellowish black
 훈:煇:지질 훈
 훈:𬟓:
-훈:𤋱:
+훈:𤋱:熏의 이체자 · 연기 낄 훈, 불기운 훈
 훈간:暈干:
 훈계:訓戒:
 훈계:勳階:
@@ -305365,7 +305621,7 @@
 훤:翧:강희자전 풀이 · 날다
 훤:晅:유니한 영어 풀이 · light of the sun; to dry in the sun
 훤:楦:유니한 영어 풀이 · a last for making shoes; to turn on a lathe
-훤:藼:
+훤:藼:萱의 이체자 · 원추리 훤
 훤:箮:강희자전 원문 · 竹花也
 훤:䁔:유니한 영어 풀이 · big eyes (same as 睅) protuberant eyes, goggle-eye
 훤:咺:섧게 울 훤
@@ -307213,7 +307469,7 @@
 희:歖:광운 원문 · 卒喜
 희:烯:유니한 영어 풀이 · alkene
 희:焁:강희자전 원문 · 焁欨，貪者欲食貌
-희:焈:
+희:焈:熙의 이체자 · 빛날 희
 희:熂:강희자전 원문 · 燎除旁草也
 희:燨:강희자전 풀이 · 불
 희:犔:광운 원문 · 牛病
