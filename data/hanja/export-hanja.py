@@ -19,6 +19,10 @@ sources = (
         "nikl-glosses.tsv",
         re.compile(r"https://opendict\.korean\.go\.kr/dictionary/view\?sense_no=[0-9]+"),
     ),
+    (
+        "cedict-glosses.tsv",
+        re.compile(r"https://www\.mdbg\.net/chinese/dictionary\?page=cedict"),
+    ),
 )
 glosses = {}
 for filename, allowed_url in sources:
@@ -48,6 +52,10 @@ notices = [
     "# Shortened from the definitions at the cited entry URLs.\n",
     "# NIKL glosses are licensed under CC BY-SA 2.0 KR.\n",
     "# https://creativecommons.org/licenses/by-sa/2.0/kr/\n",
+    "# Additional variant links adapted from CC-CEDICT contributors, published by MDBG.\n",
+    "# Referenced work: CEDICT, Copyright (C) 1997, 1998 Paul Andrew Denisowski.\n",
+    "# CC-CEDICT variant glosses are licensed under CC BY-SA 4.0.\n",
+    "# https://www.mdbg.net/chinese/dictionary?page=cedict\n",
 ]
 rows = []
 matched = set()
@@ -59,8 +67,8 @@ for line in (folder / "hanja.txt").read_text(encoding="utf-8").splitlines(keepen
             matched.add(key)
             gloss, source_url, filename = glosses[key]
             if existing:
-                if filename == "nikl-glosses.tsv":
-                    raise ValueError(f"NIKL gloss has an existing definition: {key}")
+                if filename != "wiki-glosses.tsv":
+                    raise ValueError(f"{filename} gloss has an existing definition: {key}")
                 gloss += f", {existing}"
             line = f"{reading}:{hanja}:{gloss}\n"
             if len(line.encode("utf-8")) > 511:
